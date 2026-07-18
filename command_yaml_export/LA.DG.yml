@@ -1,0 +1,113 @@
+key: LA.DG
+name: Donegal Guards
+yearsActive:
+- start: 2341
+ratingLevels:
+- B
+subCommands:
+- key: LA.DG.1
+  name: 1st Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 2850
+- key: LA.DG.10
+  name: 10th Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 3050
+- key: LA.DG.11
+  name: 11th Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 3057
+  deployments:
+  - year: 3085
+    world: Graceland
+  - year: 3145
+    world: Gladius
+- key: LA.DG.12
+  name: 12th Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 3050
+- key: LA.DG.13
+  name: 13th Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 3068
+- key: LA.DG.14
+  name: 14th Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 3070
+- key: LA.DG.15
+  name: 15th Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 2850
+- key: LA.DG.16
+  name: 16th Donegal Guards
+  yearsActive:
+  - start: 2340
+- key: LA.DG.17
+  name: 17th Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 3145
+  deployments:
+  - year: 3145
+    world: Donegal
+- key: LA.DG.2
+  name: 2nd Donegal Guards
+  yearsActive:
+  - start: 2340
+  deployments:
+  - year: 3145
+    world: Crevedia
+- key: LA.DG.3
+  name: 3rd Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 3070
+- key: LA.DG.4
+  name: 4th Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 3145
+  deployments:
+  - year: 3085
+    world: Yeguas
+  - year: 3145
+    world: Turinge
+- key: LA.DG.5
+  name: 5th Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 3068
+- key: LA.DG.6
+  name: 6th Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 3070
+- key: LA.DG.7
+  name: 7th Donegal Guards
+  yearsActive:
+  - start: 2340
+  deployments:
+  - year: 3085
+    world: Donegal
+- key: LA.DG.8
+  name: 8th Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 3068
+  deployments:
+  - year: 3085
+    world: Crimond
+  - year: 3145
+    world: Caledonia
+- key: LA.DG.9
+  name: 9th Donegal Guards
+  yearsActive:
+  - start: 2340
+    end: 2850

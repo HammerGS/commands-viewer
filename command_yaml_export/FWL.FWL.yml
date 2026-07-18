@@ -1,0 +1,52 @@
+key: FWL.FWL
+name: Free Worlds Legionnaires
+yearsActive:
+- start: 3042
+ratingLevels:
+- B
+subCommands:
+- key: FWL.FWL.1
+  name: 1st Free Worlds Legionnaires
+  yearsActive:
+  - start: 3042
+    end: 3070
+- key: FWL.FWL.2
+  name: 2nd Free Worlds Legionnaires
+  yearsActive:
+  - start: 3042
+  deployments:
+  - year: 3085
+    world: New Olympia
+- key: FWL.FWL.3
+  name: 3rd Free Worlds Legionnaires
+  yearsActive:
+  - start: 3042
+- key: FWL.FWL.4
+  name: 4th Free Worlds Legionnaires
+  yearsActive:
+  - start: 3042
+- key: FWL.FWL.5
+  name: 5th Free Worlds Legionnaires
+  yearsActive:
+  - start: 3042
+    end: 3070
+- key: FWL.FWL.6
+  name: 6th Free Worlds Legionnaires
+  yearsActive:
+  - start: 3042
+- key: FWL.FWL.7
+  name: 7th Free Worlds Legionnaires
+  yearsActive:
+  - start: 3042
+- key: FWL.FWL.8
+  name: 8th Free Worlds Legionnaires
+  yearsActive:
+  - start: 3042
+  deployments:
+  - year: 3085
+    world: Merak
+- key: FWL.FWL.9
+  name: 9th Free Worlds Legionnaires
+  yearsActive:
+  - start: 3042
+    end: 3070

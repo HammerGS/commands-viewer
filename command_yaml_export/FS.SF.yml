@@ -1,0 +1,224 @@
+key: FS.SF
+name: Syrtis Fusiliers
+yearsActive:
+- start: 2418
+ratingLevels:
+- C
+subCommands:
+- key: FS.SF.1
+  name: 1st Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+    end: 3069
+  deployments:
+  - year: 3085
+    world: Hadnall
+  - year: 3145
+    world: Frazer
+- key: FS.SF.10
+  name: 10th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+  deployments:
+  - year: 2578
+    world: Panpour
+  - year: 2579
+    world: Cohagen
+  - year: 2581
+    world: Pierce
+  - year: 2582
+    world: Pierce
+  - year: 2584
+    world: Caldwell
+  - year: 2585
+    world: (Caldwell)
+  - year: 2587
+    world: Dumassas
+    battle: true
+- key: FS.SF.11
+  name: 11th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+- key: FS.SF.12
+  name: 12th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+- key: FS.SF.13
+  name: 13th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+- key: FS.SF.14
+  name: 14th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+- key: FS.SF.15
+  name: 15th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+- key: FS.SF.16
+  name: 16th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+- key: FS.SF.17
+  name: 17th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+- key: FS.SF.18
+  name: 18th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+- key: FS.SF.19
+  name: 19th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+- key: FS.SF.2
+  name: 2nd Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+  deployments:
+  - year: 3145
+    world: Shoreham
+- key: FS.SF.20
+  name: 20th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+- key: FS.SF.3
+  name: 3rd Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+- key: FS.SF.4
+  name: 4th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+- key: FS.SF.5
+  name: 5th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+  factionLeaders:
+  - title: Marshal
+    firstName: Tamara
+    surname: Hasek
+    gender: FEMALE
+    startYear: 3025
+  deployments:
+  - year: 2578
+    world: Panpour
+  - year: 2581
+    world: Pierce
+  - year: 2582
+    world: Pierce
+  - year: 2584
+    world: Caldwell
+  - year: 2585
+    world: Montour
+  - year: 2586
+    world: Montour
+  - year: 3025
+    world: Kittery
+  - year: 3085
+    world: Salem
+- key: FS.SF.6
+  name: 6th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+  factionLeaders:
+  - title: Field Marshal
+    firstName: Michael
+    surname: Hasek-Davion
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: New Syrtis
+  - year: 3085
+    world: New Syrtis
+  - year: 3145
+    world: Carmacks
+- key: FS.SF.7
+  name: 7th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+  deployments:
+  - year: 2578
+    world: Panpour
+  - year: 2579
+    world: Cohagen
+  - year: 2581
+    world: Pierce
+  - year: 2582
+    world: Pierce
+  - year: 2584
+    world: Caldwell
+  - year: 2585
+    world: Montour
+  - year: 2586
+    world: Montour
+  - year: 2587
+    world: Dumassas
+    battle: true
+  - year: 2588
+    world: New Vandenberg
+    battle: true
+  - year: 2593
+    world: Hyades Cluster
+  - year: 3145
+    world: Aucara
+- key: FS.SF.8
+  name: 8th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+  factionLeaders:
+  - title: Marshal
+    firstName: Iona
+    surname: Hasek
+    gender: FEMALE
+    startYear: 3025
+  deployments:
+  - year: 2578
+    world: Panpour
+  - year: 2581
+    world: Pierce
+  - year: 2582
+    world: Pierce/Verdigreis
+  - year: 2583
+    world: Verdigreis
+    battle: true
+  - year: 2585
+    world: Montour
+  - year: 2586
+    world: Montour
+  - year: 2587
+    world: Dumassas
+    battle: true
+  - year: 2588
+    world: New Vandenberg
+    battle: true
+  - year: 2591
+    world: Wrentham
+  - year: 3025
+    world: Avigait
+  - year: 3085
+    world: Talcott
+- key: FS.SF.9
+  name: 9th Syrtis Fusiliers
+  yearsActive:
+  - start: 2418
+  deployments:
+  - year: 2578
+    world: Panpour
+  - year: 2581
+    world: Pierce
+  - year: 2582
+    world: Pierce
+  - year: 2584
+    world: Pierce
+  - year: 2585
+    world: (Pierce)
+  - year: 2587
+    world: Dumassas
+    battle: true
+  - year: 2588
+    world: New Vandenberg
+    battle: true
+  - year: 2591
+    world: Ridgebrook

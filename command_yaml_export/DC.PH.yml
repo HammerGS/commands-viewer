@@ -1,0 +1,33 @@
+key: DC.PH
+name: Proserpina Hussars
+yearsActive:
+- start: 2250
+subCommands:
+- key: DC.PH.1
+  name: 1st Proserpina Hussars
+  yearsActive:
+  - start: 2200
+    end: 3075
+- key: DC.PH.2
+  name: 2nd Proserpina Hussars
+  yearsActive:
+  - start: 2200
+- key: DC.PH.3
+  name: 3rd Proserpina Hussars
+  yearsActive:
+  - start: 2200
+- key: DC.PH.4
+  name: 4th Proserpina Hussars
+  yearsActive:
+  - start: 2200
+    end: 3051
+- key: DC.PH.7
+  name: 7th Proserpina Hussars
+  yearsActive:
+  - start: 2200
+    end: 2800
+- key: DC.PH.9
+  name: 9th Proserpina Hussars
+  yearsActive:
+  - start: 2200
+    end: 2900

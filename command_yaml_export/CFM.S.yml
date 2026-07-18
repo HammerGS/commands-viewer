@@ -1,0 +1,32 @@
+key: CFM.S
+name: Kindraa Sainze
+yearsActive:
+- start: 2807
+  end: 3071
+ratingLevels:
+- Provisional
+subCommands:
+- key: CFM.S.14SRGB
+  name: 14th Sainze Rear Guard Battle Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.S.19SRGS
+  name: 19th Sainze Rear Guard Striker Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.S.3SHGB
+  name: 3rd Sainze Honor Guard Battle Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.S.53AC
+  name: 53rd Assault Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.S.7SHGS
+  name: 7th Sainze Honor Guard Striker Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.S.KCT
+  name: Kindraa Command Trinary
+  yearsActive:
+  - start: 3059

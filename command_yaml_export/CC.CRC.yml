@@ -1,0 +1,71 @@
+key: CC.CRC
+name: Confederation Reserve Cavalry
+yearsActive:
+- start: 2650
+ratingLevels:
+- F
+subCommands:
+- key: CC.CRC.1
+  name: 1st Confederation Reserve Cavalry
+  yearsActive:
+  - start: 2650
+    end: 3030
+- key: CC.CRC.10
+  name: 10th Confederation Reserve Cavalry
+  yearsActive:
+  - start: 2650
+- key: CC.CRC.11
+  name: 11th Confederation Reserve Cavalry
+  yearsActive:
+  - start: 2650
+- key: CC.CRC.2
+  name: 2nd Confederation Reserve Cavalry
+  yearsActive:
+  - start: 2650
+    end: 3068
+- key: CC.CRC.3
+  name: 3rd Confederation Reserve Cavalry
+  yearsActive:
+  - start: 2650
+- key: CC.CRC.4
+  name: 4th Confederation Reserve Cavalry
+  yearsActive:
+  - start: 2650
+    end: 3030
+  deployments:
+  - year: 3145
+    world: Avigait
+- key: CC.CRC.5
+  name: 5th Confederation Reserve Cavalry
+  yearsActive:
+  - start: 2650
+  deployments:
+  - year: 3085
+    world: Jonathan
+- key: CC.CRC.6
+  name: 6th Confederation Reserve Cavalry
+  yearsActive:
+  - start: 2650
+- key: CC.CRC.7
+  name: 7th Confederation Reserve Cavalry
+  yearsActive:
+  - start: 2650
+  deployments:
+  - year: 3085
+    world: Sakhalin
+  - year: 3145
+    world: Bromhead
+- key: CC.CRC.8
+  name: 8th Confederation Reserve Cavalry
+  yearsActive:
+  - start: 2650
+  deployments:
+  - year: 3145
+    world: Laconis
+- key: CC.CRC.9
+  name: 9th Confederation Reserve Cavalry
+  yearsActive:
+  - start: 2650
+  deployments:
+  - year: 3145
+    world: Zanzibar

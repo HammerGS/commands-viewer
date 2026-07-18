@@ -1,0 +1,19 @@
+key: LA.AlG
+name: Commonwealth Guards
+nameChanges:
+  3058: Alliance Guards
+yearsActive:
+- start: 3058
+ratingLevels:
+- C
+subCommands:
+- key: LA.AlG.1
+  name: 1st Alliance Guards
+  yearsActive:
+  - start: 3058
+    end: 3062
+- key: LA.AlG.2
+  name: 2nd Alliance Guards
+  yearsActive:
+  - start: 3058
+    end: 3062

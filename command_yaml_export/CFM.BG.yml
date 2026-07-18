@@ -1,0 +1,28 @@
+key: CFM.BG
+name: Kindraa Beyl-Grant
+yearsActive:
+- start: 2807
+  end: 3066
+ratingLevels:
+- Provisional
+subCommands:
+- key: CFM.BG.17AC
+  name: 17th Auxiliary Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.BG.31AC
+  name: 31st Auxiliary Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.BG.42BC
+  name: 42nd Battle Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.BG.87MA
+  name: 87th Mandrill Airborne
+  yearsActive:
+  - start: 3059
+- key: CFM.BG.KCB
+  name: Kindraa Command Binary
+  yearsActive:
+  - start: 3059

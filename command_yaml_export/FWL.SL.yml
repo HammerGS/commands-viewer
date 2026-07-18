@@ -1,0 +1,19 @@
+key: FWL.SL
+name: Sirian Lancers
+yearsActive:
+- start: 2950
+ratingLevels:
+- D
+subCommands:
+- key: FWL.SL.1
+  name: 1st Sirian Lancers
+  yearsActive:
+  - start: 2425
+- key: FWL.SL.2
+  name: 2nd Sirian Lancers
+  yearsActive:
+  - start: 2425
+- key: FWL.SL.3
+  name: 3rd Sirian Lancers
+  yearsActive:
+  - start: 2425

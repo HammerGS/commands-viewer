@@ -1,0 +1,88 @@
+key: LA.SR
+name: Skye Rangers
+yearsActive:
+- start: 2350
+subCommands:
+- key: LA.SR.1
+  name: 1st Skye Rangers
+  yearsActive:
+  - start: 2350
+    end: 2850
+- key: LA.SR.10
+  name: 10th Skye Rangers
+  yearsActive:
+  - start: 2350
+    end: 3058
+- key: LA.SR.14
+  name: 14th Skye Rangers
+  yearsActive:
+  - start: 2350
+    end: 2850
+- key: LA.SR.15
+  name: 15th Skye Rangers
+  yearsActive:
+  - start: 2350
+    end: 2850
+- key: LA.SR.16
+  name: 16th Skye Rangers
+  yearsActive:
+  - start: 2350
+    end: 2850
+- key: LA.SR.17
+  name: 17th Skye Rangers
+  yearsActive:
+  - start: 2350
+- key: LA.SR.2
+  name: 2nd Skye Rangers
+  yearsActive:
+  - start: 2350
+- key: LA.SR.20
+  name: 20th Skye Rangers
+  yearsActive:
+  - start: 2350
+- key: LA.SR.21
+  name: 21st Skye Rangers
+  yearsActive:
+  - start: 2350
+    end: 2850
+- key: LA.SR.22
+  name: 22nd Skye Rangers
+  yearsActive:
+  - start: 2350
+    end: 3070
+- key: LA.SR.25
+  name: 25th Skye Rangers
+  yearsActive:
+  - start: 2350
+- key: LA.SR.3
+  name: 3rd Skye Rangers
+  yearsActive:
+  - start: 2350
+    end: 2850
+- key: LA.SR.4
+  name: 4th Skye Rangers
+  yearsActive:
+  - start: 2350
+- key: LA.SR.5
+  name: 5th Skye Rangers
+  yearsActive:
+  - start: 2350
+    end: 2850
+- key: LA.SR.6
+  name: 6th Skye Rangers
+  yearsActive:
+  - start: 2350
+- key: LA.SR.7
+  name: 7th Skye Rangers
+  yearsActive:
+  - start: 2350
+- key: LA.SR.8
+  name: 8th Skye Rangers
+  yearsActive:
+  - start: 2350
+    end: 2850
+- key: LA.SR.9
+  name: 9th Skye Rangers
+  yearsActive:
+  - start: 2350
+    end: 2850

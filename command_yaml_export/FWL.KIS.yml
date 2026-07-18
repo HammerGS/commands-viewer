@@ -1,0 +1,15 @@
+key: FWL.KIS
+name: Knights of the Inner Sphere
+yearsActive:
+- start: 3055
+ratingLevels:
+- A
+subCommands:
+- key: FWL.KIS.1
+  name: 1st Knights of the Inner Sphere
+  yearsActive:
+  - start: 3055
+- key: FWL.KIS.2
+  name: 2nd Knights of the Inner Sphere
+  yearsActive:
+  - start: 3055

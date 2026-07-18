@@ -1,0 +1,18 @@
+key: FWL.CG
+name: Covenant Guards
+yearsActive:
+- start: 3139
+ratingLevels:
+- C
+subCommands:
+- key: FWL.CG.1
+  name: 1st Covenant Guards
+  yearsActive:
+  - start: 3137
+- key: FWL.CG.2
+  name: 2nd Covenant Guards
+  yearsActive:
+  - start: 3137
+  deployments:
+  - year: 3145
+    world: Van Diemen IV

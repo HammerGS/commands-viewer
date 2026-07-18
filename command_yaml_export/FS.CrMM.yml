@@ -1,0 +1,132 @@
+key: FS.CrMM
+name: Crucis March Militia
+yearsActive:
+- start: 2754
+ratingLevels:
+- D
+subCommands:
+- key: FS.CrMM.AnjMu
+  name: Anjin Muerto Crucis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - D
+  factionLeaders:
+  - title: Major General
+    firstName: David
+    surname: Trime
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Anjin Muerto
+- key: FS.CrMM.Basti
+  name: Bastian Crucis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - D
+- key: FS.CrMM.BrokW
+  name: Broken Wheel Crucis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - D
+- key: FS.CrMM.Islam
+  name: Islamabad Crucis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - D
+  factionLeaders:
+  - title: Major General
+    firstName: Lucille
+    surname: Carlton
+    gender: FEMALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Islamabad
+- key: FS.CrMM.Kestr
+  name: Kestrel Crucis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - D
+  factionLeaders:
+  - title: Major General
+    firstName: Hilda
+    surname: Delf
+    gender: FEMALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Kestrel
+- key: FS.CrMM.Malag
+  name: Malagrotta Crucis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - D
+- key: FS.CrMM.Marle
+  name: Marlette Crucis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - D
+  factionLeaders:
+  - title: Major General
+    firstName: Dennis
+    surname: Wantraub
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Marlette
+- key: FS.CrMM.NewAv
+  name: New Avalon Crucis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - D
+  factionLeaders:
+  - title: Major General
+    firstName: Edward
+    surname: Valos
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: New Avalon
+- key: FS.CrMM.PtBar
+  name: Point Barrow Crucis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - D
+- key: FS.CrMM.Remag
+  name: Remagen Crucis March Militia
+  yearsActive:
+  - start: 3025
+  factionLeaders:
+  - title: Major General
+    firstName: Xerxes
+    surname: Davion
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Remagen
+- key: FS.CrMM.Tsamm
+  name: Tsamma Crucis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - D
+  factionLeaders:
+  - title: Major General
+    firstName: Saffer
+    surname: Mantas
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Tsamma

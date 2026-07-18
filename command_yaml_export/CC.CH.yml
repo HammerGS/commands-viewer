@@ -1,0 +1,94 @@
+key: CC.CH
+name: Capellan Hussars
+yearsActive:
+- start: 2368
+ratingLevels:
+- A
+subCommands:
+- key: CC.CHduHea
+  name: Andurien Heavy Guard
+  yearsActive:
+  - start: 2651
+  ratingLevels:
+  - V
+  deployments:
+  - year: 2765
+    world: Andurien
+- key: CC.CHesTit
+  name: Ares Titans
+  yearsActive:
+  - start: 2412
+  ratingLevels:
+  - V
+  deployments:
+  - year: 2765
+    world: Ares
+- key: CC.CHyfHuss
+  name: Gryff's Hussars
+  yearsActive:
+  - start: 2367
+  ratingLevels:
+  - V
+  deployments:
+  - year: 2765
+    world: St. Ives
+- key: CC.CHrsTiko
+  name: Marshals Of Tikonov
+  ratingLevels:
+  - V
+  deployments:
+  - year: 2765
+    world: Tikonov
+  - year: 3145
+    world: Tikonov
+- key: CC.CHefGua
+  name: Prefectorate Guard
+  yearsActive:
+  - start: 2532
+  ratingLevels:
+  - R
+  deployments:
+  - year: 2765
+    world: Capella
+  - year: 3085
+    world: Sarna
+- key: CC.CHdLanc
+  name: Red Lancers
+  yearsActive:
+  - start: 2355
+  ratingLevels:
+  - E
+  factionLeaders:
+  - title: Colonel
+    firstName: Andre
+    surname: Elias
+    gender: MALE
+    startYear: 3054
+  - title: Sang-shao
+    firstName: An
+    surname: Shennu
+    startYear: 3063
+  - title: Sang-shao
+    firstName: An
+    surname: Shennu
+    startYear: 3085
+  - title: Sang-shao
+    firstName: Yakim
+    surname: Tormasov
+    gender: MALE
+    startYear: 3145
+  deployments:
+  - year: 2765
+    world: Sian
+  - year: 3025
+    world: Sian
+  - year: 3050
+    world: Sian
+  - year: 3054
+    world: Sian
+  - year: 3063
+    world: Sian
+  - year: 3085
+    world: Sian
+  - year: 3145
+    world: Sian

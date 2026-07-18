@@ -1,0 +1,16 @@
+key: CC.SIJ
+name: St. Ives Janissaries
+yearsActive:
+- start: 3055
+  end: 3079
+ratingLevels:
+- B
+subCommands:
+- key: CC.SIJ.1
+  name: 1st St. Ives Janissaries
+  yearsActive:
+  - start: 3055
+- key: CC.SIJ.2
+  name: 2nd St. Ives Janissaries
+  yearsActive:
+  - start: 3055

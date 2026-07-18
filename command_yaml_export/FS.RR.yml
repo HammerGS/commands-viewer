@@ -1,0 +1,39 @@
+key: FS.RR
+name: Robinson Rangers
+yearsActive:
+- start: 2780
+ratingLevels:
+- C
+subCommands:
+- key: FS.RR.1
+  name: 1st Robinson Rangers
+  yearsActive:
+  - start: 2831
+  factionLeaders:
+  - title: Field Marshal
+    firstName: Aaron
+    surname: Sandoval
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Robinson
+- key: FS.RR.2
+  name: 2nd Robinson Rangers
+  yearsActive:
+  - start: 2831
+  factionLeaders:
+  - title: Colonel
+    firstName: Eric
+    surname: Vehrson
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Breed
+  - year: 3145
+    world: Markesan
+- key: FS.RR.3
+  name: 3rd Robinson Rangers
+  yearsActive:
+  - start: 2831

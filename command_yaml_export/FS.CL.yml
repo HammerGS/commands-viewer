@@ -1,0 +1,269 @@
+key: FS.CL
+name: Crucis Lancers
+yearsActive:
+- start: 2780
+ratingLevels:
+- B
+subCommands:
+- key: FS.CL.1
+  name: 1st Crucis Lancers
+  yearsActive:
+  - start: 2782
+  factionLeaders:
+  - title: Marshal
+    firstName: George
+    surname: Powell
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Tancredi IV
+  - year: 3062
+    world: Bastrop
+  - year: 3063
+    world: Kilbourne
+    battle: true
+    damage: L
+  - year: 3064
+    world: Tsamma
+    battle: true
+    damage: M
+  - year: 3065
+    world: Tsamma
+    battle: true
+    damage: L
+  - year: 3066
+    world: Galax
+    battle: true
+    damage: L
+  - year: 3067
+    world: New Avalon
+    battle: true
+    damage: D
+  - year: 3085
+    world: Weekapaug
+  - year: 3145
+    world: Layover
+- key: FS.CL.2
+  name: 2nd Crucis Lancers
+  yearsActive:
+  - start: 2782
+  factionLeaders:
+  - title: Marshal
+    firstName: Dino
+    surname: Riggs
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Mira
+  - year: 3062
+    world: Timbiqui
+  - year: 3063
+    world: Cavanaugh II
+    battle: true
+  - year: 3064
+    world: Halfway
+    battle: true
+    damage: M
+  - year: 3085
+    world: Tancredi IV
+- key: FS.CL.3
+  name: 3rd Crucis Lancers
+  yearsActive:
+  - start: 2782
+    end: 3069
+  factionLeaders:
+  - title: Marshal
+    firstName: Jessie
+    surname: Pedroza
+    gender: FEMALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Caph
+  - year: 3062
+    world: Cassias
+  - year: 3065
+    world: Tsamma
+    battle: true
+    damage: L
+  - year: 3066
+    world: Galax
+    battle: true
+    damage: L
+  - year: 3067
+    world: New Avalon
+    battle: true
+    damage: L
+  - year: 3145
+    world: Tawas
+- key: FS.CL.4
+  name: 4th Crucis Lancers
+  yearsActive:
+  - start: 2782
+    end: 3145
+  factionLeaders:
+  - title: Major General
+    firstName: Charles
+    surname: Duncan
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Klathandu IV
+  - year: 3062
+    world: Giausar
+  - year: 3064
+    world: Giausar
+    battle: true
+    damage: L
+  - year: 3065
+    world: Giausar
+    battle: true
+    damage: M
+  - year: 3066
+    world: Giausar
+    battle: true
+    damage: S
+  - year: 3085
+    world: Kittery
+- key: FS.CL.5
+  name: 5th Crucis Lancers
+  yearsActive:
+  - start: 2782
+  factionLeaders:
+  - title: Marshal
+    firstName: Mathew
+    surname: Agerstand
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Kathil
+  - year: 3062
+    world: Demeter
+  - year: 3063
+    world: Algol
+    battle: true
+    damage: M
+  - year: 3064
+    world: Algol
+    battle: true
+    damage: M
+  - year: 3065
+    world: Marlette
+    battle: true
+    damage: L
+  - year: 3066
+    world: Marlette
+    battle: true
+    damage: L
+  - year: 3067
+    world: New Avalon
+    battle: true
+    damage: L
+  - year: 3085
+    world: Diefenbaker
+  - year: 3145
+    world: Johnsondale
+- key: FS.CL.6
+  name: 6th Crucis Lancers
+  yearsActive:
+  - start: 2782
+    end: 3069
+  factionLeaders:
+  - title: Marshal
+    firstName: Orval
+    surname: Gossiage
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Moravian
+  - year: 3062
+    world: Langhorne
+  - year: 3064
+    world: Halfway
+    battle: true
+    damage: M
+  - year: 3065
+    world: Tikonov
+    battle: true
+    damage: M
+  - year: 3066
+    world: Tikonov
+    battle: true
+    damage: L
+  - year: 3067
+    world: New Avalon
+    battle: true
+    damage: H
+  - year: 3145
+    world: Meinrad
+- key: FS.CL.7
+  name: 7th Crucis Lancers
+  yearsActive:
+  - start: 2782
+    end: 3145
+  factionLeaders:
+  - title: Marshal
+    firstName: Robert
+    surname: Steadman
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Weekapaug
+  - year: 3062
+    world: Winter
+  - year: 3063
+    world: Inarcs
+    battle: true
+  - year: 3064
+    world: Coventry
+    battle: true
+    damage: L
+  - year: 3065
+    world: Coventry
+    battle: true
+    damage: L
+  - year: 3066
+    world: Inarcs
+    battle: true
+    damage: H
+  - year: 3085
+    world: Brockton
+- key: FS.CL.8
+  name: 8th Crucis Lancers
+  yearsActive:
+  - start: 2782
+  factionLeaders:
+  - title: Marshal
+    firstName: Neale
+    surname: Wargo
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: New Rhodes III
+  - year: 3062
+    world: Mara
+  - year: 3063
+    world: Proserpina
+    battle: true
+    damage: L
+  - year: 3064
+    world: Proserpina
+    battle: true
+    damage: L
+  - year: 3065
+    world: Proserpina
+    battle: true
+    damage: L
+  - year: 3066
+    world: Proserpina
+    battle: true
+    damage: D
+  - year: 3145
+    world: Keytesville

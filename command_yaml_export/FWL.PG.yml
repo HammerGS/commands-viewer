@@ -1,0 +1,9 @@
+key: FWL.PG
+name: Protectorate Guard
+yearsActive:
+- start: 3000
+ratingLevels:
+- C
+deployments:
+- year: 3145
+  world: Angell II

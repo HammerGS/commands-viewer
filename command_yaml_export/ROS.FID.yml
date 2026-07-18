@@ -1,0 +1,19 @@
+key: ROS.FID
+name: Fidelis
+yearsActive:
+- start: 3078
+  end: 3150
+ratingLevels:
+- F; D; C; B; A
+factionLeaders:
+- firstName: Custos
+  surname: Moon
+  startYear: 3085
+- firstName: Custos
+  surname: Moon
+  startYear: 3145
+deployments:
+- year: 3085
+  world: New Earth
+- year: 3145
+  world: Callison

@@ -1,0 +1,57 @@
+key: CC.CDF
+name: Capellan Defense Force
+yearsActive:
+- start: 3060
+ratingLevels:
+- D
+subCommands:
+- key: CC.CDF.1
+  name: 1st Capellan Defense Force
+  yearsActive:
+  - start: 3060
+  deployments:
+  - year: 3145
+    world: Iknogoro
+- key: CC.CDF.2
+  name: 2nd Capellan Defense Force
+  yearsActive:
+  - start: 3060
+  deployments:
+  - year: 3145
+    world: Jasmine
+- key: CC.CDF.3
+  name: 3rd Capellan Defense Force
+  yearsActive:
+  - start: 3060
+    end: 3063
+- key: CC.CDF.4
+  name: 4th Capellan Defense Force
+  yearsActive:
+  - start: 3060
+  deployments:
+  - year: 3085
+    world: Homestead
+  - year: 3145
+    world: Bithinia
+- key: CC.CDF.5
+  name: 5th Capellan Defense Force
+  yearsActive:
+  - start: 3060
+  deployments:
+  - year: 3085
+    world: Shiba
+- key: CC.CDF.6
+  name: 6th Capellan Defense Force
+  yearsActive:
+  - start: 3060
+    end: 3081
+  deployments:
+  - year: 3145
+    world: Wazan
+- key: CC.CDF.7
+  name: 7th Capellan Defense Force
+  yearsActive:
+  - start: 3060
+  deployments:
+  - year: 3145
+    world: Suzano

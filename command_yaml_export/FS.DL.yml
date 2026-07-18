@@ -1,0 +1,33 @@
+key: FS.DL
+name: Dragonlords
+yearsActive:
+- start: 2572
+  end: 2900
+ratingLevels:
+- B
+subCommands:
+- key: FS.DL.1
+  name: 1st Dragonlords
+  yearsActive:
+  - start: 2572
+    end: 2900
+- key: FS.DL.2
+  name: 2nd Dragonlords
+  yearsActive:
+  - start: 2572
+    end: 2900
+- key: FS.DL.3
+  name: 3rd Dragonlords
+  yearsActive:
+  - start: 2572
+    end: 2900
+- key: FS.DL.4
+  name: 4th Dragonlords
+  yearsActive:
+  - start: 2572
+    end: 2900
+- key: FS.DL.5
+  name: 5th Dragonlords
+  yearsActive:
+  - start: 2572
+    end: 2900

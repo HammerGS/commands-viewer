@@ -1,0 +1,82 @@
+key: DC.GHO
+name: Ghost Regiments
+yearsActive:
+- start: 3033
+ratingLevels:
+- C
+subCommands:
+- key: DC.GHO.1
+  name: 1st Ghost Regiments
+  yearsActive:
+  - start: 3033
+  deployments:
+  - year: 3085
+    world: Nykvarn
+  - year: 3145
+    world: David
+- key: DC.GHO.10
+  name: 10th Ghost Regiments
+  yearsActive:
+  - start: 3033
+    end: 3145
+- key: DC.GHO.11
+  name: 11th Ghost Regiments
+  yearsActive:
+  - start: 3033
+  deployments:
+  - year: 3085
+    world: Kaznejoy
+  - year: 3145
+    world: Pascagoula
+- key: DC.GHO.12
+  name: 12th Ghost Regiments
+  yearsActive:
+  - start: 3033
+    end: 3070
+- key: DC.GHO.2
+  name: 2nd Ghost Regiments
+  yearsActive:
+  - start: 3033
+    end: 3052
+- key: DC.GHO.3
+  name: 3rd Ghost Regiments
+  yearsActive:
+  - start: 3033
+    end: 3063
+- key: DC.GHO.4
+  name: 4th Ghost Regiments
+  yearsActive:
+  - start: 3033
+    end: 3040
+- key: DC.GHO.5
+  name: 5th Ghost Regiments
+  yearsActive:
+  - start: 3033
+  deployments:
+  - year: 3145
+    world: Franklin
+- key: DC.GHO.6
+  name: 6th Ghost Regiments
+  yearsActive:
+  - start: 3033
+    end: 3072
+- key: DC.GHO.7
+  name: 7th Ghost Regiments
+  yearsActive:
+  - start: 3033
+    end: 3152
+  deployments:
+  - year: 3085
+    world: Capra
+  - year: 3145
+    world: Sakhara V
+- key: DC.GHO.8
+  name: 8th Ghost Regiments
+  yearsActive:
+  - start: 3033
+    end: 3057
+- key: DC.GHO.9
+  name: 9th Ghost Regiments
+  yearsActive:
+  - start: 3033
+    end: 3058

@@ -1,0 +1,20 @@
+key: CFM.SmJ
+name: Kindraa Smythe-Jewel
+yearsActive:
+- start: 2807
+  end: 2872
+ratingLevels:
+- Provisional
+subCommands:
+- key: CFM.SmJ.2JSC
+  name: 2nd Jewel Strike Cluster
+  yearsActive:
+  - start: 2872
+- key: CFM.SmJ.84AC
+  name: 84th Assault Cluster
+  yearsActive:
+  - start: 2872
+- key: CFM.SmJ.99SC
+  name: 99th Support Cluster
+  yearsActive:
+  - start: 2872

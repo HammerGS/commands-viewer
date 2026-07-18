@@ -1,0 +1,286 @@
+key: FWL.MM
+name: Marik Militia
+yearsActive:
+- start: 2238
+ratingLevels:
+- F
+subCommands:
+- key: FWL.MM.1
+  name: 1st Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 3085
+  deployments:
+  - year: 2577
+    world: Rohinjan
+  - year: 2578
+    world: Ruschegg
+  - year: 2579
+    world: Obrenovac
+  - year: 2582
+    world: Tetski
+  - year: 2765
+    world: Hednesford
+- key: FWL.MM.10
+  name: 10th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 3080
+  deployments:
+  - year: 2765
+    world: Eleusis
+- key: FWL.MM.11
+  name: 11th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2830
+  deployments:
+  - year: 2765
+    world: Lesnovo
+- key: FWL.MM.12
+  name: 12th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2868
+  deployments:
+  - year: 2765
+    world: San Nicolas
+- key: FWL.MM.13
+  name: 13th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2810
+  deployments:
+  - year: 2765
+    world: Mackenzie
+- key: FWL.MM.14
+  name: 14th Marik Militia
+  yearsActive:
+  - start: 2238
+  deployments:
+  - year: 2765
+    world: Griffith
+- key: FWL.MM.15
+  name: 15th Marik Militia
+  yearsActive:
+  - start: 2238
+- key: FWL.MM.16
+  name: 16th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2840
+- key: FWL.MM.17
+  name: 17th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2810
+- key: FWL.MM.18
+  name: 18th Marik Militia
+- key: FWL.MM.19
+  name: 19th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2840
+- key: FWL.MM.2
+  name: 2nd Marik Militia
+  yearsActive:
+  - start: 2238
+  deployments:
+  - year: 2581
+    world: New Caledonia
+  - year: 2583
+    world: Stirling
+  - year: 2765
+    world: Sierra
+  - year: 3085
+    world: Marik
+- key: FWL.MM.20
+  name: 20th Marik Militia
+  yearsActive:
+  - start: 2238
+- key: FWL.MM.21
+  name: 21st Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2810
+- key: FWL.MM.22
+  name: 22nd Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2840
+- key: FWL.MM.23
+  name: 23rd Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2810
+- key: FWL.MM.24
+  name: 24th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2840
+- key: FWL.MM.25
+  name: 25th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 3145
+  deployments:
+  - year: 3085
+    world: Keystone
+- key: FWL.MM.26
+  name: 26th Marik Militia
+  yearsActive:
+  - start: 2238
+- key: FWL.MM.27
+  name: 27th Marik Militia
+  yearsActive:
+  - start: 2238
+- key: FWL.MM.28
+  name: 28th Marik Militia
+  yearsActive:
+  - start: 2238
+- key: FWL.MM.29
+  name: 29th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2810
+- key: FWL.MM.3
+  name: 3rd Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 3015
+  deployments:
+  - year: 2577
+    world: Rohinjan
+  - year: 2578
+    world: Ruschegg
+  - year: 2580
+    world: Aspropirgos
+  - year: 2581
+    world: Borgan’S Rift
+  - year: 2765
+    world: Gibson
+- key: FWL.MM.30
+  name: 30th Marik Militia
+  yearsActive:
+  - start: 2238
+  deployments:
+  - year: 3085
+    world: Loongana
+- key: FWL.MM.31
+  name: 31st Marik Militia
+  yearsActive:
+  - start: 2238
+  deployments:
+  - year: 3085
+    world: Alorton
+- key: FWL.MM.32
+  name: 32nd Marik Militia
+  yearsActive:
+  - start: 2238
+- key: FWL.MM.33
+  name: 33rd Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 3020
+- key: FWL.MM.34
+  name: 34th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2810
+  deployments:
+  - year: 3085
+    world: Promised Land
+- key: FWL.MM.35
+  name: 35th Marik Militia
+  yearsActive:
+  - start: 2238
+- key: FWL.MM.36
+  name: 36th Marik Militia
+  yearsActive:
+  - start: 2238
+- key: FWL.MM.37
+  name: 37th Marik Militia
+  yearsActive:
+  - start: 2238
+  deployments:
+  - year: 3085
+    world: Hammer
+- key: FWL.MM.38
+  name: 38th Marik Militia
+  yearsActive:
+  - start: 2238
+- key: FWL.MM.39
+  name: 39th Marik Militia
+  yearsActive:
+  - start: 2238
+- key: FWL.MM.4
+  name: 4th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2810
+  deployments:
+  - year: 2577
+    world: Hindmarsh
+  - year: 2578
+    world: Payvand
+  - year: 2579
+    world: Obrenovac
+  - year: 2765
+    world: Uhuru
+- key: FWL.MM.40
+  name: 40th Marik Militia
+- key: FWL.MM.5
+  name: 5th Marik Militia
+  yearsActive:
+  - start: 2238
+  deployments:
+  - year: 2577
+    world: Cole Harbour
+  - year: 2578
+    world: Payvand
+  - year: 2579
+    world: Eleusis
+  - year: 2582
+    world: Tetski
+  - year: 2765
+    world: Wing
+- key: FWL.MM.6
+  name: 6th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 3068
+  deployments:
+  - year: 2581
+    world: New Caledonia
+  - year: 2583
+    world: Stirling
+  - year: 2584
+    world: Kladnitsa
+  - year: 2765
+    world: Hamilton
+- key: FWL.MM.7
+  name: 7th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2810
+  deployments:
+  - year: 2765
+    world: Izmir
+- key: FWL.MM.8
+  name: 8th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 2838
+  deployments:
+  - year: 2765
+    world: Camlann
+- key: FWL.MM.9
+  name: 9th Marik Militia
+  yearsActive:
+  - start: 2238
+    end: 3101
+  deployments:
+  - year: 2765
+    world: Wisconsin
+  - year: 3085
+    world: Negushevo

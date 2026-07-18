@@ -1,0 +1,26 @@
+key: CC.TG
+name: Tikonov Guards
+yearsActive:
+- start: 3139
+ratingLevels:
+- C
+subCommands:
+- key: CC.TG.1
+  name: 1st Tikonov Guards
+  yearsActive:
+  - start: 3139
+  deployments:
+  - year: 3145
+    world: Rio
+- key: CC.TG.2
+  name: 2nd Tikonov Guards
+  yearsActive:
+  - start: 3139
+- key: CC.TG.3
+  name: 3rd Tikonov Guards
+  yearsActive:
+  - start: 3139
+- key: CC.TG.4
+  name: 4th Tikonov Guards
+  yearsActive:
+  - start: 3139

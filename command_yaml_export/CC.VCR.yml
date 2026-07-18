@@ -1,0 +1,36 @@
+key: CC.VCR
+name: Victoria Rangers
+yearsActive:
+- start: 3062
+ratingLevels:
+- C
+subCommands:
+- key: CC.VCR.1
+  name: 1st Victoria Rangers
+  yearsActive:
+  - start: 3062
+- key: CC.VCR.2
+  name: 2nd Victoria Rangers
+  yearsActive:
+  - start: 3062
+  deployments:
+  - year: 3145
+    world: Manapire
+- key: CC.VCR.3
+  name: 3rd Victoria Rangers
+  yearsActive:
+  - start: 3062
+- key: CC.VCR.4
+  name: 4th Victoria Rangers
+  yearsActive:
+  - start: 3062
+  deployments:
+  - year: 3145
+    world: Ikast
+- key: CC.VCR.5
+  name: 5th Victoria Rangers
+  yearsActive:
+  - start: 3062
+  deployments:
+  - year: 3145
+    world: Xieng Khouang

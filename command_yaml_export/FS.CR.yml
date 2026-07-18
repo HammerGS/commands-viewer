@@ -1,0 +1,69 @@
+key: FS.CR
+name: Chisholm's Raiders
+yearsActive:
+- start: 2897
+  end: 3067
+ratingLevels:
+- D
+subCommands:
+- key: FS.CR.1
+  name: 1st Chisholm's Raiders
+  yearsActive:
+  - start: 2897
+  factionLeaders:
+  - title: Marshal
+    firstName: Melford
+    surname: Dennis
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Royal
+  - year: 3062
+    world: Breed
+  - year: 3063
+    world: Marduk
+    battle: true
+    damage: L
+  - year: 3064
+    world: Breed
+    battle: true
+    damage: H
+  - year: 3065
+    world: Breed
+    battle: true
+    damage: M
+  - year: 3066
+    world: New Valencia
+    battle: true
+    damage: M
+  - year: 3067
+    world: New Avalon
+    battle: true
+    damage: D
+- key: FS.CR.2
+  name: 2nd Chisholm's Raiders
+  yearsActive:
+  - start: 2897
+  factionLeaders:
+  - title: Colonel
+    firstName: Henry
+    surname: Bauer
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Kathil
+  - year: 3062
+    world: Verlo
+  - year: 3064
+    world: Kathil
+    battle: true
+    damage: M
+  - year: 3065
+    world: Kathil
+    battle: true
+    damage: M
+  - year: 3066
+    world: Kathil
+    battle: true
+    damage: D

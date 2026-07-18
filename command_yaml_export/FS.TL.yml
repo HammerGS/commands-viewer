@@ -1,0 +1,28 @@
+key: FS.TL
+name: Tancredi Loyalists
+yearsActive:
+- start: 2540
+  end: 3025
+ratingLevels:
+- C
+subCommands:
+- key: FS.TL.10
+  name: 10th Tancredi Loyalists
+  yearsActive:
+  - start: 2540
+    end: 3025
+- key: FS.TL.11
+  name: 11th Tancredi Loyalists
+  yearsActive:
+  - start: 2540
+    end: 3025
+- key: FS.TL.13
+  name: 13th Tancredi Loyalists
+  yearsActive:
+  - start: 2540
+    end: 3025
+- key: FS.TL.7
+  name: 7th Tancredi Loyalists
+  yearsActive:
+  - start: 2540
+    end: 3025

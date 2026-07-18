@@ -1,0 +1,15 @@
+key: MOC.MH
+name: Magistracy Highlanders
+yearsActive:
+- start: 2755
+ratingLevels:
+- B
+subCommands:
+- key: MOC.MH.1
+  name: 1st Magistracy Highlanders
+  yearsActive:
+  - start: 3059
+- key: MOC.MH.2
+  name: 2nd Magistracy Highlanders
+  yearsActive:
+  - start: 3059

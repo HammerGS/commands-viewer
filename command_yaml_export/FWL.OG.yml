@@ -1,0 +1,71 @@
+key: FWL.OG
+name: Orloff Grenadiers
+yearsActive:
+- start: 2691
+ratingLevels:
+- A
+subCommands:
+- key: FWL.OG.1
+  name: 1st Orloff Grenadiers
+  yearsActive:
+  - start: 2691
+  deployments:
+  - year: 2765
+    world: New Delos
+  - year: 3085
+    world: Dalton
+- key: FWL.OG.2
+  name: 2nd Orloff Grenadiers
+  yearsActive:
+  - start: 2691
+  deployments:
+  - year: 2577
+    world: Saonara†
+  - year: 2578
+    world: Scheuerheck
+  - year: 2579
+    world: Bethonolog
+- key: FWL.OG.3
+  name: 3rd Orloff Grenadiers
+  yearsActive:
+  - start: 2691
+  deployments:
+  - year: 2577
+    world: Saonara†
+  - year: 2578
+    world: Scheuerheck
+  - year: 2581
+    world: Fanardir
+  - year: 2765
+    world: Ling
+- key: FWL.OG.4
+  name: 4th Orloff Grenadiers
+  yearsActive:
+  - start: 2691
+    end: 2838
+  deployments:
+  - year: 2765
+    world: New Praha
+- key: FWL.OG.5
+  name: 5th Orloff Grenadiers
+  yearsActive:
+  - start: 2691
+  deployments:
+  - year: 2765
+    world: Nova Roma
+- key: FWL.OG.6
+  name: 6th Orloff Grenadiers
+  yearsActive:
+  - start: 2691
+    end: 3070
+- key: FWL.OG.7
+  name: 7th Orloff Grenadiers
+  yearsActive:
+  - start: 2691
+- key: FWL.OG.8
+  name: 8th Orloff Grenadiers
+  yearsActive:
+  - start: 2691
+  deployments:
+  - year: 3085
+    world: Vanra

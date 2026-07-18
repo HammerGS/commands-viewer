@@ -1,0 +1,107 @@
+key: DC.RYU
+name: Ryuken
+yearsActive:
+- start: 3026
+ratingLevels:
+- B
+subCommands:
+- key: DC.RYU.I
+  name: Ryuken-ichi
+  yearsActive:
+  - start: 3026
+    end: 3028
+- key: DC.RYU.II
+  name: Ryuken-ni
+  yearsActive:
+  - start: 3026
+  factionLeaders:
+  - firstName: Pierrette
+    surname: Rumpade
+    gender: FEMALE
+    startYear: 3085
+  - firstName: Hugo
+    surname: Vasquez
+    gender: MALE
+    startYear: 3145
+  deployments:
+  - year: 3085
+    world: New Mendham
+  - year: 3145
+    world: New Ivaarsen
+- key: DC.RYU.III
+  name: Ryuken-san
+  yearsActive:
+  - start: 3026
+  factionLeaders:
+  - firstName: Leuthar
+    surname: Mulligan
+    startYear: 3085
+  - firstName: Kuniko
+    surname: Deguchi
+    gender: FEMALE
+    startYear: 3145
+  deployments:
+  - year: 3085
+    world: Kesai IV
+  - year: 3145
+    world: Protection
+- key: DC.RYU.IV
+  name: Ryuken-yon
+  yearsActive:
+  - start: 3026
+    end: 3069
+- key: DC.RYU.V
+  name: Ryuken-go
+  yearsActive:
+  - start: 3026
+    end: 3068
+  - start: 3099
+    end: 3068
+  factionLeaders:
+  - firstName: Reynaldo
+    surname: Zapata
+    gender: MALE
+    startYear: 3145
+  deployments:
+  - year: 3145
+    world: Marduk
+- key: DC.RYU.VI
+  name: Ryuken-roku
+  yearsActive:
+  - start: 3026
+  factionLeaders:
+  - firstName: Gratia
+    surname: Bernard
+    startYear: 3085
+  - firstName: Kaoru
+    surname: Katayanagi
+    gender: FEMALE
+    startYear: 3145
+  deployments:
+  - year: 3085
+    world: Benjamin
+  - year: 3145
+    world: Rowe
+- key: DC.RYU.VII
+  name: Ryuken-nana
+  yearsActive:
+  - start: 3026
+  factionLeaders:
+  - firstName: Kintomo
+    surname: Kido
+    startYear: 3145
+  deployments:
+  - year: 3145
+    world: Robinson
+- key: DC.RYU.VIII
+  name: Ryuken-hachi
+  yearsActive:
+  - start: 3026
+  factionLeaders:
+  - firstName: Merle
+    surname: Aguilar
+    gender: MALE
+    startYear: 3145
+  deployments:
+  - year: 3145
+    world: Monroe

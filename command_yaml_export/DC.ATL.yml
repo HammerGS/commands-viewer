@@ -1,0 +1,37 @@
+key: DC.ATL
+name: An Ting Legion
+yearsActive:
+- start: 2823
+ratingLevels:
+- C
+subCommands:
+- key: DC.ATL.1
+  name: 1st An Ting Legion
+  yearsActive:
+  - start: 2820
+- key: DC.ATL.2
+  name: 2nd An Ting Legion
+  yearsActive:
+  - start: 2820
+  deployments:
+  - year: 3085
+    world: Klathandu IV
+- key: DC.ATL.3
+  name: 3rd An Ting Legion
+  yearsActive:
+  - start: 2820
+  deployments:
+  - year: 3145
+    world: Alya
+- key: DC.ATL.4
+  name: 4th An Ting Legion
+  yearsActive:
+  - start: 2820
+- key: DC.ATL.5
+  name: 5th An Ting Legion
+  yearsActive:
+  - start: 2820
+- key: DC.ATL.6
+  name: 6th An Ting Legion
+  yearsActive:
+  - start: 2820

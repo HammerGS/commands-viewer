@@ -1,0 +1,34 @@
+key: CC.MAC
+name: McCarron's Armored Cavalry
+yearsActive:
+- start: 2930
+ratingLevels:
+- A
+subCommands:
+- key: CC.MAC.1
+  name: 1st Mccarron's Armored Cavalry
+  yearsActive:
+  - start: 2930
+    end: 3081
+- key: CC.MAC.2
+  name: 2nd Mccarron's Armored Cavalry
+  yearsActive:
+  - start: 2930
+- key: CC.MAC.3
+  name: 3rd Mccarron's Armored Cavalry
+  yearsActive:
+  - start: 2930
+- key: CC.MAC.4
+  name: 4th Mccarron's Armored Cavalry
+  yearsActive:
+  - start: 2930
+    end: 3081
+- key: CC.MAC.5
+  name: 5th Mccarron's Armored Cavalry
+  yearsActive:
+  - start: 2930
+- key: CC.MAC.6
+  name: 6th Mccarron's Armored Cavalry
+  yearsActive:
+  - start: 2930
+    end: 3049

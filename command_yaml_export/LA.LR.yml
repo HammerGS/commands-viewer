@@ -1,0 +1,133 @@
+key: LA.LR
+name: Lyran Regulars
+yearsActive:
+- start: 2341
+ratingLevels:
+- F
+subCommands:
+- key: LA.LR.1
+  name: 1st Lyran Regulars
+  yearsActive:
+  - start: 2700
+    end: 3050
+- key: LA.LR.10
+  name: 10th Lyran Regulars
+  yearsActive:
+  - start: 2700
+  deployments:
+  - year: 3085
+    world: Blumenort
+- key: LA.LR.11
+  name: 11th Lyran Regulars
+  yearsActive:
+  - start: 2700
+    end: 3057
+  deployments:
+  - year: 3085
+    world: Loburg
+- key: LA.LR.12
+  name: 12th Lyran Regulars
+  yearsActive:
+  - start: 2700
+    end: 2928
+- key: LA.LR.13
+  name: 13th Lyran Regulars
+  yearsActive:
+  - start: 2700
+    end: 2900
+- key: LA.LR.14
+  name: 14th Lyran Regulars
+  yearsActive:
+  - start: 2700
+    end: 2900
+- key: LA.LR.15
+  name: 15th Lyran Regulars
+  yearsActive:
+  - start: 2700
+  deployments:
+  - year: 3085
+    world: Megrez
+- key: LA.LR.16
+  name: 16th Lyran Regulars
+  yearsActive:
+  - start: 2700
+  deployments:
+  - year: 3145
+    world: Gibbs
+- key: LA.LR.17
+  name: 17th Lyran Regulars
+  yearsActive:
+  - start: 2700
+- key: LA.LR.18
+  name: 18th Lyran Regulars
+  yearsActive:
+  - start: 2700
+- key: LA.LR.19
+  name: 19th Lyran Regulars
+  yearsActive:
+  - start: 2700
+- key: LA.LR.2
+  name: 2nd Lyran Regulars
+  yearsActive:
+  - start: 2700
+- key: LA.LR.20
+  name: 20th Lyran Regulars
+  yearsActive:
+  - start: 2700
+- key: LA.LR.21
+  name: 21st Lyran Regulars
+  yearsActive:
+  - start: 2700
+- key: LA.LR.22
+  name: 22nd Lyran Regulars
+  yearsActive:
+  - start: 2700
+    end: 2900
+- key: LA.LR.23
+  name: 23rd Lyran Regulars
+  yearsActive:
+  - start: 2700
+    end: 2862
+- key: LA.LR.3
+  name: 3rd Lyran Regulars
+  yearsActive:
+  - start: 2700
+    end: 3070
+  deployments:
+  - year: 3085
+    world: Richvale
+- key: LA.LR.4
+  name: 4th Lyran Regulars
+  yearsActive:
+  - start: 2700
+  deployments:
+  - year: 3085
+    world: Bella I
+- key: LA.LR.5
+  name: 5th Lyran Regulars
+  yearsActive:
+  - start: 2700
+    end: 3063
+- key: LA.LR.6
+  name: 6th Lyran Regulars
+  yearsActive:
+  - start: 2700
+- key: LA.LR.7
+  name: 7th Lyran Regulars
+  yearsActive:
+  - start: 2700
+    end: 3057
+- key: LA.LR.8
+  name: 8th Lyran Regulars
+  yearsActive:
+  - start: 2700
+  deployments:
+  - year: 3085
+    world: Inarcs
+- key: LA.LR.9
+  name: 9th Lyran Regulars
+  yearsActive:
+  - start: 2700
+  deployments:
+  - year: 3085
+    world: Santana

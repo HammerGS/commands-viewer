@@ -1,0 +1,96 @@
+key: FWL.BD
+name: Bolan Defenders
+yearsActive:
+- start: 2558
+  end: 2812
+ratingLevels:
+- D
+subCommands:
+- key: FWL.BD.1
+  name: 1st Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2812
+  deployments:
+  - year: 2765
+    world: Promised Land
+- key: FWL.BD.10
+  name: 10th Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2785
+- key: FWL.BD.11
+  name: 11th Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2787
+- key: FWL.BD.12
+  name: 12th Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2812
+- key: FWL.BD.13
+  name: 13th Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2812
+- key: FWL.BD.14
+  name: 14th Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2812
+- key: FWL.BD.2
+  name: 2nd Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2812
+  deployments:
+  - year: 2765
+    world: Colfax
+- key: FWL.BD.3
+  name: 3rd Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2812
+  deployments:
+  - year: 2765
+    world: Ilion
+- key: FWL.BD.4
+  name: 4th Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2790
+  deployments:
+  - year: 2765
+    world: Valloire
+- key: FWL.BD.5
+  name: 5th Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2812
+  deployments:
+  - year: 2765
+    world: Malazan
+- key: FWL.BD.6
+  name: 6th Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2785
+  deployments:
+  - year: 2765
+    world: Bolan
+- key: FWL.BD.7
+  name: 7th Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2812
+- key: FWL.BD.8
+  name: 8th Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2812
+- key: FWL.BD.9
+  name: 9th Bolan Defenders
+  yearsActive:
+  - start: 2558
+    end: 2812

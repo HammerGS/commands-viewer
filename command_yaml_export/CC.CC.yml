@@ -1,0 +1,28 @@
+key: CC.CC
+name: Capellan Chargers
+ratingLevels:
+- B
+subCommands:
+- key: CC.CC.1
+  name: 1st Capellan Chargers
+- key: CC.CC.2
+  name: 2nd Capellan Chargers
+- key: CC.CC.3
+  name: 3rd Capellan Chargers
+  deployments:
+  - year: 3145
+    world: Ares
+- key: CC.CC.4
+  name: 4th Capellan Chargers
+  deployments:
+  - year: 3145
+    world: Eom
+- key: CC.CC.5
+  name: 5th Capellan Chargers
+  deployments:
+  - year: 3145
+    world: Capella
+- key: CC.CC.6
+  name: 6th Capellan Chargers
+- key: CC.CC.7
+  name: 7th Capellan Chargers

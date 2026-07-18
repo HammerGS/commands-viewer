@@ -1,0 +1,96 @@
+key: FWL.AD
+name: Atrean Dragoons
+yearsActive:
+- start: 2271
+ratingLevels:
+- B
+subCommands:
+- key: FWL.AD.1
+  name: 1st Atrean Dragoons
+  yearsActive:
+  - start: 2250
+  deployments:
+  - year: 2765
+    world: Atreus
+- key: FWL.AD.10
+  name: 10th Atrean Dragoons
+  yearsActive:
+  - start: 2250
+- key: FWL.AD.11
+  name: 11th Atrean Dragoons
+  yearsActive:
+  - start: 2250
+  deployments:
+  - year: 3085
+    world: Atreus
+- key: FWL.AD.12
+  name: 12th Atrean Dragoons
+  yearsActive:
+  - start: 2250
+    end: 3085
+- key: FWL.AD.13
+  name: 13th Atrean Dragoons
+  yearsActive:
+  - start: 2250
+- key: FWL.AD.14
+  name: 14th Atrean Dragoons
+  yearsActive:
+  - start: 2250
+  deployments:
+  - year: 3145
+    world: Wasat
+- key: FWL.AD.15
+  name: 15th Atrean Dragoons
+  yearsActive:
+  - start: 2250
+    end: 2650
+- key: FWL.AD.2
+  name: 2nd Atrean Dragoons
+  yearsActive:
+  - start: 2250
+  deployments:
+  - year: 2765
+    world: Acubens
+- key: FWL.AD.3
+  name: 3rd Atrean Dragoons
+  yearsActive:
+  - start: 2250
+  deployments:
+  - year: 2765
+    world: Thirty Weight
+- key: FWL.AD.4
+  name: 4th Atrean Dragoons
+  yearsActive:
+  - start: 2250
+  deployments:
+  - year: 2765
+    world: Ionus
+- key: FWL.AD.5
+  name: 5th Atrean Dragoons
+  yearsActive:
+  - start: 2250
+  deployments:
+  - year: 2765
+    world: Keystone
+- key: FWL.AD.6
+  name: 6th Atrean Dragoons
+  yearsActive:
+  - start: 2250
+  deployments:
+  - year: 2765
+    world: Paradise
+- key: FWL.AD.7
+  name: 7th Atrean Dragoons
+  yearsActive:
+  - start: 2250
+  deployments:
+  - year: 2765
+    world: Savannah
+- key: FWL.AD.8
+  name: 8th Atrean Dragoons
+  yearsActive:
+  - start: 2250
+- key: FWL.AD.9
+  name: 9th Atrean Dragoons
+  yearsActive:
+  - start: 2250

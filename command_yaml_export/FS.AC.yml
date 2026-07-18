@@ -1,0 +1,15 @@
+key: FS.AC
+name: Arcadian Cuirassiers
+yearsActive:
+- start: 2317
+ratingLevels:
+- C
+subCommands:
+- key: FS.AC.1
+  name: 1st Arcadian Cuirassiers
+  yearsActive:
+  - start: 2150
+- key: FS.AC.2
+  name: 2nd Arcadian Cuirassiers
+  yearsActive:
+  - start: 2150

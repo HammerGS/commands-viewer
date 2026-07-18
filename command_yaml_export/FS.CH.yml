@@ -1,0 +1,93 @@
+key: FS.CH
+name: Ceti Hussars
+yearsActive:
+- start: 2730
+ratingLevels:
+- D
+subCommands:
+- key: FS.CH.1
+  name: 1st Ceti Hussars
+  yearsActive:
+  - start: 2730
+  factionLeaders:
+  - title: Marshal
+    firstName: Patrick
+    surname: Weldon
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Glenmora
+  - year: 3062
+    world: Pajarito
+  - year: 3064
+    world: Kesai IV
+    battle: true
+    damage: L
+  - year: 3065
+    world: Kesai IV
+    battle: true
+    damage: L
+  - year: 3066
+    world: Bryceland
+    battle: true
+    damage: S
+  - year: 3085
+    world: New Hessen
+- key: FS.CH.2
+  name: 2nd Ceti Hussars
+  yearsActive:
+  - start: 2730
+  factionLeaders:
+  - title: Marshal
+    firstName: Alan
+    surname: Cline
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Verde
+  - year: 3062
+    world: Frazier
+  - year: 3065
+    world: Sirdar
+    battle: true
+  - year: 3066
+    world: New Syrtis
+    battle: true
+  - year: 3067
+    world: New Avalon
+    battle: true
+    damage: H
+  - year: 3145
+    world: Ronel
+- key: FS.CH.3
+  name: 3rd Ceti Hussars
+  yearsActive:
+  - start: 2730
+    end: 3145
+  factionLeaders:
+  - title: Marshal
+    firstName: Joseph
+    surname: Goff
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Immenstadt
+  - year: 3062
+    world: Manapire
+- key: FS.CH.4
+  name: 4th Ceti Hussars
+  yearsActive:
+  - start: 2730
+  deployments:
+  - year: 3085
+    world: Flintoft
+  - year: 3145
+    world: Valexa
+- key: FS.CH.5
+  name: 5th Ceti Hussars
+  yearsActive:
+  - start: 2730
+    end: 3145

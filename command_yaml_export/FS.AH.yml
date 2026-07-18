@@ -1,0 +1,453 @@
+key: FS.AH
+name: Avalon Hussars
+yearsActive:
+- start: 2317
+ratingLevels:
+- B
+subCommands:
+- key: FS.AH.1
+  name: 1st Avalon Hussars
+  yearsActive:
+  - start: 2317
+  deployments:
+  - year: 2578
+    world: Naka Pabni
+  - year: 2581
+    world: Weippe
+  - year: 2582
+    world: Weippe
+  - year: 2584
+    world: Caldwell
+  - year: 2585
+    world: Mavegh
+  - year: 2586
+    world: Mavegh
+  - year: 2587
+    world: Cyrton
+  - year: 2588
+    world: New Vandenberg
+    battle: true
+  - year: 2593
+    world: Hyades Cluster
+- key: FS.AH.10
+  name: 10th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2571
+- key: FS.AH.11
+  name: 11th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 3065
+  factionLeaders:
+  - title: Marshal
+    firstName: Walther
+    surname: Gothard
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 2578
+    world: Naka Pabni
+  - year: 2581
+    world: Weippe
+  - year: 2582
+    world: Weippe
+  - year: 2584
+    world: Caldwell
+  - year: 2585
+    world: Mavegh
+  - year: 2586
+    world: Mavegh
+  - year: 3025
+    world: Kesai IV
+  - year: 3062
+    world: Brockway
+  - year: 3063
+    world: Brockway
+    battle: true
+    damage: M
+  - year: 3064
+    world: Ridgebrook
+    battle: true
+  - year: 3066
+    world: New Syrtis
+    battle: true
+    damage: M
+  - year: 3067
+    world: New Syrtis
+    battle: true
+    damage: S
+- key: FS.AH.12
+  name: 12th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2860
+- key: FS.AH.13
+  name: 13th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2821
+- key: FS.AH.14
+  name: 14th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2860
+- key: FS.AH.15
+  name: 15th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2571
+- key: FS.AH.16
+  name: 16th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2821
+- key: FS.AH.17
+  name: 17th Avalon Hussars
+  yearsActive:
+  - start: 2317
+  factionLeaders:
+  - title: Marshal
+    firstName: Addley
+    surname: Verner
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Cassias
+  - year: 3062
+    world: Cassias
+  - year: 3063
+    world: Matsuida
+    battle: true
+    damage: M
+  - year: 3064
+    world: An Ting
+    battle: true
+    damage: M
+  - year: 3065
+    world: Cassias
+    battle: true
+    damage: L
+  - year: 3066
+    world: Cassias
+    battle: true
+    damage: H
+  - year: 3067
+    world: New Avalon
+    battle: true
+    damage: D
+  - year: 3085
+    world: Spica
+  - year: 3145
+    world: Fortymile
+- key: FS.AH.18
+  name: 18th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2571
+- key: FS.AH.2
+  name: 2nd Avalon Hussars
+  yearsActive:
+  - start: 2317
+  deployments:
+  - year: 3085
+    world: Shoreham
+  - year: 3145
+    world: Ingress
+- key: FS.AH.20
+  name: 20th Avalon Hussars
+  yearsActive:
+  - start: 2317
+  factionLeaders:
+  - title: Marshal
+    firstName: Vivan
+    surname: Chou
+    gender: FEMALE
+    startYear: 3025
+  deployments:
+  - year: 2578
+    world: Naka Pabni
+  - year: 2579
+    world: Traussin
+  - year: 2581
+    world: Weippe
+  - year: 2582
+    world: Verdigreis
+    battle: true
+  - year: 2583
+    world: Verdigreis
+    battle: true
+  - year: 2585
+    world: Mavegh
+  - year: 2586
+    world: Mavegh
+  - year: 2587
+    world: Cyrton
+  - year: 2588
+    world: New Vandenberg
+    battle: true
+  - year: 2591
+    world: Robsart
+  - year: 3025
+    world: New Aragon
+  - year: 3062
+    world: Alcyone
+  - year: 3063
+    world: Alcyone
+    battle: true
+    damage: L
+  - year: 3065
+    world: Marlette
+    battle: true
+    damage: L
+  - year: 3066
+    world: Marlette
+    battle: true
+    damage: M
+  - year: 3067
+    world: Marlette
+    battle: true
+    damage: L
+  - year: 3145
+    world: DeWitt
+- key: FS.AH.22
+  name: 22nd Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 3144
+  factionLeaders:
+  - title: Marshal
+    firstName: Timothy
+    surname: Ulso
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Quentin
+  - year: 3062
+    world: Bromhead
+  - year: 3063
+    world: Taygeta
+    battle: true
+    damage: L
+  - year: 3064
+    world: Talon
+    battle: true
+    damage: L
+  - year: 3065
+    world: Talon
+    battle: true
+    damage: L
+  - year: 3066
+    world: Talon
+    battle: true
+    damage: S
+  - year: 3067
+    world: New Avalon
+    battle: true
+    damage: D
+  - year: 3085
+    world: Perdition
+- key: FS.AH.23
+  name: 23rd Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2860
+- key: FS.AH.26
+  name: 26th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2860
+- key: FS.AH.27
+  name: 27th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 3144
+- key: FS.AH.28
+  name: 28th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2821
+- key: FS.AH.3
+  name: 3rd Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2630
+- key: FS.AH.33
+  name: 33rd Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 3050
+  factionLeaders:
+  - title: Lieutenant General
+    firstName: Wilson
+    surname: Mandella
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 2578
+    world: Naka Pabni
+  - year: 2581
+    world: Weippe
+  - year: 2582
+    world: Verdigreis
+    battle: true
+  - year: 2583
+    world: Verdigreis
+    battle: true
+  - year: 2585
+    world: (Verdigreis)
+  - year: 2587
+    world: Cyrton
+  - year: 3025
+    world: Nopah
+- key: FS.AH.34
+  name: 34th Avalon Hussars
+  yearsActive:
+  - start: 2317
+- key: FS.AH.35
+  name: 35th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 3025
+- key: FS.AH.36
+  name: 36th Avalon Hussars
+  yearsActive:
+  - start: 2317
+- key: FS.AH.38
+  name: 38th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2821
+- key: FS.AH.39
+  name: 39th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 3069
+  factionLeaders:
+  - title: Marshal
+    firstName: Saunders
+    surname: DuCrimmon
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Aucara
+  - year: 3062
+    world: Newtown Square
+  - year: 3063
+    world: New Capetown
+    battle: true
+    damage: M
+  - year: 3064
+    world: Alarion
+    battle: true
+    damage: L
+  - year: 3067
+    world: Tharkad
+    battle: true
+- key: FS.AH.4
+  name: 4th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 3025
+- key: FS.AH.41
+  name: 41st Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 3065
+  factionLeaders:
+  - title: Marshal
+    firstName: Kenney
+    surname: Graham
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: David
+  - year: 3062
+    world: Benet III
+  - year: 3063
+    world: Benet III
+    battle: true
+    damage: D
+- key: FS.AH.42
+  name: 42nd Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2821
+  factionLeaders:
+  - title: Marshal
+    firstName: Henry
+    surname: Offendahl
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Fallon II
+  - year: 3062
+    world: Poulsbo
+  - year: 3066
+    world: Cavanaugh II
+    battle: true
+    damage: L
+  - year: 3067
+    world: Cavanaugh II
+    battle: true
+    damage: M
+- key: FS.AH.45
+  name: 45th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2821
+- key: FS.AH.5
+  name: 5th Avalon Hussars
+  yearsActive:
+  - start: 2317
+  deployments:
+  - year: 3145
+    world: Cammal
+- key: FS.AH.56
+  name: 56th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2821
+- key: FS.AH.6
+  name: 6th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2571
+- key: FS.AH.7
+  name: 7th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2571
+  deployments:
+  - year: 2578
+    world: Naka Pabni
+  - year: 2579
+    world: Traussin
+  - year: 2581
+    world: Weippe
+  - year: 2582
+    world: Weippe
+  - year: 2584
+    world: Weippe
+  - year: 2585
+    world: Weippe
+  - year: 2587
+    world: Cyrton
+  - year: 2588
+    world: New Vandenberg
+    battle: true
+- key: FS.AH.8
+  name: 8th Avalon Hussars
+  yearsActive:
+  - start: 2317
+  deployments:
+  - year: 3145
+    world: Kathil
+- key: FS.AH.9
+  name: 9th Avalon Hussars
+  yearsActive:
+  - start: 2317
+    end: 2860

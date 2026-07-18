@@ -1,0 +1,302 @@
+key: MERC.ELH
+name: Eridani Light Horse
+nameChanges:
+  2702: 3rd Regimental Combat Team
+yearsActive:
+- start: 2702
+factionLeaders:
+- title: Colonel
+  firstName: Ezra
+  surname: Bradley
+  gender: MALE
+  startYear: 2771
+  endYear: 2784
+- title: Colonel
+  firstName: William
+  surname: Bronson
+  gender: MALE
+  startYear: 2866
+  endYear: 2869
+- title: Colonel
+  firstName: Johnson
+  gender: MALE
+  startYear: 2869
+  endYear: 2872
+- title: Brevet General
+  firstName: Jennifer
+  surname: Dirkson
+  gender: FEMALE
+  startYear: 2872
+  endYear: 2926
+- title: Brevet General
+  firstName: Kerston
+  startYear: 2998
+  endYear: 3023
+- title: Brevet General
+  firstName: Nathan
+  surname: Armstrong
+  gender: MALE
+  startYear: 3023
+  endYear: 3039
+- title: Brevet General
+  firstName: Nathan
+  surname: Armstrong
+  gender: MALE
+  startYear: 3025
+- title: Brevet General
+  firstName: William
+  surname: Peterson
+  gender: MALE
+  startYear: 3039
+  endYear: 3045
+- title: Brevet General
+  firstName: Ariana
+  surname: Winston
+  gender: FEMALE
+  startYear: 3045
+  endYear: 3060
+- title: Lieutenant General
+  firstName: Edwin
+  surname: Amis
+  gender: MALE
+  startYear: 3060
+  endYear: 3068
+- title: Lieutenant General
+  firstName: Wilfred
+  surname: Eichler
+  gender: MALE
+  startYear: 3140
+  endYear: 3145
+- title: Lieutenant General
+  firstName: Amelia
+  surname: Donovan
+  gender: FEMALE
+  startYear: 3151
+deployments:
+- year: 3025
+  world: Colchester
+subCommands:
+- key: MERC.ELH.151st
+  name: 151st Light Horse Regiment
+  yearsActive:
+  - start: 2702
+    end: 3070
+  factionLeaders:
+  - title: Colonel
+    firstName: Nathan
+    surname: Armstrong
+    gender: MALE
+    startYear: 2999
+    endYear: 3023
+  - title: Colonel
+    firstName: Robert
+    surname: Fairchild
+    gender: MALE
+    startYear: 3024
+    endYear: 3024
+  - title: Colonel
+    firstName: Charles
+    surname: Antonescu
+    gender: MALE
+    startYear: 3050
+    endYear: 3067
+  deployments:
+  - year: 2786
+    world: Trondheim
+  - year: 2830
+    world: Bella I
+  - year: 2864
+    world: Bella I
+  - year: 3025
+    world: Colchester
+  - year: 3040
+    world: Menkalinan
+  - year: 3054
+    world: Mogyorod
+  - year: 3062
+    world: Kittery
+  - year: 3070
+    world: Columbus
+  subCommands:
+  - key: MERC.ELH.151st.50thCav
+    name: 50th Heavy Cavalry Battalion
+    yearsActive:
+    - start: 2702
+      end: 3070
+  - key: MERC.ELH.151st.6thRcn
+    name: 6th Recon Battalion
+    yearsActive:
+    - start: 2702
+      end: 3070
+  - key: MERC.ELH.151st.8thRcn
+    name: 8th Recon Battalion
+    yearsActive:
+    - start: 2754
+      end: 3070
+- key: MERC.ELH.19th
+  name: 19th Striker Regiment
+  yearsActive:
+  - start: 2702
+    end: 2771
+- key: MERC.ELH.19thCav
+  name: 19th Cavalry Regiment
+  yearsActive:
+  - start: 3061
+    end: 3070
+  factionLeaders:
+  - title: Colonel
+    firstName: Paul
+    surname: Calvin
+    gender: MALE
+    startYear: 3061
+    endYear: 3067
+  deployments:
+  - year: 3062
+    world: Kittery
+  - year: 3067
+    world: Dieron
+  subCommands:
+  - key: MERC.ELH.19thCav.2ndStr
+    name: 2nd Striker Battalion
+    yearsActive:
+    - start: 3061
+      end: 3070
+  - key: MERC.ELH.19thCav.4thStr
+    name: 4th Striker Battalion
+    yearsActive:
+    - start: 3061
+      end: 3070
+- key: MERC.ELH.21st
+  name: 21st Striker Regiment
+  yearsActive:
+  - start: 2702
+    end: 3068
+  factionLeaders:
+  - title: Colonel
+    firstName: Charles
+    surname: Winston
+    gender: MALE
+    startYear: 2998
+    endYear: 3029
+  - title: Colonel
+    firstName: Edwin
+    surname: Amis
+    gender: MALE
+    startYear: 3039
+    endYear: 3060
+  - title: Colonel
+    firstName: Eveline
+    surname: Eicher
+    gender: FEMALE
+    startYear: 3060
+    endYear: 3067
+  deployments:
+  - year: 2786
+    world: Trondheim
+  - year: 2821
+    world: Malazan
+  - year: 2864
+    world: Malazan
+  - year: 3025
+    world: Colchester
+  - year: 3040
+    world: Tall Trees
+  - year: 3054
+    world: Kikuyu
+  - year: 3060
+    world: Huntress
+  - year: 3062
+    world: Kittery
+  - year: 3067
+    world: Dieron
+  - year: 3145
+    world: Hesperus II
+  subCommands:
+  - key: MERC.ELH.21st.1stArm
+    name: 1st Armored Infantry Battalion
+    yearsActive:
+    - start: 2702
+      end: 3145
+  - key: MERC.ELH.21st.3rdStr
+    name: 3rd Striker Battalion
+    yearsActive:
+    - start: 2702
+      end: 3145
+  - key: MERC.ELH.21st.5thStr
+    name: 5th Striker Battalion
+    yearsActive:
+    - start: 2702
+      end: 3145
+  - key: MERC.ELH.21st.7thStr
+    name: 7th Striker Battalion
+    yearsActive:
+    - start: 2702
+      end: 3145
+- key: MERC.ELH.71st
+  name: 71st Light Horse Regiment
+  yearsActive:
+  - start: 2702
+    end: 3053
+  - start: 3055
+    end: 3068
+  factionLeaders:
+  - title: Colonel
+    firstName: William
+    surname: Peterson
+    gender: MALE
+    startYear: 3012
+    endYear: 3039
+  - title: Colonel
+    firstName: Cleveland
+    surname: Alfieri
+    gender: MALE
+    startYear: 3039
+    endYear: 3050
+  - title: Colonel
+    firstName: Sandra
+    surname: Barclay
+    gender: FEMALE
+    startYear: 3058
+    endYear: 3068
+  - title: Colonel
+    firstName: Amelia
+    surname: Donovan
+    gender: FEMALE
+    startYear: 3151
+  deployments:
+  - year: 2786
+    world: Trondheim
+  - year: 2830
+    world: Rochers
+  - year: 2864
+    world: Tamarind
+  - year: 3025
+    world: Colchester
+  - year: 3040
+    world: Saiph
+  - year: 3053
+    world: Kikuyu
+  - year: 3058
+    world: Coventry
+  - year: 3062
+    world: Dieron
+  - year: 3067
+    world: Huntress
+  - year: 3151
+    world: Mirach
+  subCommands:
+  - key: MERC.ELH.71st.11thRcn
+    name: 11th Recon Battalion
+    yearsActive:
+    - start: 2702
+      end: 3151
+  - key: MERC.ELH.71st.17thRcn
+    name: 17th Recon Battalion
+    yearsActive:
+    - start: 2702
+      end: 3068
+  - key: MERC.ELH.71st.82ndCav
+    name: 82nd Heavy Cavalry Battalion
+    yearsActive:
+    - start: 2702
+      end: 3068

@@ -1,0 +1,222 @@
+key: DC.GR
+name: Galedon Regulars
+yearsActive:
+- start: 2310
+subCommands:
+- key: DC.GR.1
+  name: 1st Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.10
+  name: 10th Galedon Regulars
+  yearsActive:
+  - start: 2785
+  deployments:
+  - year: 3085
+    world: Midway
+  - year: 3145
+    world: Le Blanc
+- key: DC.GR.11
+  name: 11th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.12
+  name: 12th Galedon Regulars
+  yearsActive:
+  - start: 2310
+    end: 3070
+- key: DC.GR.13
+  name: 13th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.14
+  name: 14th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.15
+  name: 15th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.16
+  name: 16th Galedon Regulars
+  yearsActive:
+  - start: 2310
+  deployments:
+  - year: 3085
+    world: Togura
+  - year: 3145
+    world: Rowe
+- key: DC.GR.17
+  name: 17th Galedon Regulars
+  yearsActive:
+  - start: 2310
+    end: 3063
+  deployments:
+  - year: 2581
+    world: Santiago/Sevron
+  - year: 2582
+    world: Valentina
+  - year: 2583
+    world: Tabayama
+  - year: 2584
+    world: Tabayama
+  - year: 2585
+    world: Tabayama
+- key: DC.GR.18
+  name: 18th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.19
+  name: 19th Galedon Regulars
+  yearsActive:
+  - start: 2310
+  deployments:
+  - year: 2581
+    world: Suianheer
+  - year: 2582
+    world: Kazanka
+  - year: 2583
+    world: Prinis Prime/Kazanka
+  - year: 2584
+    world: Kazanka
+  - year: 2585
+    world: Kazanka
+  - year: 3085
+    world: Hun Ho
+  - year: 3145
+    world: Le Blanc
+- key: DC.GR.2
+  name: 2nd Galedon Regulars
+  yearsActive:
+  - start: 2310
+    end: 3064
+- key: DC.GR.20
+  name: 20th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.21
+  name: 21st Galedon Regulars
+  yearsActive:
+  - start: 2310
+    end: 3070
+- key: DC.GR.22
+  name: 22nd Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.23
+  name: 23rd Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.24
+  name: 24th Galedon Regulars
+  yearsActive:
+  - start: 2310
+  deployments:
+  - year: 2581
+    world: Suianheer
+  - year: 2582
+    world: Valentina/Zlatousi
+  - year: 2583
+    world: Milligan's World/Zlatousi
+  - year: 2584
+    world: Zlatousi
+  - year: 2585
+    world: Zlatousi
+- key: DC.GR.27
+  name: 27th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.29
+  name: 29th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.3
+  name: 3rd Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.30
+  name: 30th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.31
+  name: 31st Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.32
+  name: 32nd Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.33
+  name: 33rd Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.34
+  name: 34th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.36
+  name: 36th Galedon Regulars
+  yearsActive:
+  - start: 2310
+    end: 2850
+- key: DC.GR.37
+  name: 37th Galedon Regulars
+  yearsActive:
+  - start: 2310
+    end: 2850
+- key: DC.GR.39
+  name: 39th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.4
+  name: 4th Galedon Regulars
+  yearsActive:
+  - start: 2310
+    end: 2810
+  deployments:
+  - year: 2581
+    world: Suianheer
+  - year: 2582
+    world: Nexus Ri
+  - year: 2583
+    world: Quantraine/Nexus Ri
+  - year: 2584
+    world: Nexus Ri
+  - year: 2585
+    world: Nexus Ri
+- key: DC.GR.40
+  name: 40th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.42
+  name: 42nd Galedon Regulars
+  yearsActive:
+  - start: 3054
+    end: 3074
+- key: DC.GR.5
+  name: 5th Galedon Regulars
+  yearsActive:
+  - start: 2310
+  deployments:
+  - year: 3085
+    world: Midway
+  - year: 3145
+    world: Capra
+- key: DC.GR.6
+  name: 6th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.7
+  name: 7th Galedon Regulars
+  yearsActive:
+  - start: 2310
+    end: 2810
+- key: DC.GR.8
+  name: 8th Galedon Regulars
+  yearsActive:
+  - start: 2310
+- key: DC.GR.9
+  name: 9th Galedon Regulars
+  yearsActive:
+  - start: 2310
+    end: 2845

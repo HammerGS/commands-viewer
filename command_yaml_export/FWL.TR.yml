@@ -1,0 +1,38 @@
+key: FWL.TR
+name: Tamarind Regulars
+yearsActive:
+- start: 3139
+ratingLevels:
+- C
+subCommands:
+- key: FWL.TR.1
+  name: 1st Tamarind Regulars
+  yearsActive:
+  - start: 3096
+- key: FWL.TR.3
+  name: 3rd Tamarind Regulars
+  yearsActive:
+  - start: 3096
+    end: 3145
+- key: FWL.TR.4
+  name: 4th Tamarind Regulars
+  yearsActive:
+  - start: 3096
+- key: FWL.TR.5
+  name: 5th Tamarind Regulars
+  yearsActive:
+  - start: 3096
+    end: 3145
+- key: FWL.TR.6
+  name: 6th Tamarind Regulars
+  yearsActive:
+  - start: 3096
+    end: 3145
+- key: FWL.TR.7
+  name: 7th Tamarind Regulars
+  yearsActive:
+  - start: 3096
+- key: FWL.TR.8
+  name: 8th Tamarind Regulars
+  yearsActive:
+  - start: 3096

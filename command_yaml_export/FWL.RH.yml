@@ -1,0 +1,180 @@
+key: FWL.RH
+name: Regulan Hussars
+yearsActive:
+- start: 2478
+ratingLevels:
+- D
+subCommands:
+- key: FWL.RH.1
+  name: 1st Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 2765
+    world: Regulus
+  - year: 3085
+    world: Regulus
+- key: FWL.RH.10
+  name: 10th Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 3145
+    world: Molokai
+- key: FWL.RH.11
+  name: 11th Regulan Hussars
+  yearsActive:
+  - start: 2478
+- key: FWL.RH.12
+  name: 12th Regulan Hussars
+  yearsActive:
+  - start: 2478
+- key: FWL.RH.13
+  name: 13th Regulan Hussars
+  yearsActive:
+  - start: 2478
+- key: FWL.RH.14
+  name: 14th Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 3085
+    world: Clipperton
+  - year: 3145
+    world: Avior
+- key: FWL.RH.15
+  name: 15th Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 3145
+    world: Trinidad
+- key: FWL.RH.16
+  name: 16th Regulan Hussars
+  yearsActive:
+  - start: 2478
+- key: FWL.RH.18
+  name: 18th Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 3145
+    world: Katlehong
+- key: FWL.RH.19
+  name: 19th Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 3145
+    world: Camlann
+- key: FWL.RH.2
+  name: 2nd Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 2581
+    world: Romulus
+  - year: 2583
+    world: Urjala
+  - year: 2586
+    world: Kitopler
+  - year: 2587
+    world: New India
+  - year: 2765
+    world: Wallis
+  - year: 3085
+    world: Tiber
+- key: FWL.RH.21
+  name: 21st Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 3145
+    world: Hellos Minor
+- key: FWL.RH.25
+  name: 25th Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 3145
+    world: Newcastle
+- key: FWL.RH.26
+  name: 26th Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 3145
+    world: Hongqiao
+- key: FWL.RH.28
+  name: 28th Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 3145
+    world: Clipperton
+- key: FWL.RH.3
+  name: 3rd Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 2577
+    world: Kanata
+  - year: 2578
+    world: Scheuerheck
+  - year: 2579
+    world: Bethonolog
+  - year: 2765
+    world: Alta
+- key: FWL.RH.30
+  name: 30th Regulan Hussars
+  yearsActive:
+  - start: 2478
+- key: FWL.RH.31
+  name: 31st Regulan Hussars
+  yearsActive:
+  - start: 2478
+- key: FWL.RH.4
+  name: 4th Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 3085
+    world: Helios Minor
+- key: FWL.RH.5
+  name: 5th Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 3085
+    world: Wallis
+  - year: 3145
+    world: Diass
+- key: FWL.RH.6
+  name: 6th Regulan Hussars
+  deployments:
+  - year: 3085
+    world: Avior
+  - year: 3145
+    world: Vosloorus
+- key: FWL.RH.7
+  name: 7th Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 3085
+    world: Harmony
+  - year: 3145
+    world: Regulus
+- key: FWL.RH.8
+  name: 8th Regulan Hussars
+  yearsActive:
+  - start: 2478
+  deployments:
+  - year: 3085
+    world: Vosloorus
+  - year: 3145
+    world: Ibarra
+- key: FWL.RH.9
+  name: 9th Regulan Hussars
+  yearsActive:
+  - start: 2478

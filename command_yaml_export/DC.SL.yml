@@ -1,0 +1,90 @@
+key: DC.SL
+name: Sword of Light
+yearsActive:
+- start: 2475
+ratingLevels:
+- A
+subCommands:
+- key: DC.SL.1
+  name: 1st Sword of Light
+  yearsActive:
+  - start: 2475
+  deployments:
+  - year: 2765
+    world: Capra
+  - year: 3085
+    world: Sverdlovsk
+  - year: 3145
+    world: Kiamba
+- key: DC.SL.10
+  name: 10th Sword of Light
+  yearsActive:
+  - start: 2475
+- key: DC.SL.11
+  name: 11th Sword of Light
+  yearsActive:
+  - start: 2475
+- key: DC.SL.12
+  name: 12th Sword of Light
+  yearsActive:
+  - start: 2475
+- key: DC.SL.15
+  name: 15th Sword of Light
+  yearsActive:
+  - start: 2475
+    end: 2899
+- key: DC.SL.2
+  name: 2nd Sword of Light
+  deployments:
+  - year: 2765
+    world: Luthien
+  - year: 3145
+    world: Luthien
+- key: DC.SL.3
+  name: 3rd Sword of Light
+- key: DC.SL.4
+  name: 4th Sword of Light
+  deployments:
+  - year: 2765
+    world: Luthien
+  - year: 3145
+    world: Irece
+- key: DC.SL.5
+  name: 5th Sword of Light
+  yearsActive:
+  - start: 2796
+  deployments:
+  - year: 2765
+    world: Awano
+  - year: 3145
+    world: Monroe
+- key: DC.SL.6
+  name: 6th Sword of Light
+  yearsActive:
+  - start: 2786
+    end: 2821
+- key: DC.SL.7
+  name: 7th Sword of Light
+  yearsActive:
+  - start: 2475
+  deployments:
+  - year: 2765
+    world: Goito
+  - year: 3085
+    world: Thestria
+  - year: 3145
+    world: Robinson
+- key: DC.SL.8
+  name: 8th Sword of Light
+  yearsActive:
+  - start: 2475
+  deployments:
+  - year: 3085
+    world: Coudoux
+  - year: 3145
+    world: Robinson
+- key: DC.SL.9
+  name: 9th Sword of Light
+  yearsActive:
+  - start: 3075
+    end: 3082

@@ -1,0 +1,29 @@
+key: CC.SIS
+name: St. Ives Sentinels
+yearsActive:
+- start: 3062
+ratingLevels:
+- B
+subCommands:
+- key: CC.SIS.1
+  name: 1st St. Ives Sentinels
+  yearsActive:
+  - start: 3062
+- key: CC.SIS.2
+  name: 2nd St. Ives Sentinels
+  yearsActive:
+  - start: 3062
+  deployments:
+  - year: 3145
+    world: Highspire
+- key: CC.SIS.3
+  name: 3rd St. Ives Sentinels
+  yearsActive:
+  - start: 3062
+  deployments:
+  - year: 3145
+    world: Remshield
+- key: CC.SIS.4
+  name: 4th St. Ives Sentinels
+  yearsActive:
+  - start: 3062

@@ -1,0 +1,90 @@
+key: FWL.RCG
+name: Rim Commonality Guards
+yearsActive:
+- start: 3139
+ratingLevels:
+- C
+subCommands:
+- key: FWL.RCG.1
+  name: 1st Rim Commonality Guards
+  yearsActive:
+  - start: 3066
+  factionLeaders:
+  - firstName: Obadiah
+    surname: Chowla
+    startYear: 3085
+  - firstName: Johnson
+    surname: Logan
+    gender: MALE
+    startYear: 3145
+  deployments:
+  - year: 3085
+    world: Lesnovo
+- key: FWL.RCG.2
+  name: 2nd Rim Commonality Guards
+  yearsActive:
+  - start: 3080
+  factionLeaders:
+  - firstName: Ariel
+    surname: Peregrine-Simson
+    gender: MALE
+    startYear: 3085
+  - firstName: Elena
+    surname: McCarty
+    gender: FEMALE
+    startYear: 3145
+  deployments:
+  - year: 3085
+    world: Tohelet
+- key: FWL.RCG.3
+  name: 3rd Rim Commonality Guards
+  yearsActive:
+  - start: 3066
+  factionLeaders:
+  - firstName: Corvette
+    surname: Garret
+    startYear: 3085
+  - firstName: Alicia
+    surname: Michael
+    gender: FEMALE
+    startYear: 3145
+  deployments:
+  - year: 3085
+    world: Campoleone
+- key: FWL.RCG.4
+  name: 4th Rim Commonality Guards
+  yearsActive:
+  - start: 3066
+  factionLeaders:
+  - firstName: Stephanie
+    surname: Chipuisat
+    gender: FEMALE
+    startYear: 3085
+  - firstName: Tracy
+    surname: Bellumi
+    gender: FEMALE
+    startYear: 3145
+  deployments:
+  - year: 3085
+    world: Tematagi
+- key: FWL.RCG.5
+  name: 5th Rim Commonality Guards
+  yearsActive:
+  - start: 3101
+  factionLeaders:
+  - firstName: Wilburn
+    surname: Dotson
+    gender: MALE
+    startYear: 3145
+  deployments:
+  - year: 3145
+    world: Astrokaszy
+- key: FWL.RCG.6
+  name: 6th Rim Commonality Guards
+  yearsActive:
+  - start: 3145
+  factionLeaders:
+  - firstName: Hugh
+    surname: Bates
+    gender: MALE
+    startYear: 3145

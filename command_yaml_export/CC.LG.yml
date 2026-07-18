@@ -1,0 +1,19 @@
+key: CC.LG
+name: Liao Guards
+ratingLevels:
+- D
+subCommands:
+- key: CC.LG.1
+  name: 1st Liao Guards
+- key: CC.LG.2
+  name: 2nd Liao Guards
+- key: CC.LG.3
+  name: 3rd Liao Guards
+  deployments:
+  - year: 3145
+    world: Zion
+- key: CC.LG.4
+  name: 4th Liao Guards
+  deployments:
+  - year: 3145
+    world: Tall Trees

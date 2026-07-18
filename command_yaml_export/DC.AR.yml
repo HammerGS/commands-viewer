@@ -1,0 +1,56 @@
+key: DC.AR
+name: Alshain Regulars
+yearsActive:
+- start: 3035
+ratingLevels:
+- D
+subCommands:
+- key: DC.AR.1
+  name: 1st Alshain Regulars
+  yearsActive:
+  - start: 3035
+    end: 3050
+- key: DC.AR.10
+  name: 10th Alshain Regulars
+  yearsActive:
+  - start: 3035
+    end: 3050
+- key: DC.AR.11
+  name: 11th Alshain Regulars
+  yearsActive:
+  - start: 3035
+- key: DC.AR.2
+  name: 2nd Alshain Regulars
+  yearsActive:
+  - start: 3035
+    end: 3050
+- key: DC.AR.3
+  name: 3rd Alshain Regulars
+  yearsActive:
+  - start: 3035
+- key: DC.AR.4
+  name: 4th Alshain Regulars
+  yearsActive:
+  - start: 3035
+- key: DC.AR.5
+  name: 5th Alshain Regulars
+  yearsActive:
+  - start: 3035
+- key: DC.AR.6
+  name: 6th Alshain Regulars
+  yearsActive:
+  - start: 3035
+    end: 3051
+- key: DC.AR.7
+  name: 7th Alshain Regulars
+  yearsActive:
+  - start: 3035
+- key: DC.AR.8
+  name: 8th Alshain Regulars
+  yearsActive:
+  - start: 3035
+- key: DC.AR.9
+  name: 9th Alshain Regulars
+  yearsActive:
+  - start: 3035
+    end: 3050

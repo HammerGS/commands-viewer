@@ -1,0 +1,39 @@
+key: FS.NIC
+name: New Ivaarsen Chasseurs
+yearsActive:
+- start: 3020
+ratingLevels:
+- B
+subCommands:
+- key: FS.NIC.1
+  name: 1st New Ivaarsen Chasseurs
+  yearsActive:
+  - start: 3020
+  factionLeaders:
+  - title: Marshal
+    firstName: Nicholas
+    surname: Stephenson
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: New Ivaarsen
+  - year: 3085
+    world: McComb
+  - year: 3145
+    world: Exeter
+- key: FS.NIC.2
+  name: 2nd New Ivaarsen Chasseurs
+  yearsActive:
+  - start: 3020
+  factionLeaders:
+  - title: Colonel
+    firstName: Reginald
+    surname: Stephenson
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: New Valencia
+  - year: 3145
+    world: Sun Prairie

@@ -1,0 +1,11 @@
+key: CC.DC
+name: Death Commandos
+yearsActive:
+- start: 2988
+ratingLevels:
+- A
+deployments:
+- year: 3085
+  world: Sian
+- year: 3145
+  world: Sian

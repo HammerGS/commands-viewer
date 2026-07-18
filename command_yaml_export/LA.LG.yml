@@ -1,0 +1,210 @@
+key: LA.LG
+name: Lyran Guards
+yearsActive:
+- start: 2341
+ratingLevels:
+- D
+subCommands:
+- key: LA.LG.1
+  name: 1st Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 3050
+- key: LA.LG.10
+  name: 10th Lyran Guards
+  yearsActive:
+  - start: 2341
+- key: LA.LG.11
+  name: 11th Lyran Guards
+  yearsActive:
+  - start: 2341
+  deployments:
+  - year: 3145
+    world: Lancaster
+- key: LA.LG.12
+  name: 12th Lyran Guards
+  yearsActive:
+  - start: 2341
+  deployments:
+  - year: 3145
+    world: Vindemiatrix
+- key: LA.LG.13
+  name: 13th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 3057
+- key: LA.LG.14
+  name: 14th Lyran Guards
+  yearsActive:
+  - start: 2341
+  deployments:
+  - year: 3085
+    world: Solaris VII
+- key: LA.LG.15
+  name: 15th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 3068
+- key: LA.LG.16
+  name: 16th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.LG.17
+  name: 17th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.LG.18
+  name: 18th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.LG.19
+  name: 19th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 3052
+- key: LA.LG.2
+  name: 2nd Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2789
+  deployments:
+  - year: 3085
+    world: Melissia
+- key: LA.LG.20
+  name: 20th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.LG.21
+  name: 21st Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.LG.23
+  name: 23rd Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.LG.24
+  name: 24th Lyran Guards
+  yearsActive:
+  - start: 2341
+- key: LA.LG.26
+  name: 26th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 3070
+- key: LA.LG.29
+  name: 29th Lyran Guards
+  yearsActive:
+  - start: 2341
+- key: LA.LG.3
+  name: 3rd Lyran Guards
+  yearsActive:
+  - start: 2341
+  deployments:
+  - year: 3085
+    world: Port Moseby
+- key: LA.LG.30
+  name: 30th Lyran Guards
+  yearsActive:
+  - start: 2341
+- key: LA.LG.31
+  name: 31st Lyran Guards
+  yearsActive:
+  - start: 2341
+- key: LA.LG.32
+  name: 32nd Lyran Guards
+  yearsActive:
+  - start: 2341
+- key: LA.LG.33
+  name: 33rd Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.LG.35
+  name: 35th Lyran Guards
+  yearsActive:
+  - start: 2341
+- key: LA.LG.36
+  name: 36th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 3068
+- key: LA.LG.39
+  name: 39th Lyran Guards
+  yearsActive:
+  - start: 2341
+- key: LA.LG.4
+  name: 4th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 3145
+- key: LA.LG.40
+  name: 40th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.LG.41
+  name: 41st Lyran Guards
+  yearsActive:
+  - start: 2341
+- key: LA.LG.43
+  name: 43rd Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.LG.44
+  name: 44th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.LG.45
+  name: 45th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.LG.5
+  name: 5th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2810
+  deployments:
+  - year: 3085
+    world: Hesperus II
+  - year: 3145
+    world: Alma Alta
+- key: LA.LG.53
+  name: 53rd Lyran Guards
+  yearsActive:
+  - start: 2341
+- key: LA.LG.54
+  name: 54th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2810
+- key: LA.LG.6
+  name: 6th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 3070
+- key: LA.LG.7
+  name: 7th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 3145
+- key: LA.LG.8
+  name: 8th Lyran Guards
+  yearsActive:
+  - start: 2341
+  deployments:
+  - year: 3145
+    world: Veckholm
+- key: LA.LG.9
+  name: 9th Lyran Guards
+  yearsActive:
+  - start: 2341
+    end: 2850

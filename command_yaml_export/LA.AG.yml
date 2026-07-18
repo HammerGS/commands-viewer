@@ -1,0 +1,142 @@
+key: LA.AG
+name: Arcturan Guards
+yearsActive:
+- start: 2341
+ratingLevels:
+- C
+subCommands:
+- key: LA.AG.1
+  name: 1st Arcturan Guards
+  yearsActive:
+  - start: 2341
+- key: LA.AG.10
+  name: 10th Arcturan Guards
+  yearsActive:
+  - start: 2341
+- key: LA.AG.11
+  name: 11th Arcturan Guards
+  yearsActive:
+  - start: 2341
+    end: 3068
+- key: LA.AG.12
+  name: 12th Arcturan Guards
+  yearsActive:
+  - start: 2341
+- key: LA.AG.13
+  name: 13th Arcturan Guards
+  yearsActive:
+  - start: 2341
+- key: LA.AG.14
+  name: 14th Arcturan Guards
+  yearsActive:
+  - start: 2341
+- key: LA.AG.15
+  name: 15th Arcturan Guards
+  yearsActive:
+  - start: 2341
+  deployments:
+  - year: 3085
+    world: Arcturus
+  - year: 3145
+    world: Tharkad
+- key: LA.AG.16
+  name: 16th Arcturan Guards
+  yearsActive:
+  - start: 2341
+- key: LA.AG.17
+  name: 17th Arcturan Guards
+  yearsActive:
+  - start: 2341
+  deployments:
+  - year: 3085
+    world: Arcturus
+- key: LA.AG.18
+  name: 18th Arcturan Guards
+  yearsActive:
+  - start: 2341
+- key: LA.AG.19
+  name: 19th Arcturan Guards
+  yearsActive:
+  - start: 2341
+    end: 3070
+- key: LA.AG.2
+  name: 2nd Arcturan Guards
+  yearsActive:
+  - start: 2341
+    end: 2810
+- key: LA.AG.20
+  name: 20th Arcturan Guards
+  yearsActive:
+  - start: 2341
+    end: 3145
+  deployments:
+  - year: 3085
+    world: Ford
+- key: LA.AG.21
+  name: 21st Arcturan Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.AG.22
+  name: 22nd Arcturan Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.AG.23
+  name: 23rd Arcturan Guards
+  yearsActive:
+  - start: 2341
+  deployments:
+  - year: 3085
+    world: Loric
+  - year: 3145
+    world: Hesperus II
+- key: LA.AG.24
+  name: 24th Arcturan Guards
+  yearsActive:
+  - start: 2341
+    end: 3050
+- key: LA.AG.25
+  name: 25th Arcturan Guards
+  yearsActive:
+  - start: 2341
+    end: 3145
+  deployments:
+  - year: 3085
+    world: Timbuktu
+- key: LA.AG.26
+  name: 26th Arcturan Guards
+  yearsActive:
+  - start: 2341
+  deployments:
+  - year: 3145
+    world: Kandersteg
+- key: LA.AG.3
+  name: 3rd Arcturan Guards
+  yearsActive:
+  - start: 2341
+- key: LA.AG.4
+  name: 4th Arcturan Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.AG.5
+  name: 5th Arcturan Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.AG.6
+  name: 6th Arcturan Guards
+  yearsActive:
+  - start: 2341
+    end: 2850
+- key: LA.AG.8
+  name: 8th Arcturan Guards
+  yearsActive:
+  - start: 2341
+    end: 3050
+- key: LA.AG.9
+  name: 9th Arcturan Guards
+  yearsActive:
+  - start: 2341
+    end: 3068

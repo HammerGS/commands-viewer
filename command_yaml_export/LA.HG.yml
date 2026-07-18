@@ -1,0 +1,27 @@
+key: LA.HG
+name: Hesperus guards
+yearsActive:
+- start: 2755
+ratingLevels:
+- F
+subCommands:
+- key: LA.HG.1
+  name: 1st Hesperus guards
+  yearsActive:
+  - start: 2755
+- key: LA.HG.11
+  name: 11th Hesperus guards
+  yearsActive:
+  - start: 2755
+- key: LA.HG.4
+  name: 4th Hesperus guards
+  yearsActive:
+  - start: 2755
+- key: LA.HG.6
+  name: 6th Hesperus guards
+  yearsActive:
+  - start: 2755
+- key: LA.HG.9
+  name: 9th Hesperus guards
+  yearsActive:
+  - start: 2755

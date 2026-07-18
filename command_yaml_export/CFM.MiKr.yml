@@ -1,0 +1,28 @@
+key: CFM.MiKr
+name: Kindraa Mick-Kreese
+yearsActive:
+- start: 2807
+  end: 3067
+ratingLevels:
+- Provisional
+subCommands:
+- key: CFM.MiKr.11BF
+  name: 11th Battle Force
+  yearsActive:
+  - start: 3059
+- key: CFM.MiKr.23AAF
+  name: 23rd Air Assault Force
+  yearsActive:
+  - start: 3059
+- key: CFM.MiKr.32VBC
+  name: 32nd Vanguard Battle Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.MiKr.4EAF
+  name: 4th Elemental Assault Force
+  yearsActive:
+  - start: 3059
+- key: CFM.MiKr.KCB
+  name: Kindraa Command Binary
+  yearsActive:
+  - start: 3059

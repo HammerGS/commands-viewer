@@ -1,0 +1,28 @@
+key: CFM.MaC
+name: Kindraa Mattila-Carrol
+yearsActive:
+- start: 2807
+  end: 3073
+ratingLevels:
+- Provisional
+subCommands:
+- key: CFM.MaC.202FC
+  name: 202nd Firebrand Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.MaC.301FC
+  name: 301st Firebrand Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.MaC.61FC
+  name: 61st Firestorm Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.MaC.71FC
+  name: 71st Firestorm Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.MaC.KCB
+  name: Kindraa Command Binary
+  yearsActive:
+  - start: 3059

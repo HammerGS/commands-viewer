@@ -1,0 +1,1054 @@
+export_key,name,nameChanges,yearsActive,ratingLevels,factionLeaders,deployments
+CC.AH,Andurien Hussars,0,1,1,0,0
+CC.AH.1,1st Andurien Hussars,0,1,0,0,0
+CC.AH.10,10th Andurien Hussars,0,1,0,0,0
+CC.AH.11,11th Andurien Hussars,0,1,0,0,0
+CC.AH.12,12th Andurien Hussars,0,1,0,0,0
+CC.AH.2,2nd Andurien Hussars,0,1,0,0,0
+CC.AH.3,3rd Andurien Hussars,0,1,0,0,0
+CC.AH.4,4th Andurien Hussars,0,1,0,0,0
+CC.AH.5,5th Andurien Hussars,0,1,0,0,0
+CC.AH.6,6th Andurien Hussars,0,1,0,0,0
+CC.AH.7,7th Andurien Hussars,0,1,0,0,0
+CC.AH.8,8th Andurien Hussars,0,1,0,0,0
+CC.AH.9,9th Andurien Hussars,0,1,0,0,0
+CC.CB,Capellan Brigade,0,1,1,0,0
+CC.CC,Capellan Chargers,0,0,1,0,0
+CC.CC.1,1st Capellan Chargers,0,0,0,0,0
+CC.CC.2,2nd Capellan Chargers,0,0,0,0,0
+CC.CC.3,3rd Capellan Chargers,0,0,0,0,1
+CC.CC.4,4th Capellan Chargers,0,0,0,0,1
+CC.CC.5,5th Capellan Chargers,0,0,0,0,1
+CC.CC.6,6th Capellan Chargers,0,0,0,0,0
+CC.CC.7,7th Capellan Chargers,0,0,0,0,0
+CC.CDF,Capellan Defense Force,0,1,1,0,0
+CC.CDF.1,1st Capellan Defense Force,0,1,0,0,1
+CC.CDF.2,2nd Capellan Defense Force,0,1,0,0,1
+CC.CDF.3,3rd Capellan Defense Force,0,1,0,0,0
+CC.CDF.4,4th Capellan Defense Force,0,1,0,0,2
+CC.CDF.5,5th Capellan Defense Force,0,1,0,0,1
+CC.CDF.6,6th Capellan Defense Force,0,1,0,0,1
+CC.CDF.7,7th Capellan Defense Force,0,1,0,0,1
+CC.CH,Capellan Hussars,0,1,1,0,0
+CC.CHG,Capellan Home Guard,0,1,1,0,1
+CC.CHO,Citizens' Honored,0,1,1,0,0
+CC.CHdLanc,Red Lancers,0,1,1,4,7
+CC.CHduHea,Andurien Heavy Guard,0,1,1,0,1
+CC.CHefGua,Prefectorate Guard,0,1,1,0,2
+CC.CHesTit,Ares Titans,0,1,1,0,1
+CC.CHrsTiko,Marshals Of Tikonov,0,0,1,0,2
+CC.CHyfHuss,Gryff's Hussars,0,1,1,0,1
+CC.CR,Chesterton Regulars,0,1,1,0,0
+CC.CRC,Confederation Reserve Cavalry,0,1,1,0,0
+CC.CRC.1,1st Confederation Reserve Cavalry,0,1,0,0,0
+CC.CRC.10,10th Confederation Reserve Cavalry,0,1,0,0,0
+CC.CRC.11,11th Confederation Reserve Cavalry,0,1,0,0,0
+CC.CRC.2,2nd Confederation Reserve Cavalry,0,1,0,0,0
+CC.CRC.3,3rd Confederation Reserve Cavalry,0,1,0,0,0
+CC.CRC.4,4th Confederation Reserve Cavalry,0,1,0,0,1
+CC.CRC.5,5th Confederation Reserve Cavalry,0,1,0,0,1
+CC.CRC.6,6th Confederation Reserve Cavalry,0,1,0,0,0
+CC.CRC.7,7th Confederation Reserve Cavalry,0,1,0,0,2
+CC.CRC.8,8th Confederation Reserve Cavalry,0,1,0,0,1
+CC.CRC.9,9th Confederation Reserve Cavalry,0,1,0,0,1
+CC.DC,Death Commandos,0,1,1,0,2
+CC.LCC,Liao Chang-Cheng,0,1,1,0,0
+CC.LG,Liao Guards,0,0,1,0,0
+CC.LG.1,1st Liao Guards,0,0,0,0,0
+CC.LG.2,2nd Liao Guards,0,0,0,0,0
+CC.LG.3,3rd Liao Guards,0,0,0,0,1
+CC.LG.4,4th Liao Guards,0,0,0,0,1
+CC.LL,Liao Lancers,0,1,1,0,0
+CC.LL.1,1st Liao Lancers,0,1,0,0,0
+CC.LL.10,10th Liao Lancers,0,1,0,0,0
+CC.LL.11,11th Liao Lancers,0,1,0,0,0
+CC.LL.12,12th Liao Lancers,0,1,0,0,0
+CC.LL.13,13th Liao Lancers,0,1,0,0,0
+CC.LL.14,14th Liao Lancers,0,1,0,0,0
+CC.LL.15,15th Liao Lancers,0,1,0,0,0
+CC.LL.16,16th Liao Lancers,0,1,0,0,0
+CC.LL.2,2nd Liao Lancers,0,1,0,0,0
+CC.LL.3,3rd Liao Lancers,0,1,0,0,0
+CC.LL.4,4th Liao Lancers,0,1,0,0,0
+CC.LL.5,5th Liao Lancers,0,1,0,0,0
+CC.LL.6,6th Liao Lancers,0,1,0,0,0
+CC.LL.7,7th Liao Lancers,0,1,0,0,0
+CC.LL.8,8th Liao Lancers,0,1,0,0,0
+CC.LL.9,9th Liao Lancers,0,1,0,0,0
+CC.MAC,McCarron's Armored Cavalry,0,1,1,0,0
+CC.MAC.1,1st Mccarron's Armored Cavalry,0,1,0,0,0
+CC.MAC.2,2nd Mccarron's Armored Cavalry,0,1,0,0,0
+CC.MAC.3,3rd Mccarron's Armored Cavalry,0,1,0,0,0
+CC.MAC.4,4th Mccarron's Armored Cavalry,0,1,0,0,0
+CC.MAC.5,5th Mccarron's Armored Cavalry,0,1,0,0,0
+CC.MAC.6,6th Mccarron's Armored Cavalry,0,1,0,0,0
+CC.SIAC,St. Ives Armored Cavalry,0,1,1,0,0
+CC.SIJ,St. Ives Janissaries,0,1,1,0,0
+CC.SIJ.1,1st St. Ives Janissaries,0,1,0,0,0
+CC.SIJ.2,2nd St. Ives Janissaries,0,1,0,0,0
+CC.SIS,St. Ives Sentinels,0,1,1,0,0
+CC.SIS.1,1st St. Ives Sentinels,0,1,0,0,0
+CC.SIS.2,2nd St. Ives Sentinels,0,1,0,0,1
+CC.SIS.3,3rd St. Ives Sentinels,0,1,0,0,1
+CC.SIS.4,4th St. Ives Sentinels,0,1,0,0,0
+CC.SSB,Sarna Sabres Brigade,0,1,1,0,0
+CC.TG,Tikonov Guards,0,1,1,0,0
+CC.TG.1,1st Tikonov Guards,0,1,0,0,1
+CC.TG.2,2nd Tikonov Guards,0,1,0,0,0
+CC.TG.3,3rd Tikonov Guards,0,1,0,0,0
+CC.TG.4,4th Tikonov Guards,0,1,0,0,0
+CC.TL,Tikonov Lancers,0,1,1,0,0
+CC.TL.1,1st Tikonov Lancers,0,1,0,0,0
+CC.TL.2,2nd Tikonov Lancers,0,1,0,0,0
+CC.TL.3,3rd Tikonov Lancers,0,1,0,0,0
+CC.TL.4,4th Tikonov Lancers,0,1,0,0,0
+CC.TL.5,5th Tikonov Lancers,0,1,0,0,0
+CC.TL.6,6th Tikonov Lancers,0,1,0,0,0
+CC.TL.7,7th Tikonov Lancers,0,1,0,0,0
+CC.TL.8,8th Tikonov Lancers,0,1,0,0,0
+CC.VCR,Victoria Rangers,0,1,1,0,0
+CC.VCR.1,1st Victoria Rangers,0,1,0,0,0
+CC.VCR.2,2nd Victoria Rangers,0,1,0,0,1
+CC.VCR.3,3rd Victoria Rangers,0,1,0,0,0
+CC.VCR.4,4th Victoria Rangers,0,1,0,0,1
+CC.VCR.5,5th Victoria Rangers,0,1,0,0,1
+CC.pm,Planetary Militia,0,1,1,0,0
+CFM.BG,Kindraa Beyl-Grant,0,1,1,0,0
+CFM.BG.17AC,17th Auxiliary Cluster,0,1,0,0,0
+CFM.BG.31AC,31st Auxiliary Cluster,0,1,0,0,0
+CFM.BG.42BC,42nd Battle Cluster,0,1,0,0,0
+CFM.BG.87MA,87th Mandrill Airborne,0,1,0,0,0
+CFM.BG.KCB,Kindraa Command Binary,0,1,0,0,0
+CFM.FT,Kindraa Faraday-Tanaga,0,1,1,0,0
+CFM.FT.12SC,12th Support Cluster,0,1,0,0,0
+CFM.FT.16AC,16th Assault Cluster,0,1,0,0,0
+CFM.FT.1BC,1st Battle Cluster,0,1,0,0,0
+CFM.FT.3BC,3rd Battle Cluster,0,1,0,0,0
+CFM.FT.KCT,Kindraa Command Trinary,0,1,0,0,0
+CFM.Kl,Kindraa Kline,0,1,1,0,0
+CFM.Kl.21VBC,21st Vanguard Battle Cluster,0,1,0,0,0
+CFM.Kl.27VAC,27th Vanguard Assault Cluster,0,1,0,0,0
+CFM.Kl.31VSC,31st Vanguard Striker Cluster,0,1,0,0,0
+CFM.Kl.42VBC,42nd Vanguard Battle Cluster,0,1,0,0,0
+CFM.Kl.KCC,Kindraa Command Cluster,0,1,0,0,0
+CFM.MaC,Kindraa Mattila-Carrol,0,1,1,0,0
+CFM.MaC.202FC,202nd Firebrand Cluster,0,1,0,0,0
+CFM.MaC.301FC,301st Firebrand Cluster,0,1,0,0,0
+CFM.MaC.61FC,61st Firestorm Cluster,0,1,0,0,0
+CFM.MaC.71FC,71st Firestorm Cluster,0,1,0,0,0
+CFM.MaC.KCB,Kindraa Command Binary,0,1,0,0,0
+CFM.MiKr,Kindraa Mick-Kreese,0,1,1,0,0
+CFM.MiKr.11BF,11th Battle Force,0,1,0,0,0
+CFM.MiKr.23AAF,23rd Air Assault Force,0,1,0,0,0
+CFM.MiKr.32VBC,32nd Vanguard Battle Cluster,0,1,0,0,0
+CFM.MiKr.4EAF,4th Elemental Assault Force,0,1,0,0,0
+CFM.MiKr.KCB,Kindraa Command Binary,0,1,0,0,0
+CFM.MiKrKl,Kindraa Mick-Kreese-Kline,0,1,1,0,0
+CFM.P,Kindraa Payne,0,1,1,0,0
+CFM.P.1BP,1st Battle Payne,0,1,0,0,0
+CFM.P.1SP,1st Striker Payne,0,1,0,0,0
+CFM.P.2BP,2nd Battle Payne,0,1,0,0,0
+CFM.P.KCT,Kindraa Command Trinary,0,1,0,0,0
+CFM.PBG,Kindraa Payne-Beyl-Grant,0,1,1,0,0
+CFM.S,Kindraa Sainze,0,1,1,0,0
+CFM.S.14SRGB,14th Sainze Rear Guard Battle Cluster,0,1,0,0,0
+CFM.S.19SRGS,19th Sainze Rear Guard Striker Cluster,0,1,0,0,0
+CFM.S.3SHGB,3rd Sainze Honor Guard Battle Cluster,0,1,0,0,0
+CFM.S.53AC,53rd Assault Cluster,0,1,0,0,0
+CFM.S.7SHGS,7th Sainze Honor Guard Striker Cluster,0,1,0,0,0
+CFM.S.KCT,Kindraa Command Trinary,0,1,0,0,0
+CFM.SmJ,Kindraa Smythe-Jewel,0,1,1,0,0
+CFM.SmJ.2JSC,2nd Jewel Strike Cluster,0,1,0,0,0
+CFM.SmJ.84AC,84th Assault Cluster,0,1,0,0,0
+CFM.SmJ.99SC,99th Support Cluster,0,1,0,0,0
+CGB.FRR,Kungsarme,0,1,1,0,0
+CJF.TA,Turkina Ascendancy,0,1,1,0,0
+CLAN.GC,Grand Council (Ebon Keshik),0,1,1,0,0
+CLAN.HW,Clan - Homeworld,0,1,1,0,0
+CLAN.IS,Clan - Inner Sphere,0,1,1,0,0
+CS.EC,Explorer Corps,0,1,1,0,0
+DA.pm,Planetary Militia,0,1,1,0,0
+DC.AL,Arkab Legions,0,1,1,0,0
+DC.ALAG,Amphigean Light Assault Group,0,1,1,0,0
+DC.ALAG.1,1st Amphigean Light Assault Group,0,1,0,0,0
+DC.ALAG.2,2nd Amphigean Light Assault Group,0,1,0,0,0
+DC.ALAG.3,3rd Amphigean Light Assault Group,0,1,0,0,0
+DC.ALAG.4,4th Amphigean Light Assault Group,0,1,0,0,0
+DC.ALAG.5,5th Amphigean Light Assault Group,0,1,0,0,0
+DC.ALAG.6,6th Amphigean Light Assault Group,0,1,0,0,0
+DC.ALAG.7,7th Amphigean Light Assault Group,0,1,0,0,0
+DC.AR,Alshain Regulars,0,1,1,0,0
+DC.AR.1,1st Alshain Regulars,0,1,0,0,0
+DC.AR.10,10th Alshain Regulars,0,1,0,0,0
+DC.AR.11,11th Alshain Regulars,0,1,0,0,0
+DC.AR.2,2nd Alshain Regulars,0,1,0,0,0
+DC.AR.3,3rd Alshain Regulars,0,1,0,0,0
+DC.AR.4,4th Alshain Regulars,0,1,0,0,0
+DC.AR.5,5th Alshain Regulars,0,1,0,0,0
+DC.AR.6,6th Alshain Regulars,0,1,0,0,0
+DC.AR.7,7th Alshain Regulars,0,1,0,0,0
+DC.AR.8,8th Alshain Regulars,0,1,0,0,0
+DC.AR.9,9th Alshain Regulars,0,1,0,0,0
+DC.ATL,An Ting Legion,0,1,1,0,0
+DC.ATL.1,1st An Ting Legion,0,1,0,0,0
+DC.ATL.2,2nd An Ting Legion,0,1,0,0,1
+DC.ATL.3,3rd An Ting Legion,0,1,0,0,1
+DC.ATL.4,4th An Ting Legion,0,1,0,0,0
+DC.ATL.5,5th An Ting Legion,0,1,0,0,0
+DC.ATL.6,6th An Ting Legion,0,1,0,0,0
+DC.BR,Benjamin Regulars,0,1,1,0,0
+DC.BR.1,1st Benjamin Regulars,0,1,0,0,0
+DC.BR.10,10th Benjamin Regulars,0,1,0,0,0
+DC.BR.11,11th Benjamin Regulars,0,1,0,0,0
+DC.BR.12,12th Benjamin Regulars,0,1,0,0,0
+DC.BR.13,13th Benjamin Regulars,0,1,0,0,0
+DC.BR.14,14th Benjamin Regulars,0,1,0,0,0
+DC.BR.15,15th Benjamin Regulars,0,1,0,0,0
+DC.BR.16,16th Benjamin Regulars,0,1,0,0,0
+DC.BR.17,17th Benjamin Regulars,0,1,0,0,2
+DC.BR.18,18th Benjamin Regulars,0,1,0,0,0
+DC.BR.19,19th Benjamin Regulars,0,1,0,0,0
+DC.BR.2,2nd Benjamin Regulars,0,1,0,0,2
+DC.BR.21,21st Benjamin Regulars,0,1,0,0,0
+DC.BR.22,22nd Benjamin Regulars,0,1,0,0,0
+DC.BR.3,3rd Benjamin Regulars,0,1,0,0,0
+DC.BR.4,4th Benjamin Regulars,0,1,0,0,4
+DC.BR.43,43rd Benjamin Regulars,0,1,0,0,2
+DC.BR.44,44th Benjamin Regulars,0,1,0,0,1
+DC.BR.45,45th Benjamin Regulars,0,1,0,0,1
+DC.BR.5,5th Benjamin Regulars,0,1,0,0,0
+DC.BR.6,6th Benjamin Regulars,0,1,0,0,1
+DC.BR.7,7th Benjamin Regulars,0,1,0,0,0
+DC.BR.8,8th Benjamin Regulars,0,1,0,0,0
+DC.BR.9,9th Benjamin Regulars,0,1,0,0,0
+DC.DR,Dieron Regulars,0,1,1,0,0
+DC.DR.1,1st Dieron Regulars,0,0,0,0,1
+DC.DR.10,10th Dieron Regulars,0,1,0,0,0
+DC.DR.11,11th Dieron Regulars,0,1,0,0,0
+DC.DR.12,12th Dieron Regulars,0,1,0,0,0
+DC.DR.13,13th Dieron Regulars,0,1,0,0,0
+DC.DR.14,14th Dieron Regulars,0,1,0,0,0
+DC.DR.15,15th Dieron Regulars,0,1,0,0,0
+DC.DR.16,16th Dieron Regulars,0,1,0,0,0
+DC.DR.17,17th Dieron Regulars,0,1,0,0,0
+DC.DR.18,18th Dieron Regulars,0,0,0,0,0
+DC.DR.19,19th Dieron Regulars,0,1,0,0,0
+DC.DR.2,2nd Dieron Regulars,0,1,0,0,1
+DC.DR.20,20th Dieron Regulars,0,1,0,0,0
+DC.DR.21,21st Dieron Regulars,0,1,0,0,0
+DC.DR.22,22nd Dieron Regulars,0,1,0,0,0
+DC.DR.23,23rd Dieron Regulars,0,1,0,0,0
+DC.DR.24,24th Dieron Regulars,0,1,0,0,0
+DC.DR.25,25th Dieron Regulars,0,1,0,0,0
+DC.DR.26,26th Dieron Regulars,0,1,0,0,0
+DC.DR.27,27th Dieron Regulars,0,1,0,0,0
+DC.DR.28,28th Dieron Regulars,0,1,0,0,0
+DC.DR.29,29th Dieron Regulars,0,1,0,0,0
+DC.DR.3,3rd Dieron Regulars,0,0,0,0,5
+DC.DR.30,30th Dieron Regulars,0,1,0,0,0
+DC.DR.31,31st Dieron Regulars,0,1,0,0,0
+DC.DR.32,32nd Dieron Regulars,0,1,0,0,0
+DC.DR.33,33rd Dieron Regulars,0,1,0,0,0
+DC.DR.34,34th Dieron Regulars,0,1,0,0,0
+DC.DR.35,35th Dieron Regulars,0,1,0,0,0
+DC.DR.36,36th Dieron Regulars,0,1,0,0,0
+DC.DR.38,38th Dieron Regulars,0,1,0,0,0
+DC.DR.4,4th Dieron Regulars,0,0,0,0,0
+DC.DR.40,40th Dieron Regulars,0,1,0,0,0
+DC.DR.41,41st Dieron Regulars,0,1,0,0,0
+DC.DR.42,42nd Dieron Regulars,0,1,0,0,0
+DC.DR.44,44th Dieron Regulars,0,1,0,0,0
+DC.DR.45,45th Dieron Regulars,0,1,0,0,0
+DC.DR.5,5th Dieron Regulars,0,0,0,0,0
+DC.DR.6,6th Dieron Regulars,0,1,0,0,0
+DC.DR.7,7th Dieron Regulars,0,1,0,0,0
+DC.DR.8,8th Dieron Regulars,0,0,0,0,0
+DC.DR.9,9th Dieron Regulars,0,1,0,0,0
+DC.GEN,Genyosha,0,1,1,0,0
+DC.GEN.1,1st Genyosha,0,1,0,0,2
+DC.GEN.2,2nd Genyosha,0,1,0,0,1
+DC.GHO,Ghost Regiments,0,1,1,0,0
+DC.GHO.1,1st Ghost Regiments,0,1,0,0,2
+DC.GHO.10,10th Ghost Regiments,0,1,0,0,0
+DC.GHO.11,11th Ghost Regiments,0,1,0,0,2
+DC.GHO.12,12th Ghost Regiments,0,1,0,0,0
+DC.GHO.2,2nd Ghost Regiments,0,1,0,0,0
+DC.GHO.3,3rd Ghost Regiments,0,1,0,0,0
+DC.GHO.4,4th Ghost Regiments,0,1,0,0,0
+DC.GHO.5,5th Ghost Regiments,0,1,0,0,1
+DC.GHO.6,6th Ghost Regiments,0,1,0,0,0
+DC.GHO.7,7th Ghost Regiments,0,1,0,0,2
+DC.GHO.8,8th Ghost Regiments,0,1,0,0,0
+DC.GHO.9,9th Ghost Regiments,0,1,0,0,0
+DC.GR,Galedon Regulars,0,1,0,0,0
+DC.GR.1,1st Galedon Regulars,0,1,0,0,0
+DC.GR.10,10th Galedon Regulars,0,1,0,0,2
+DC.GR.11,11th Galedon Regulars,0,1,0,0,0
+DC.GR.12,12th Galedon Regulars,0,1,0,0,0
+DC.GR.13,13th Galedon Regulars,0,1,0,0,0
+DC.GR.14,14th Galedon Regulars,0,1,0,0,0
+DC.GR.15,15th Galedon Regulars,0,1,0,0,0
+DC.GR.16,16th Galedon Regulars,0,1,0,0,2
+DC.GR.17,17th Galedon Regulars,0,1,0,0,5
+DC.GR.18,18th Galedon Regulars,0,1,0,0,0
+DC.GR.19,19th Galedon Regulars,0,1,0,0,7
+DC.GR.2,2nd Galedon Regulars,0,1,0,0,0
+DC.GR.20,20th Galedon Regulars,0,1,0,0,0
+DC.GR.21,21st Galedon Regulars,0,1,0,0,0
+DC.GR.22,22nd Galedon Regulars,0,1,0,0,0
+DC.GR.23,23rd Galedon Regulars,0,1,0,0,0
+DC.GR.24,24th Galedon Regulars,0,1,0,0,5
+DC.GR.27,27th Galedon Regulars,0,1,0,0,0
+DC.GR.29,29th Galedon Regulars,0,1,0,0,0
+DC.GR.3,3rd Galedon Regulars,0,1,0,0,0
+DC.GR.30,30th Galedon Regulars,0,1,0,0,0
+DC.GR.31,31st Galedon Regulars,0,1,0,0,0
+DC.GR.32,32nd Galedon Regulars,0,1,0,0,0
+DC.GR.33,33rd Galedon Regulars,0,1,0,0,0
+DC.GR.34,34th Galedon Regulars,0,1,0,0,0
+DC.GR.36,36th Galedon Regulars,0,1,0,0,0
+DC.GR.37,37th Galedon Regulars,0,1,0,0,0
+DC.GR.39,39th Galedon Regulars,0,1,0,0,0
+DC.GR.4,4th Galedon Regulars,0,1,0,0,5
+DC.GR.40,40th Galedon Regulars,0,1,0,0,0
+DC.GR.42,42nd Galedon Regulars,0,1,0,0,0
+DC.GR.5,5th Galedon Regulars,0,1,0,0,2
+DC.GR.6,6th Galedon Regulars,0,1,0,0,0
+DC.GR.7,7th Galedon Regulars,0,1,0,0,0
+DC.GR.8,8th Galedon Regulars,0,1,0,0,0
+DC.GR.9,9th Galedon Regulars,0,1,0,0,0
+DC.I,Izanagi Warriors,0,1,1,0,1
+DC.LV,Legion of Vega,0,1,0,0,0
+DC.LV.11,11th Legion of Vega,0,1,0,0,0
+DC.LV.14,14th Legion of Vega,0,1,0,0,0
+DC.LV.16,16th Legion of Vega,0,1,0,0,0
+DC.LV.2,2nd Legion of Vega,0,1,0,0,2
+DC.LV.7,7th Legion of Vega,0,1,0,0,2
+DC.LV.8,8th Legion of Vega,0,1,0,0,1
+DC.NS,Night Stalkers,0,1,1,0,0
+DC.NS.1,1st Night Stalkers,0,1,0,0,0
+DC.NS.2,2nd Night Stalkers,0,1,0,0,0
+DC.NS.3,3rd Night Stalkers,0,1,0,0,0
+DC.NSR,New Samarkand Regulars,0,1,0,0,0
+DC.NSR.1,1st New Samarkand Regulars,0,1,0,0,2
+DC.NSR.12,12th New Samarkand Regulars,0,1,0,0,1
+DC.NSR.2,2nd New Samarkand Regulars,0,1,0,0,2
+DC.NSR.20,20th New Samarkand Regulars,0,1,0,0,1
+DC.NSR.22,22nd New Samarkand Regulars,0,1,0,0,2
+DC.NSR.3,3rd New Samarkand Regulars,0,1,0,0,0
+DC.NSR.45,45th New Samarkand Regulars,0,1,0,0,2
+DC.NSR.7,7th New Samarkand Regulars,0,1,0,0,1
+DC.O,Otomo,0,1,1,0,1
+DC.PH,Proserpina Hussars,0,1,0,0,0
+DC.PH.1,1st Proserpina Hussars,0,1,0,0,0
+DC.PH.2,2nd Proserpina Hussars,0,1,0,0,0
+DC.PH.3,3rd Proserpina Hussars,0,1,0,0,0
+DC.PH.4,4th Proserpina Hussars,0,1,0,0,0
+DC.PH.7,7th Proserpina Hussars,0,1,0,0,0
+DC.PH.9,9th Proserpina Hussars,0,1,0,0,0
+DC.PR,Pesht Regulars,0,1,0,0,0
+DC.PR.1,1st Pesht Regulars,0,1,0,0,0
+DC.PR.10,10th Pesht Regulars,0,1,0,0,0
+DC.PR.11,11th Pesht Regulars,0,1,0,0,0
+DC.PR.17,17th Pesht Regulars,0,1,0,0,2
+DC.PR.19,19th Pesht Regulars,0,1,0,0,0
+DC.PR.2,2nd Pesht Regulars,0,1,0,0,0
+DC.PR.20,20th Pesht Regulars,0,1,0,0,1
+DC.PR.21,21st Pesht Regulars,0,1,0,0,0
+DC.PR.3,3rd Pesht Regulars,0,1,0,0,0
+DC.PR.4,4th Pesht Regulars,0,1,0,0,0
+DC.PR.5,5th Pesht Regulars,0,1,0,0,0
+DC.PR.6,6th Pesht Regulars,0,1,0,0,0
+DC.PR.7,7th Pesht Regulars,0,1,0,0,0
+DC.PR.9,9th Pesht Regulars,0,1,0,0,0
+DC.RR,Rasalhague Regulars,0,1,1,0,0
+DC.RR.1,1st Rasalhague Regulars,0,1,0,0,0
+DC.RR.10,10th Rasalhague Regulars,0,1,0,0,0
+DC.RR.11,11th Rasalhague Regulars,0,1,0,0,0
+DC.RR.12,12th Rasalhague Regulars,0,1,0,0,0
+DC.RR.13,13th Rasalhague Regulars,0,1,0,0,0
+DC.RR.14,14th Rasalhague Regulars,0,1,0,0,0
+DC.RR.15,15th Rasalhague Regulars,0,1,0,0,0
+DC.RR.16,16th Rasalhague Regulars,0,1,0,0,0
+DC.RR.17,17th Rasalhague Regulars,0,1,0,0,0
+DC.RR.18,18th Rasalhague Regulars,0,1,0,0,0
+DC.RR.19,19th Rasalhague Regulars,0,1,0,0,0
+DC.RR.2,2nd Rasalhague Regulars,0,1,0,0,0
+DC.RR.20,20th Rasalhague Regulars,0,1,0,0,0
+DC.RR.21,21st Rasalhague Regulars,0,1,0,0,0
+DC.RR.22,22nd Rasalhague Regulars,0,1,0,0,0
+DC.RR.23,23rd Rasalhague Regulars,0,1,0,0,0
+DC.RR.24,24th Rasalhague Regulars,0,1,0,0,0
+DC.RR.25,25th Rasalhague Regulars,0,1,0,0,0
+DC.RR.26,26th Rasalhague Regulars,0,1,0,0,0
+DC.RR.3,3rd Rasalhague Regulars,0,1,0,0,0
+DC.RR.4,4th Rasalhague Regulars,0,1,0,0,0
+DC.RR.5,5th Rasalhague Regulars,0,1,0,0,0
+DC.RR.6,6th Rasalhague Regulars,0,1,0,0,0
+DC.RR.7,7th Rasalhague Regulars,0,1,0,0,0
+DC.RR.8,8th Rasalhague Regulars,0,1,0,0,0
+DC.RR.9,9th Rasalhague Regulars,0,1,0,0,0
+DC.RYU,Ryuken,0,1,1,0,0
+DC.RYU.I,Ryuken-ichi,0,1,0,0,0
+DC.RYU.II,Ryuken-ni,0,1,0,2,2
+DC.RYU.III,Ryuken-san,0,1,0,2,2
+DC.RYU.IV,Ryuken-yon,0,1,0,0,0
+DC.RYU.V,Ryuken-go,0,2,0,1,1
+DC.RYU.VI,Ryuken-roku,0,1,0,2,2
+DC.RYU.VII,Ryuken-nana,0,1,0,1,1
+DC.RYU.VIII,Ryuken-hachi,0,1,0,1,1
+DC.SHIN,Shin Legion,0,1,0,0,0
+DC.SL,Sword of Light,0,1,1,0,0
+DC.SL.1,1st Sword of Light,0,1,0,0,3
+DC.SL.10,10th Sword of Light,0,1,0,0,0
+DC.SL.11,11th Sword of Light,0,1,0,0,0
+DC.SL.12,12th Sword of Light,0,1,0,0,0
+DC.SL.15,15th Sword of Light,0,1,0,0,0
+DC.SL.2,2nd Sword of Light,0,0,0,0,2
+DC.SL.3,3rd Sword of Light,0,0,0,0,0
+DC.SL.4,4th Sword of Light,0,0,0,0,2
+DC.SL.5,5th Sword of Light,0,1,0,0,2
+DC.SL.6,6th Sword of Light,0,1,0,0,0
+DC.SL.7,7th Sword of Light,0,1,0,0,3
+DC.SL.8,8th Sword of Light,0,1,0,0,2
+DC.SL.9,9th Sword of Light,0,1,0,0,0
+DC.SZC,Sun Zhang Academy,0,1,1,0,0
+DC.pm,Planetary Militia,0,1,1,0,0
+DTA.pm,Planetary Militia,0,1,1,0,0
+FC.FCC,Federated Commonwealth Corps,0,1,1,0,0
+FC.pm,Planetary Militia,0,1,1,0,0
+FS.AC,Arcadian Cuirassiers,0,1,1,0,0
+FS.AC.1,1st Arcadian Cuirassiers,0,1,0,0,0
+FS.AC.2,2nd Arcadian Cuirassiers,0,1,0,0,0
+FS.ACAD,Academy and Training Units,0,1,1,0,0
+FS.AH,Avalon Hussars,0,1,1,0,0
+FS.AH.1,1st Avalon Hussars,0,1,0,0,9
+FS.AH.10,10th Avalon Hussars,0,1,0,0,0
+FS.AH.11,11th Avalon Hussars,0,1,0,1,12
+FS.AH.12,12th Avalon Hussars,0,1,0,0,0
+FS.AH.13,13th Avalon Hussars,0,1,0,0,0
+FS.AH.14,14th Avalon Hussars,0,1,0,0,0
+FS.AH.15,15th Avalon Hussars,0,1,0,0,0
+FS.AH.16,16th Avalon Hussars,0,1,0,0,0
+FS.AH.17,17th Avalon Hussars,0,1,0,1,9
+FS.AH.18,18th Avalon Hussars,0,1,0,0,0
+FS.AH.2,2nd Avalon Hussars,0,1,0,0,2
+FS.AH.20,20th Avalon Hussars,0,1,0,1,17
+FS.AH.22,22nd Avalon Hussars,0,1,0,1,8
+FS.AH.23,23rd Avalon Hussars,0,1,0,0,0
+FS.AH.26,26th Avalon Hussars,0,1,0,0,0
+FS.AH.27,27th Avalon Hussars,0,1,0,0,0
+FS.AH.28,28th Avalon Hussars,0,1,0,0,0
+FS.AH.3,3rd Avalon Hussars,0,1,0,0,0
+FS.AH.33,33rd Avalon Hussars,0,1,0,1,7
+FS.AH.34,34th Avalon Hussars,0,1,0,0,0
+FS.AH.35,35th Avalon Hussars,0,1,0,0,0
+FS.AH.36,36th Avalon Hussars,0,1,0,0,0
+FS.AH.38,38th Avalon Hussars,0,1,0,0,0
+FS.AH.39,39th Avalon Hussars,0,1,0,1,5
+FS.AH.4,4th Avalon Hussars,0,1,0,0,0
+FS.AH.41,41st Avalon Hussars,0,1,0,1,3
+FS.AH.42,42nd Avalon Hussars,0,1,0,1,4
+FS.AH.45,45th Avalon Hussars,0,1,0,0,0
+FS.AH.5,5th Avalon Hussars,0,1,0,0,1
+FS.AH.56,56th Avalon Hussars,0,1,0,0,0
+FS.AH.6,6th Avalon Hussars,0,1,0,0,0
+FS.AH.7,7th Avalon Hussars,0,1,0,0,8
+FS.AH.8,8th Avalon Hussars,0,1,0,0,1
+FS.AH.9,9th Avalon Hussars,0,1,0,0,0
+FS.CH,Ceti Hussars,0,1,1,0,0
+FS.CH.1,1st Ceti Hussars,0,1,0,1,6
+FS.CH.2,2nd Ceti Hussars,0,1,0,1,6
+FS.CH.3,3rd Ceti Hussars,0,1,0,1,2
+FS.CH.4,4th Ceti Hussars,0,1,0,0,2
+FS.CH.5,5th Ceti Hussars,0,1,0,0,0
+FS.CL,Crucis Lancers,0,1,1,0,0
+FS.CL.1,1st Crucis Lancers,0,1,0,1,9
+FS.CL.2,2nd Crucis Lancers,0,1,0,1,5
+FS.CL.3,3rd Crucis Lancers,0,1,0,1,6
+FS.CL.4,4th Crucis Lancers,0,1,0,1,6
+FS.CL.5,5th Crucis Lancers,0,1,0,1,9
+FS.CL.6,6th Crucis Lancers,0,1,0,1,7
+FS.CL.7,7th Crucis Lancers,0,1,0,1,7
+FS.CL.8,8th Crucis Lancers,0,1,0,1,7
+FS.CMB,Capellan March Brigade,0,1,1,0,0
+FS.CMM,Capellan March Militia,0,1,0,0,0
+FS.CMM.Alcyo,Alcyone Capellan March Militia,0,1,0,1,1
+FS.CMM.Chest,Chesterton Capellan March Militia,0,1,0,0,0
+FS.CMM.Kathi,Kathil Capellan March Militia,0,1,0,1,1
+FS.CMM.NewSy,New Syrtis Capellan March Militia,0,1,0,1,1
+FS.CMM.Ridge,Ridgebrook Capellan March Militia,0,1,0,1,1
+FS.CMM.Royal,Royalston Capellan March Militia,0,1,0,0,0
+FS.CMM.Sirda,Sirdar Capellan March Militia,0,1,0,1,1
+FS.CMM.Valex,Valexa Capellan March Militia,0,1,0,1,1
+FS.CMM.Warre,Warren Capellan March Militia,0,1,0,1,1
+FS.CR,Chisholm's Raiders,0,1,1,0,0
+FS.CR.1,1st Chisholm's Raiders,0,1,0,1,7
+FS.CR.2,2nd Chisholm's Raiders,0,1,0,1,5
+FS.CrMM,Crucis March Militia,0,1,1,0,0
+FS.CrMM.AnjMu,Anjin Muerto Crucis March Militia,0,1,1,1,1
+FS.CrMM.Basti,Bastian Crucis March Militia,0,1,1,0,0
+FS.CrMM.BrokW,Broken Wheel Crucis March Militia,0,1,1,0,0
+FS.CrMM.Islam,Islamabad Crucis March Militia,0,1,1,1,1
+FS.CrMM.Kestr,Kestrel Crucis March Militia,0,1,1,1,1
+FS.CrMM.Malag,Malagrotta Crucis March Militia,0,1,1,0,0
+FS.CrMM.Marle,Marlette Crucis March Militia,0,1,1,1,1
+FS.CrMM.NewAv,New Avalon Crucis March Militia,0,1,1,1,1
+FS.CrMM.PtBar,Point Barrow Crucis March Militia,0,1,1,0,0
+FS.CrMM.Remag,Remagen Crucis March Militia,0,1,0,1,1
+FS.CrMM.Tsamm,Tsamma Crucis March Militia,0,1,1,1,1
+FS.DBG,Davion Brigade of Guards,0,1,1,8,3
+FS.DBG.1,1st Davion Guards,0,2,0,8,14
+FS.DBG.1.AR,1st Davion Guards Armor Brigade,0,1,0,0,0
+FS.DBG.1.AS,1st Davion Guards Aerospace Brigade,0,1,0,0,0
+FS.DBG.1.IN,1st Davion Guards Infantry Brigade,0,1,0,0,0
+FS.DBG.2,2nd Davion Guards,0,2,0,5,14
+FS.DBG.2.AR,2nd Davion Guards Armor Brigade,0,1,0,0,0
+FS.DBG.2.AS,2nd Davion Guards Aerospace Brigade,0,1,0,0,0
+FS.DBG.2.IN,2nd Davion Guards Infantry Brigade,0,1,0,0,0
+FS.DBG.3,3rd Davion Guards,0,1,0,4,12
+FS.DBG.3.AR,3rd Davion Guards Armor Brigade,0,1,0,0,0
+FS.DBG.3.AS,3rd Davion Guards Aerospace Brigade,0,1,0,0,0
+FS.DBG.3.IN,3rd Davion Guards Infantry Brigade,0,1,0,0,0
+FS.DBG.4,4th Davion Guards,0,2,0,4,15
+FS.DBG.4.AR,4th Davion Guards Armor Brigade,0,1,0,0,0
+FS.DBG.4.AS,4th Davion Guards Aerospace Brigade,0,1,0,0,0
+FS.DBG.4.IN,4th Davion Guards Infantry Brigade,0,1,0,0,0
+FS.DBG.5,5th Davion Guards,0,1,0,4,10
+FS.DBG.5.AR,5th Davion Guards Armor Brigade,0,1,0,0,0
+FS.DBG.5.AS,5th Davion Guards Aerospace Brigade,0,1,0,0,0
+FS.DBG.5.IN,5th Davion Guards Infantry Brigade,0,1,0,0,0
+FS.DBG.Aslt,Davion Assault Guards,0,1,0,5,16
+FS.DBG.Aslt.AR,Davion Assault Guards Armor Brigade,0,1,0,0,0
+FS.DBG.Aslt.AS,Davion Assault Guards Aerospace Brigade,0,1,0,0,0
+FS.DBG.Aslt.IN,Davion Assault Guards Infantry Brigade,0,1,0,0,0
+FS.DBG.Heav,Davion Heavy Guards,0,1,0,6,12
+FS.DBG.Heav.AR,Davion Heavy Guards Armor Brigade,0,1,0,0,0
+FS.DBG.Heav.AS,Davion Heavy Guards Aerospace Brigade,0,1,0,0,0
+FS.DBG.Heav.AT,Davion Heavy Guards Artillery,0,1,0,0,0
+FS.DBG.Heav.BA,Davion Heavy Guards Battle Armor,0,1,0,0,0
+FS.DBG.Heav.IN,Davion Heavy Guards Infantry Brigade,0,1,0,0,0
+FS.DBG.Ligh,Davion Light Guards,0,2,0,5,14
+FS.DBG.Ligh.AR,Davion Light Guards Armor Brigade,0,1,0,0,0
+FS.DBG.Ligh.AS,Davion Light Guards Aerospace Brigade,0,1,0,0,0
+FS.DBG.Ligh.IN,Davion Light Guards Infantry Brigade,0,1,0,0,0
+FS.DL,Dragonlords,0,1,1,0,0
+FS.DL.1,1st Dragonlords,0,1,0,0,0
+FS.DL.2,2nd Dragonlords,0,1,0,0,0
+FS.DL.3,3rd Dragonlords,0,1,0,0,0
+FS.DL.4,4th Dragonlords,0,1,0,0,0
+FS.DL.5,5th Dragonlords,0,1,0,0,0
+FS.DLC,Deneb Light Cavalry,0,1,0,1,1
+FS.DLC.10,10th Deneb Light Cavalry,0,1,0,1,4
+FS.DLC.12,12th Deneb Light Cavalry,0,1,0,1,6
+FS.DLC.15,15th Deneb Light Cavalry,0,1,0,1,7
+FS.DLC.2,2nd Deneb Light Cavalry,0,1,0,0,0
+FS.DLC.3,3rd Deneb Light Cavalry,0,1,0,0,0
+FS.DLC.4,4th Deneb Light Cavalry,0,1,0,1,6
+FS.DLC.5,5th Deneb Light Cavalry,0,1,0,1,1
+FS.DLC.6,6th Deneb Light Cavalry,0,1,0,0,0
+FS.DLC.7,7th Deneb Light Cavalry,0,1,0,0,0
+FS.DLC.8,8th Deneb Light Cavalry,0,1,0,1,4
+FS.DLC.9,9th Deneb Light Cavalry,0,1,0,0,0
+FS.DMM,Draconis March Militia,0,1,1,0,0
+FS.DMM.Addic,Addicks Draconis March Militia,0,1,0,1,1
+FS.DMM.Bremo,Bremond Draconis March Militia,0,1,0,1,1
+FS.DMM.Bryce,Bryceland Draconis March Militia,0,1,0,1,1
+FS.DMM.Clovi,Clovis Draconis March Militia,0,1,1,1,1
+FS.DMM.Dahar,Dahar Draconis March Militia,0,1,1,1,1
+FS.DMM.Fairf,Fairfax Draconis March Militia,0,1,1,0,0
+FS.DMM.Kilbo,Kilbourne Draconis March Militia,0,1,1,1,1
+FS.DMM.Mayet,Mayetta Draconis March Militia,0,1,0,1,1
+FS.DMM.Milli,Milligan Draconis March Militia,0,1,0,1,1
+FS.DMM.Raman,Raman Draconis March Militia,0,1,0,1,1
+FS.DMM.Robin,Robinson Draconis March Militia,0,1,1,1,1
+FS.DMM.Woodb,Woodbine Draconis March Militia,0,1,1,0,0
+FS.NIC,New Ivaarsen Chasseurs,0,1,1,0,0
+FS.NIC.1,1st New Ivaarsen Chasseurs,0,1,0,1,3
+FS.NIC.2,2nd New Ivaarsen Chasseurs,0,1,0,1,2
+FS.PMG,Periphery March Guard,0,1,1,0,0
+FS.PMM,Periphery March Militia,0,1,1,0,0
+FS.RC,Robinson Chevaliers,0,1,1,0,0
+FS.RC.1,1st Robinson Chevaliers,0,1,0,0,0
+FS.RC.10,10th Robinson Chevaliers,0,1,0,0,0
+FS.RC.11,11th Robinson Chevaliers,0,1,0,0,0
+FS.RC.13,13th Robinson Chevaliers,0,1,0,0,0
+FS.RC.14,14th Robinson Chevaliers,0,1,0,0,0
+FS.RC.15,15th Robinson Chevaliers,0,1,0,0,0
+FS.RC.17,17th Robinson Chevaliers,0,1,0,0,0
+FS.RC.2,2nd Robinson Chevaliers,0,1,0,0,0
+FS.RC.21,21st Robinson Chevaliers,0,1,0,0,0
+FS.RC.22,22nd Robinson Chevaliers,0,1,0,0,0
+FS.RC.23,23rd Robinson Chevaliers,0,1,0,0,0
+FS.RC.25,25th Robinson Chevaliers,0,1,0,0,0
+FS.RC.26,26th Robinson Chevaliers,0,1,0,0,0
+FS.RC.27,27th Robinson Chevaliers,0,1,0,0,0
+FS.RC.28,28th Robinson Chevaliers,0,1,0,0,0
+FS.RC.3,3rd Robinson Chevaliers,0,1,0,0,0
+FS.RC.31,31st Robinson Chevaliers,0,1,0,0,0
+FS.RC.32,32nd Robinson Chevaliers,0,1,0,0,0
+FS.RC.34,34th Robinson Chevaliers,0,1,0,0,0
+FS.RC.35,35th Robinson Chevaliers,0,1,0,0,0
+FS.RC.36,36th Robinson Chevaliers,0,1,0,0,0
+FS.RC.37,37th Robinson Chevaliers,0,1,0,0,0
+FS.RC.4,4th Robinson Chevaliers,0,1,0,0,0
+FS.RC.5,5th Robinson Chevaliers,0,1,0,0,0
+FS.RC.6,6th Robinson Chevaliers,0,1,0,0,0
+FS.RC.7,7th Robinson Chevaliers,0,1,0,0,0
+FS.RC.8,8th Robinson Chevaliers,0,1,0,0,0
+FS.RC.9,9th Robinson Chevaliers,0,1,0,0,0
+FS.RG,Republican Guards,0,1,1,0,0
+FS.RMB,Robinson March Brigade,0,1,1,0,0
+FS.RR,Robinson Rangers,0,1,1,0,0
+FS.RR.1,1st Robinson Rangers,0,1,0,1,1
+FS.RR.2,2nd Robinson Rangers,0,1,0,1,2
+FS.RR.3,3rd Robinson Rangers,0,1,0,0,0
+FS.SF,Syrtis Fusiliers,0,1,1,0,0
+FS.SF.1,1st Syrtis Fusiliers,0,1,0,0,2
+FS.SF.10,10th Syrtis Fusiliers,0,1,0,0,7
+FS.SF.11,11th Syrtis Fusiliers,0,1,0,0,0
+FS.SF.12,12th Syrtis Fusiliers,0,1,0,0,0
+FS.SF.13,13th Syrtis Fusiliers,0,1,0,0,0
+FS.SF.14,14th Syrtis Fusiliers,0,1,0,0,0
+FS.SF.15,15th Syrtis Fusiliers,0,1,0,0,0
+FS.SF.16,16th Syrtis Fusiliers,0,1,0,0,0
+FS.SF.17,17th Syrtis Fusiliers,0,1,0,0,0
+FS.SF.18,18th Syrtis Fusiliers,0,1,0,0,0
+FS.SF.19,19th Syrtis Fusiliers,0,1,0,0,0
+FS.SF.2,2nd Syrtis Fusiliers,0,1,0,0,1
+FS.SF.20,20th Syrtis Fusiliers,0,1,0,0,0
+FS.SF.3,3rd Syrtis Fusiliers,0,1,0,0,0
+FS.SF.4,4th Syrtis Fusiliers,0,1,0,0,0
+FS.SF.5,5th Syrtis Fusiliers,0,1,0,1,8
+FS.SF.6,6th Syrtis Fusiliers,0,1,0,1,3
+FS.SF.7,7th Syrtis Fusiliers,0,1,0,0,11
+FS.SF.8,8th Syrtis Fusiliers,0,1,0,1,11
+FS.SF.9,9th Syrtis Fusiliers,0,1,0,0,8
+FS.TL,Tancredi Loyalists,0,1,1,0,0
+FS.TL.10,10th Tancredi Loyalists,0,1,0,0,0
+FS.TL.11,11th Tancredi Loyalists,0,1,0,0,0
+FS.TL.13,13th Tancredi Loyalists,0,1,0,0,0
+FS.TL.7,7th Tancredi Loyalists,0,1,0,0,0
+FS.pm,Planetary Militia,0,1,1,0,0
+FWL.AD,Atrean Dragoons,0,1,1,0,0
+FWL.AD.1,1st Atrean Dragoons,0,1,0,0,1
+FWL.AD.10,10th Atrean Dragoons,0,1,0,0,0
+FWL.AD.11,11th Atrean Dragoons,0,1,0,0,1
+FWL.AD.12,12th Atrean Dragoons,0,1,0,0,0
+FWL.AD.13,13th Atrean Dragoons,0,1,0,0,0
+FWL.AD.14,14th Atrean Dragoons,0,1,0,0,1
+FWL.AD.15,15th Atrean Dragoons,0,1,0,0,0
+FWL.AD.2,2nd Atrean Dragoons,0,1,0,0,1
+FWL.AD.3,3rd Atrean Dragoons,0,1,0,0,1
+FWL.AD.4,4th Atrean Dragoons,0,1,0,0,1
+FWL.AD.5,5th Atrean Dragoons,0,1,0,0,1
+FWL.AD.6,6th Atrean Dragoons,0,1,0,0,1
+FWL.AD.7,7th Atrean Dragoons,0,1,0,0,1
+FWL.AD.8,8th Atrean Dragoons,0,1,0,0,0
+FWL.AD.9,9th Atrean Dragoons,0,1,0,0,0
+FWL.AH,Atrean Hussars,0,1,1,0,1
+FWL.BD,Bolan Defenders,0,1,1,0,0
+FWL.BD.1,1st Bolan Defenders,0,1,0,0,1
+FWL.BD.10,10th Bolan Defenders,0,1,0,0,0
+FWL.BD.11,11th Bolan Defenders,0,1,0,0,0
+FWL.BD.12,12th Bolan Defenders,0,1,0,0,0
+FWL.BD.13,13th Bolan Defenders,0,1,0,0,0
+FWL.BD.14,14th Bolan Defenders,0,1,0,0,0
+FWL.BD.2,2nd Bolan Defenders,0,1,0,0,1
+FWL.BD.3,3rd Bolan Defenders,0,1,0,0,1
+FWL.BD.4,4th Bolan Defenders,0,1,0,0,1
+FWL.BD.5,5th Bolan Defenders,0,1,0,0,1
+FWL.BD.6,6th Bolan Defenders,0,1,0,0,1
+FWL.BD.7,7th Bolan Defenders,0,1,0,0,0
+FWL.BD.8,8th Bolan Defenders,0,1,0,0,0
+FWL.BD.9,9th Bolan Defenders,0,1,0,0,0
+FWL.CG,Covenant Guards,0,1,1,0,0
+FWL.CG.1,1st Covenant Guards,0,1,0,0,0
+FWL.CG.2,2nd Covenant Guards,0,1,0,0,1
+FWL.CP,Clan Protectorate,0,1,1,0,0
+FWL.DA,Defenders of Andurien,0,1,0,0,0
+FWL.DA.1,1st Defenders of Andurien,0,1,0,0,4
+FWL.DA.2,2nd Defenders of Andurien,0,1,0,0,5
+FWL.DA.3,3rd Defenders of Andurien,0,1,0,0,1
+FWL.DA.4,4th Defenders of Andurien,0,1,0,0,1
+FWL.DA.5,5th Defenders of Andurien,0,1,0,0,0
+FWL.DA.6,6th Defenders of Andurien,0,1,0,0,0
+FWL.FO,Fusiliers of Oriente,0,1,1,0,0
+FWL.FO.1,1st Fusiliers of Oriente,0,1,0,0,1
+FWL.FO.2,2nd Fusiliers of Oriente,0,1,0,0,0
+FWL.FO.3,3rd Fusiliers of Oriente,0,1,0,0,1
+FWL.FO.4,4th Fusiliers of Oriente,0,1,0,0,0
+FWL.FO.5,5th Fusiliers of Oriente,0,1,0,0,0
+FWL.FWG,Free Worlds Guards,0,1,1,0,0
+FWL.FWG.1,1st Free Worlds Guards,0,1,0,0,3
+FWL.FWG.2,2nd Free Worlds Guards,0,1,0,0,3
+FWL.FWG.3,3rd Free Worlds Guards,0,1,0,0,2
+FWL.FWG.4,4th Free Worlds Guards,0,1,0,0,1
+FWL.FWG.5,5th Free Worlds Guards,0,1,0,0,1
+FWL.FWG.6,6th Free Worlds Guards,0,1,0,0,1
+FWL.FWG.7,7th Free Worlds Guards,0,1,0,0,0
+FWL.FWG.8,8th Free Worlds Guards,0,1,0,0,0
+FWL.FWL,Free Worlds Legionnaires,0,1,1,0,0
+FWL.FWL.1,1st Free Worlds Legionnaires,0,1,0,0,0
+FWL.FWL.2,2nd Free Worlds Legionnaires,0,1,0,0,1
+FWL.FWL.3,3rd Free Worlds Legionnaires,0,1,0,0,0
+FWL.FWL.4,4th Free Worlds Legionnaires,0,1,0,0,0
+FWL.FWL.5,5th Free Worlds Legionnaires,0,1,0,0,0
+FWL.FWL.6,6th Free Worlds Legionnaires,0,1,0,0,0
+FWL.FWL.7,7th Free Worlds Legionnaires,0,1,0,0,0
+FWL.FWL.8,8th Free Worlds Legionnaires,0,1,0,0,1
+FWL.FWL.9,9th Free Worlds Legionnaires,0,1,0,0,0
+FWL.KIS,Knights of the Inner Sphere,0,1,1,0,0
+FWL.KIS.1,1st Knights of the Inner Sphere,0,1,0,0,0
+FWL.KIS.2,2nd Knights of the Inner Sphere,0,1,0,0,0
+FWL.MG,Marik Guard,0,1,1,0,1
+FWL.MM,Marik Militia,0,1,1,0,0
+FWL.MM.1,1st Marik Militia,0,1,0,0,5
+FWL.MM.10,10th Marik Militia,0,1,0,0,1
+FWL.MM.11,11th Marik Militia,0,1,0,0,1
+FWL.MM.12,12th Marik Militia,0,1,0,0,1
+FWL.MM.13,13th Marik Militia,0,1,0,0,1
+FWL.MM.14,14th Marik Militia,0,1,0,0,1
+FWL.MM.15,15th Marik Militia,0,1,0,0,0
+FWL.MM.16,16th Marik Militia,0,1,0,0,0
+FWL.MM.17,17th Marik Militia,0,1,0,0,0
+FWL.MM.18,18th Marik Militia,0,0,0,0,0
+FWL.MM.19,19th Marik Militia,0,1,0,0,0
+FWL.MM.2,2nd Marik Militia,0,1,0,0,4
+FWL.MM.20,20th Marik Militia,0,1,0,0,0
+FWL.MM.21,21st Marik Militia,0,1,0,0,0
+FWL.MM.22,22nd Marik Militia,0,1,0,0,0
+FWL.MM.23,23rd Marik Militia,0,1,0,0,0
+FWL.MM.24,24th Marik Militia,0,1,0,0,0
+FWL.MM.25,25th Marik Militia,0,1,0,0,1
+FWL.MM.26,26th Marik Militia,0,1,0,0,0
+FWL.MM.27,27th Marik Militia,0,1,0,0,0
+FWL.MM.28,28th Marik Militia,0,1,0,0,0
+FWL.MM.29,29th Marik Militia,0,1,0,0,0
+FWL.MM.3,3rd Marik Militia,0,1,0,0,5
+FWL.MM.30,30th Marik Militia,0,1,0,0,1
+FWL.MM.31,31st Marik Militia,0,1,0,0,1
+FWL.MM.32,32nd Marik Militia,0,1,0,0,0
+FWL.MM.33,33rd Marik Militia,0,1,0,0,0
+FWL.MM.34,34th Marik Militia,0,1,0,0,1
+FWL.MM.35,35th Marik Militia,0,1,0,0,0
+FWL.MM.36,36th Marik Militia,0,1,0,0,0
+FWL.MM.37,37th Marik Militia,0,1,0,0,1
+FWL.MM.38,38th Marik Militia,0,1,0,0,0
+FWL.MM.39,39th Marik Militia,0,1,0,0,0
+FWL.MM.4,4th Marik Militia,0,1,0,0,4
+FWL.MM.40,40th Marik Militia,0,0,0,0,0
+FWL.MM.5,5th Marik Militia,0,1,0,0,5
+FWL.MM.6,6th Marik Militia,0,1,0,0,4
+FWL.MM.7,7th Marik Militia,0,1,0,0,1
+FWL.MM.8,8th Marik Militia,0,1,0,0,1
+FWL.MM.9,9th Marik Militia,0,1,0,0,2
+FWL.OG,Orloff Grenadiers,0,1,1,0,0
+FWL.OG.1,1st Orloff Grenadiers,0,1,0,0,2
+FWL.OG.2,2nd Orloff Grenadiers,0,1,0,0,3
+FWL.OG.3,3rd Orloff Grenadiers,0,1,0,0,4
+FWL.OG.4,4th Orloff Grenadiers,0,1,0,0,1
+FWL.OG.5,5th Orloff Grenadiers,0,1,0,0,1
+FWL.OG.6,6th Orloff Grenadiers,0,1,0,0,0
+FWL.OG.7,7th Orloff Grenadiers,0,1,0,0,0
+FWL.OG.8,8th Orloff Grenadiers,0,1,0,0,1
+FWL.OH,Oriente Hussars,0,1,1,0,0
+FWL.OH.1,1st Oriente Hussars,0,1,0,0,3
+FWL.OH.10,10th Oriente Hussars,0,1,0,0,0
+FWL.OH.11,11th Oriente Hussars,0,1,0,0,0
+FWL.OH.12,12th Oriente Hussars,0,1,0,0,1
+FWL.OH.2,2nd Oriente Hussars,0,1,0,0,6
+FWL.OH.3,3rd Oriente Hussars,0,1,0,0,1
+FWL.OH.4,4th Oriente Hussars,0,1,0,0,2
+FWL.OH.5,5th Oriente Hussars,0,1,0,0,1
+FWL.OH.6,6th Oriente Hussars,0,1,0,0,2
+FWL.OH.7,7th Oriente Hussars,0,1,0,0,0
+FWL.OH.8,8th Oriente Hussars,0,0,0,0,1
+FWL.OH.9,9th Oriente Hussars,0,1,0,0,0
+FWL.PG,Protectorate Guard,0,1,1,0,1
+FWL.RCG,Rim Commonality Guards,0,1,1,0,0
+FWL.RCG.1,1st Rim Commonality Guards,0,1,0,2,1
+FWL.RCG.2,2nd Rim Commonality Guards,0,1,0,2,1
+FWL.RCG.3,3rd Rim Commonality Guards,0,1,0,2,1
+FWL.RCG.4,4th Rim Commonality Guards,0,1,0,2,1
+FWL.RCG.5,5th Rim Commonality Guards,0,1,0,1,1
+FWL.RCG.6,6th Rim Commonality Guards,0,1,0,1,0
+FWL.RH,Regulan Hussars,0,1,1,0,0
+FWL.RH.1,1st Regulan Hussars,0,1,0,0,2
+FWL.RH.10,10th Regulan Hussars,0,1,0,0,1
+FWL.RH.11,11th Regulan Hussars,0,1,0,0,0
+FWL.RH.12,12th Regulan Hussars,0,1,0,0,0
+FWL.RH.13,13th Regulan Hussars,0,1,0,0,0
+FWL.RH.14,14th Regulan Hussars,0,1,0,0,2
+FWL.RH.15,15th Regulan Hussars,0,1,0,0,1
+FWL.RH.16,16th Regulan Hussars,0,1,0,0,0
+FWL.RH.18,18th Regulan Hussars,0,1,0,0,1
+FWL.RH.19,19th Regulan Hussars,0,1,0,0,1
+FWL.RH.2,2nd Regulan Hussars,0,1,0,0,6
+FWL.RH.21,21st Regulan Hussars,0,1,0,0,1
+FWL.RH.25,25th Regulan Hussars,0,1,0,0,1
+FWL.RH.26,26th Regulan Hussars,0,1,0,0,1
+FWL.RH.28,28th Regulan Hussars,0,1,0,0,1
+FWL.RH.3,3rd Regulan Hussars,0,1,0,0,4
+FWL.RH.30,30th Regulan Hussars,0,1,0,0,0
+FWL.RH.31,31st Regulan Hussars,0,1,0,0,0
+FWL.RH.4,4th Regulan Hussars,0,1,0,0,1
+FWL.RH.5,5th Regulan Hussars,0,1,0,0,2
+FWL.RH.6,6th Regulan Hussars,0,0,0,0,2
+FWL.RH.7,7th Regulan Hussars,0,1,0,0,2
+FWL.RH.8,8th Regulan Hussars,0,1,0,0,2
+FWL.RH.9,9th Regulan Hussars,0,1,0,0,0
+FWL.SD,Stewart Dragoons,0,1,1,0,0
+FWL.SHI,Silver Hawk Irregulars,0,1,1,0,0
+FWL.SL,Sirian Lancers,0,1,1,0,0
+FWL.SL.1,1st Sirian Lancers,0,1,0,0,0
+FWL.SL.2,2nd Sirian Lancers,0,1,0,0,0
+FWL.SL.3,3rd Sirian Lancers,0,1,0,0,0
+FWL.TR,Tamarind Regulars,0,1,1,0,0
+FWL.TR.1,1st Tamarind Regulars,0,1,0,0,0
+FWL.TR.3,3rd Tamarind Regulars,0,1,0,0,0
+FWL.TR.4,4th Tamarind Regulars,0,1,0,0,0
+FWL.TR.5,5th Tamarind Regulars,0,1,0,0,0
+FWL.TR.6,6th Tamarind Regulars,0,1,0,0,0
+FWL.TR.7,7th Tamarind Regulars,0,1,0,0,0
+FWL.TR.8,8th Tamarind Regulars,0,1,0,0,0
+FWL.pm,Planetary Militia,0,1,1,0,0
+IS.pm,Planetary Militia,0,1,1,0,0
+LA.AG,Arcturan Guards,0,1,1,0,0
+LA.AG.1,1st Arcturan Guards,0,1,0,0,0
+LA.AG.10,10th Arcturan Guards,0,1,0,0,0
+LA.AG.11,11th Arcturan Guards,0,1,0,0,0
+LA.AG.12,12th Arcturan Guards,0,1,0,0,0
+LA.AG.13,13th Arcturan Guards,0,1,0,0,0
+LA.AG.14,14th Arcturan Guards,0,1,0,0,0
+LA.AG.15,15th Arcturan Guards,0,1,0,0,2
+LA.AG.16,16th Arcturan Guards,0,1,0,0,0
+LA.AG.17,17th Arcturan Guards,0,1,0,0,1
+LA.AG.18,18th Arcturan Guards,0,1,0,0,0
+LA.AG.19,19th Arcturan Guards,0,1,0,0,0
+LA.AG.2,2nd Arcturan Guards,0,1,0,0,0
+LA.AG.20,20th Arcturan Guards,0,1,0,0,1
+LA.AG.21,21st Arcturan Guards,0,1,0,0,0
+LA.AG.22,22nd Arcturan Guards,0,1,0,0,0
+LA.AG.23,23rd Arcturan Guards,0,1,0,0,2
+LA.AG.24,24th Arcturan Guards,0,1,0,0,0
+LA.AG.25,25th Arcturan Guards,0,1,0,0,1
+LA.AG.26,26th Arcturan Guards,0,1,0,0,1
+LA.AG.3,3rd Arcturan Guards,0,1,0,0,0
+LA.AG.4,4th Arcturan Guards,0,1,0,0,0
+LA.AG.5,5th Arcturan Guards,0,1,0,0,0
+LA.AG.6,6th Arcturan Guards,0,1,0,0,0
+LA.AG.8,8th Arcturan Guards,0,1,0,0,0
+LA.AG.9,9th Arcturan Guards,0,1,0,0,0
+LA.AlG,Commonwealth Guards,1,1,1,0,0
+LA.AlG.1,1st Alliance Guards,0,1,0,0,0
+LA.AlG.2,2nd Alliance Guards,0,1,0,0,0
+LA.AlJ,Alliance Jaegers,0,1,1,0,0
+LA.DG,Donegal Guards,0,1,1,0,0
+LA.DG.1,1st Donegal Guards,0,1,0,0,0
+LA.DG.10,10th Donegal Guards,0,1,0,0,0
+LA.DG.11,11th Donegal Guards,0,1,0,0,2
+LA.DG.12,12th Donegal Guards,0,1,0,0,0
+LA.DG.13,13th Donegal Guards,0,1,0,0,0
+LA.DG.14,14th Donegal Guards,0,1,0,0,0
+LA.DG.15,15th Donegal Guards,0,1,0,0,0
+LA.DG.16,16th Donegal Guards,0,1,0,0,0
+LA.DG.17,17th Donegal Guards,0,1,0,0,1
+LA.DG.2,2nd Donegal Guards,0,1,0,0,1
+LA.DG.3,3rd Donegal Guards,0,1,0,0,0
+LA.DG.4,4th Donegal Guards,0,1,0,0,2
+LA.DG.5,5th Donegal Guards,0,1,0,0,0
+LA.DG.6,6th Donegal Guards,0,1,0,0,0
+LA.DG.7,7th Donegal Guards,0,1,0,0,1
+LA.DG.8,8th Donegal Guards,0,1,0,0,2
+LA.DG.9,9th Donegal Guards,0,1,0,0,0
+LA.HG,Hesperus guards,0,1,1,0,0
+LA.HG.1,1st Hesperus guards,0,1,0,0,0
+LA.HG.11,11th Hesperus guards,0,1,0,0,0
+LA.HG.4,4th Hesperus guards,0,1,0,0,0
+LA.HG.6,6th Hesperus guards,0,1,0,0,0
+LA.HG.9,9th Hesperus guards,0,1,0,0,0
+LA.LG,Lyran Guards,0,1,1,0,0
+LA.LG.1,1st Lyran Guards,0,1,0,0,0
+LA.LG.10,10th Lyran Guards,0,1,0,0,0
+LA.LG.11,11th Lyran Guards,0,1,0,0,1
+LA.LG.12,12th Lyran Guards,0,1,0,0,1
+LA.LG.13,13th Lyran Guards,0,1,0,0,0
+LA.LG.14,14th Lyran Guards,0,1,0,0,1
+LA.LG.15,15th Lyran Guards,0,1,0,0,0
+LA.LG.16,16th Lyran Guards,0,1,0,0,0
+LA.LG.17,17th Lyran Guards,0,1,0,0,0
+LA.LG.18,18th Lyran Guards,0,1,0,0,0
+LA.LG.19,19th Lyran Guards,0,1,0,0,0
+LA.LG.2,2nd Lyran Guards,0,1,0,0,1
+LA.LG.20,20th Lyran Guards,0,1,0,0,0
+LA.LG.21,21st Lyran Guards,0,1,0,0,0
+LA.LG.23,23rd Lyran Guards,0,1,0,0,0
+LA.LG.24,24th Lyran Guards,0,1,0,0,0
+LA.LG.26,26th Lyran Guards,0,1,0,0,0
+LA.LG.29,29th Lyran Guards,0,1,0,0,0
+LA.LG.3,3rd Lyran Guards,0,1,0,0,1
+LA.LG.30,30th Lyran Guards,0,1,0,0,0
+LA.LG.31,31st Lyran Guards,0,1,0,0,0
+LA.LG.32,32nd Lyran Guards,0,1,0,0,0
+LA.LG.33,33rd Lyran Guards,0,1,0,0,0
+LA.LG.35,35th Lyran Guards,0,1,0,0,0
+LA.LG.36,36th Lyran Guards,0,1,0,0,0
+LA.LG.39,39th Lyran Guards,0,1,0,0,0
+LA.LG.4,4th Lyran Guards,0,1,0,0,0
+LA.LG.40,40th Lyran Guards,0,1,0,0,0
+LA.LG.41,41st Lyran Guards,0,1,0,0,0
+LA.LG.43,43rd Lyran Guards,0,1,0,0,0
+LA.LG.44,44th Lyran Guards,0,1,0,0,0
+LA.LG.45,45th Lyran Guards,0,1,0,0,0
+LA.LG.5,5th Lyran Guards,0,1,0,0,2
+LA.LG.53,53rd Lyran Guards,0,1,0,0,0
+LA.LG.54,54th Lyran Guards,0,1,0,0,0
+LA.LG.6,6th Lyran Guards,0,1,0,0,0
+LA.LG.7,7th Lyran Guards,0,1,0,0,0
+LA.LG.8,8th Lyran Guards,0,1,0,0,1
+LA.LG.9,9th Lyran Guards,0,1,0,0,0
+LA.LR,Lyran Regulars,0,1,1,0,0
+LA.LR.1,1st Lyran Regulars,0,1,0,0,0
+LA.LR.10,10th Lyran Regulars,0,1,0,0,1
+LA.LR.11,11th Lyran Regulars,0,1,0,0,1
+LA.LR.12,12th Lyran Regulars,0,1,0,0,0
+LA.LR.13,13th Lyran Regulars,0,1,0,0,0
+LA.LR.14,14th Lyran Regulars,0,1,0,0,0
+LA.LR.15,15th Lyran Regulars,0,1,0,0,1
+LA.LR.16,16th Lyran Regulars,0,1,0,0,1
+LA.LR.17,17th Lyran Regulars,0,1,0,0,0
+LA.LR.18,18th Lyran Regulars,0,1,0,0,0
+LA.LR.19,19th Lyran Regulars,0,1,0,0,0
+LA.LR.2,2nd Lyran Regulars,0,1,0,0,0
+LA.LR.20,20th Lyran Regulars,0,1,0,0,0
+LA.LR.21,21st Lyran Regulars,0,1,0,0,0
+LA.LR.22,22nd Lyran Regulars,0,1,0,0,0
+LA.LR.23,23rd Lyran Regulars,0,1,0,0,0
+LA.LR.3,3rd Lyran Regulars,0,1,0,0,1
+LA.LR.4,4th Lyran Regulars,0,1,0,0,1
+LA.LR.5,5th Lyran Regulars,0,1,0,0,0
+LA.LR.6,6th Lyran Regulars,0,1,0,0,0
+LA.LR.7,7th Lyran Regulars,0,1,0,0,0
+LA.LR.8,8th Lyran Regulars,0,1,0,0,1
+LA.LR.9,9th Lyran Regulars,0,1,0,0,1
+LA.M,Regional Militia,0,1,1,0,0
+LA.OR,Odessa Regulars,0,1,1,0,0
+LA.OR.1,1st Odessa Regulars,0,1,0,0,0
+LA.OR.2,2nd Odessa Regulars,0,1,0,0,0
+LA.RG,Royal Guards,0,1,1,0,0
+LA.RG.1,1st Royal Guards,0,1,0,0,0
+LA.RG.2,2nd Royal Guards,0,1,0,0,0
+LA.RG.3,3rd Royal Guards,0,1,0,0,0
+LA.RG.4,4th Royal Guards,0,1,0,0,0
+LA.RG.5,5th Royal Guards,0,1,0,0,0
+LA.SR,Skye Rangers,0,1,0,0,0
+LA.SR.1,1st Skye Rangers,0,1,0,0,0
+LA.SR.10,10th Skye Rangers,0,1,0,0,0
+LA.SR.14,14th Skye Rangers,0,1,0,0,0
+LA.SR.15,15th Skye Rangers,0,1,0,0,0
+LA.SR.16,16th Skye Rangers,0,1,0,0,0
+LA.SR.17,17th Skye Rangers,0,1,0,0,0
+LA.SR.2,2nd Skye Rangers,0,1,0,0,0
+LA.SR.20,20th Skye Rangers,0,1,0,0,0
+LA.SR.21,21st Skye Rangers,0,1,0,0,0
+LA.SR.22,22nd Skye Rangers,0,1,0,0,0
+LA.SR.25,25th Skye Rangers,0,1,0,0,0
+LA.SR.3,3rd Skye Rangers,0,1,0,0,0
+LA.SR.4,4th Skye Rangers,0,1,0,0,0
+LA.SR.5,5th Skye Rangers,0,1,0,0,0
+LA.SR.6,6th Skye Rangers,0,1,0,0,0
+LA.SR.7,7th Skye Rangers,0,1,0,0,0
+LA.SR.8,8th Skye Rangers,0,1,0,0,0
+LA.SR.9,9th Skye Rangers,0,1,0,0,0
+LA.T,Training Units,0,1,1,0,0
+LA.YR,York Regulars,0,1,1,0,0
+LA.pm,Planetary Militia,0,1,1,0,0
+MERC.ELH,Eridani Light Horse,1,1,0,12,1
+MERC.ELH.151st,151st Light Horse Regiment,0,1,0,3,8
+MERC.ELH.151st.50thCav,50th Heavy Cavalry Battalion,0,1,0,0,0
+MERC.ELH.151st.6thRcn,6th Recon Battalion,0,1,0,0,0
+MERC.ELH.151st.8thRcn,8th Recon Battalion,0,1,0,0,0
+MERC.ELH.19th,19th Striker Regiment,0,1,0,0,0
+MERC.ELH.19thCav,19th Cavalry Regiment,0,1,0,1,2
+MERC.ELH.19thCav.2ndStr,2nd Striker Battalion,0,1,0,0,0
+MERC.ELH.19thCav.4thStr,4th Striker Battalion,0,1,0,0,0
+MERC.ELH.21st,21st Striker Regiment,0,1,0,3,10
+MERC.ELH.21st.1stArm,1st Armored Infantry Battalion,0,1,0,0,0
+MERC.ELH.21st.3rdStr,3rd Striker Battalion,0,1,0,0,0
+MERC.ELH.21st.5thStr,5th Striker Battalion,0,1,0,0,0
+MERC.ELH.21st.7thStr,7th Striker Battalion,0,1,0,0,0
+MERC.ELH.71st,71st Light Horse Regiment,0,2,0,4,10
+MERC.ELH.71st.11thRcn,11th Recon Battalion,0,1,0,0,0
+MERC.ELH.71st.17thRcn,17th Recon Battalion,0,1,0,0,0
+MERC.ELH.71st.82ndCav,82nd Heavy Cavalry Battalion,0,1,0,0,0
+MERC.GDL,Gray Death Legion,0,0,0,0,0
+MERC.KH,Kell Hounds,0,1,0,1,3
+MERC.KH.1,1st Kell Hounds,0,1,0,0,0
+MERC.KH.2,2nd Kell Hounds,0,1,0,0,0
+MERC.NH,Northwind Highlanders,0,1,0,0,0
+MERC.NH.1,1st Kearny Highlanders,0,1,0,0,1
+MERC.NH.2,2nd Kearny Highlanders,0,1,0,0,0
+MERC.NH.3,3rd Kearny Highlanders,0,1,0,0,0
+MERC.SI,Snord's Irregulars,0,1,0,0,0
+MERC.WD,Wolf's Dragoons,0,1,0,0,0
+MERC.pm,Security Forces,0,1,1,0,0
+MOC.CC,Chasseurs a Cheval,0,1,1,0,0
+MOC.CF,Canopian Fusiliers,0,1,1,0,0
+MOC.CF.1,1st Canopian Fusiliers,0,1,0,0,4
+MOC.CF.2,2nd Canopian Fusiliers,0,1,0,0,4
+MOC.CF.3,3rd Canopian Fusiliers,0,1,0,0,5
+MOC.CF.4,4th Canopian Fusiliers,0,1,0,0,0
+MOC.MH,Magistracy Highlanders,0,1,1,0,0
+MOC.MH.1,1st Magistracy Highlanders,0,1,0,0,0
+MOC.MH.2,2nd Magistracy Highlanders,0,1,0,0,0
+MOC.MRG,Magistracy Royal Guard,0,1,1,0,0
+MOC.RC,Raventhir Footmen,0,1,1,0,0
+MOC.pm,Planetary Militia,0,1,1,0,0
+MSC.AD,Atrean Dragoons,0,1,1,0,0
+MSC.AH,Atrean Hussars,0,1,1,0,0
+MSC.FWG,Free Worlds Guards,0,1,1,0,0
+MSC.FWL,Free Worlds Legionnaires,0,1,1,0,0
+MSC.MM,Marik Militia,0,1,1,0,0
+MSC.pm,Planetary Militia,0,1,1,0,0
+OP.FO,Fusiliers of Oriente,0,1,1,0,0
+OP.OG,Orloff Grenadiers,0,1,1,0,0
+OP.OH,Oriente Hussars,0,1,1,0,0
+PP.BoF,Brotherhood of Fianna,0,0,0,0,0
+Periphery.CM,Capellan Marches,0,1,1,0,0
+Periphery.DD,Draconian Drift,0,1,1,0,0
+Periphery.Deep,Deep Periphery,0,1,1,0,0
+Periphery.HR,Hyades Rim,0,1,1,0,0
+Periphery.ME,Marik Expanses,0,1,1,0,0
+Periphery.MW,March Worlds,0,1,1,0,0
+Periphery.OS,Outer Sphere,0,1,1,0,0
+Periphery.R,The Rift,0,1,1,0,0
+RA.OA,Alliance Military Corps,0,1,1,0,0
+RCM.pm,Planetary Militia,0,1,1,0,0
+RF.pm,Planetary Militia,0,1,1,0,0
+ROS.FID,Fidelis,0,1,1,2,2
+ROS.pm,Planetary Militia,0,1,1,0,0
+RWR.HG,Rim Worlds Republic - Home Guard,0,1,1,0,0
+RWR.TC,Rim Worlds Republic - Terran Corps,0,1,1,0,0
+SL.2,Second Star League,0,1,1,0,0
+SL3.CSJ,Star League (Clan Smoke Jaguar),0,1,1,0,0
+TC.PL,Pleiades Lancers,0,1,0,0,0
+TC.pm,Planetary Militia,0,1,1,0,0
+TH.pm,Planetary Militia,0,1,1,0,0
+WOB.PM,Protectorate Militia,0,1,1,0,0
+WOB.SD,Shadow Divisions,0,1,1,0,0
+WOB.SD.40,40th Shadow Division,0,1,0,0,0
+WOB.SD.41,41st Shadow Division,0,1,0,0,0
+WOB.SD.42,42nd Shadow Division,0,1,0,0,0
+WOB.SD.43,43rd Shadow Division,0,1,0,0,0
+WOB.SD.44,44th Shadow Division,0,1,0,0,0
+WOB.SD.45,45th Shadow Division,0,1,0,0,0
+WOB.SD.46,46th Shadow Division,0,1,0,0,0
+WOB.SD.47,47th Shadow Division,0,1,0,0,0
+WOB.SD.48,48th Shadow Division,0,1,0,0,0
+WOB.SD.49,49th Shadow Division,0,1,0,0,0
+WOB.SD.50,50th Shadow Division,0,1,0,0,0
+WOB.SD.51,51st Shadow Division,0,1,0,0,0
+WOB.SD.52,52nd Shadow Division,0,1,0,0,0
+WOB.SD.53,53rd Shadow Division,0,1,0,0,0
+WOB.SD.54,54th Shadow Division,0,1,0,0,0

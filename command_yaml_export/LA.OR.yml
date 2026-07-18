@@ -1,0 +1,15 @@
+key: LA.OR
+name: Odessa Regulars
+yearsActive:
+- start: 2755
+ratingLevels:
+- B
+subCommands:
+- key: LA.OR.1
+  name: 1st Odessa Regulars
+  yearsActive:
+  - start: 2755
+- key: LA.OR.2
+  name: 2nd Odessa Regulars
+  yearsActive:
+  - start: 2755

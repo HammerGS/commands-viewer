@@ -1,0 +1,28 @@
+key: LA.RG
+name: Royal Guards
+yearsActive:
+- start: 2529
+ratingLevels:
+- A
+subCommands:
+- key: LA.RG.1
+  name: 1st Royal Guards
+  yearsActive:
+  - start: 2471
+- key: LA.RG.2
+  name: 2nd Royal Guards
+  yearsActive:
+  - start: 2471
+- key: LA.RG.3
+  name: 3rd Royal Guards
+  yearsActive:
+  - start: 2471
+- key: LA.RG.4
+  name: 4th Royal Guards
+  yearsActive:
+  - start: 2471
+    end: 2864
+- key: LA.RG.5
+  name: 5th Royal Guards
+  yearsActive:
+  - start: 2471

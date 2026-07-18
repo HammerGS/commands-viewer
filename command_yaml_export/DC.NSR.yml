@@ -1,0 +1,66 @@
+key: DC.NSR
+name: New Samarkand Regulars
+yearsActive:
+- start: 2600
+subCommands:
+- key: DC.NSR.1
+  name: 1st New Samarkand Regulars
+  yearsActive:
+  - start: 2600
+  deployments:
+  - year: 3085
+    world: New Samarkand
+  - year: 3145
+    world: Tiflis
+- key: DC.NSR.12
+  name: 12th New Samarkand Regulars
+  yearsActive:
+  - start: 2600
+  deployments:
+  - year: 3145
+    world: New Samarkand
+- key: DC.NSR.2
+  name: 2nd New Samarkand Regulars
+  yearsActive:
+  - start: 2600
+  deployments:
+  - year: 3085
+    world: Senorbi
+  - year: 3145
+    world: Tsamma
+- key: DC.NSR.20
+  name: 20th New Samarkand Regulars
+  yearsActive:
+  - start: 2600
+  deployments:
+  - year: 3145
+    world: Harpster
+- key: DC.NSR.22
+  name: 22nd New Samarkand Regulars
+  yearsActive:
+  - start: 2600
+  deployments:
+  - year: 3085
+    world: Bad News
+  - year: 3145
+    world: Fallon II
+- key: DC.NSR.3
+  name: 3rd New Samarkand Regulars
+  yearsActive:
+  - start: 2600
+- key: DC.NSR.45
+  name: 45th New Samarkand Regulars
+  yearsActive:
+  - start: 2600
+  deployments:
+  - year: 3085
+    world: New Samarkand
+  - year: 3145
+    world: Bremond
+- key: DC.NSR.7
+  name: 7th New Samarkand Regulars
+  yearsActive:
+  - start: 2600
+  deployments:
+  - year: 3145
+    world: Kesai IV

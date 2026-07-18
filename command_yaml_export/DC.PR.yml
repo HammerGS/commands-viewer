@@ -1,0 +1,69 @@
+key: DC.PR
+name: Pesht Regulars
+yearsActive:
+- start: 2760
+subCommands:
+- key: DC.PR.1
+  name: 1st Pesht Regulars
+  yearsActive:
+  - start: 2760
+- key: DC.PR.10
+  name: 10th Pesht Regulars
+  yearsActive:
+  - start: 2760
+- key: DC.PR.11
+  name: 11th Pesht Regulars
+  yearsActive:
+  - start: 2760
+- key: DC.PR.17
+  name: 17th Pesht Regulars
+  yearsActive:
+  - start: 2760
+  deployments:
+  - year: 3085
+    world: Chatham
+  - year: 3145
+    world: Galtor III
+- key: DC.PR.19
+  name: 19th Pesht Regulars
+  yearsActive:
+  - start: 2760
+- key: DC.PR.2
+  name: 2nd Pesht Regulars
+  yearsActive:
+  - start: 2760
+- key: DC.PR.20
+  name: 20th Pesht Regulars
+  yearsActive:
+  - start: 2760
+  deployments:
+  - year: 3145
+    world: Korramabad
+- key: DC.PR.21
+  name: 21st Pesht Regulars
+  yearsActive:
+  - start: 2760
+- key: DC.PR.3
+  name: 3rd Pesht Regulars
+  yearsActive:
+  - start: 2760
+- key: DC.PR.4
+  name: 4th Pesht Regulars
+  yearsActive:
+  - start: 2760
+- key: DC.PR.5
+  name: 5th Pesht Regulars
+  yearsActive:
+  - start: 2760
+- key: DC.PR.6
+  name: 6th Pesht Regulars
+  yearsActive:
+  - start: 2760
+- key: DC.PR.7
+  name: 7th Pesht Regulars
+  yearsActive:
+  - start: 2760
+- key: DC.PR.9
+  name: 9th Pesht Regulars
+  yearsActive:
+  - start: 2760

@@ -1,0 +1,36 @@
+key: FWL.FO
+name: Fusiliers of Oriente
+yearsActive:
+- start: 2485
+ratingLevels:
+- A
+subCommands:
+- key: FWL.FO.1
+  name: 1st Fusiliers of Oriente
+  yearsActive:
+  - start: 2485
+  deployments:
+  - year: 3085
+    world: Calloway VI
+- key: FWL.FO.2
+  name: 2nd Fusiliers of Oriente
+  yearsActive:
+  - start: 2485
+    end: 3070
+- key: FWL.FO.3
+  name: 3rd Fusiliers of Oriente
+  yearsActive:
+  - start: 2485
+  deployments:
+  - year: 3085
+    world: Ventabren
+- key: FWL.FO.4
+  name: 4th Fusiliers of Oriente
+  yearsActive:
+  - start: 2485
+    end: 3070
+- key: FWL.FO.5
+  name: 5th Fusiliers of Oriente
+  yearsActive:
+  - start: 2485
+    end: 3070

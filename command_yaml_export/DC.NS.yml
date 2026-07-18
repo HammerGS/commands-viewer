@@ -1,0 +1,19 @@
+key: DC.NS
+name: Night Stalkers
+yearsActive:
+- start: 3020
+ratingLevels:
+- D
+subCommands:
+- key: DC.NS.1
+  name: 1st Night Stalkers
+  yearsActive:
+  - start: 3020
+- key: DC.NS.2
+  name: 2nd Night Stalkers
+  yearsActive:
+  - start: 3020
+- key: DC.NS.3
+  name: 3rd Night Stalkers
+  yearsActive:
+  - start: 3020

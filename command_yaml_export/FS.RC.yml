@@ -1,0 +1,147 @@
+key: FS.RC
+name: Robinson Chevaliers
+yearsActive:
+- start: 2540
+ratingLevels:
+- C
+subCommands:
+- key: FS.RC.1
+  name: 1st Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2729
+- key: FS.RC.10
+  name: 10th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2821
+- key: FS.RC.11
+  name: 11th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2821
+- key: FS.RC.13
+  name: 13th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2821
+- key: FS.RC.14
+  name: 14th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2830
+- key: FS.RC.15
+  name: 15th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2821
+- key: FS.RC.17
+  name: 17th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2830
+- key: FS.RC.2
+  name: 2nd Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.21
+  name: 21st Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2830
+- key: FS.RC.22
+  name: 22nd Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.23
+  name: 23rd Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.25
+  name: 25th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.26
+  name: 26th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.27
+  name: 27th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.28
+  name: 28th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.3
+  name: 3rd Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2821
+- key: FS.RC.31
+  name: 31st Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.32
+  name: 32nd Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.34
+  name: 34th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.35
+  name: 35th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.36
+  name: 36th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.37
+  name: 37th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.4
+  name: 4th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2821
+- key: FS.RC.5
+  name: 5th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2830
+- key: FS.RC.6
+  name: 6th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2750
+- key: FS.RC.7
+  name: 7th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2821
+- key: FS.RC.8
+  name: 8th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2900
+- key: FS.RC.9
+  name: 9th Robinson Chevaliers
+  yearsActive:
+  - start: 2540
+    end: 2821

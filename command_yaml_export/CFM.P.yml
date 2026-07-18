@@ -1,0 +1,24 @@
+key: CFM.P
+name: Kindraa Payne
+yearsActive:
+- start: 2807
+  end: 3066
+ratingLevels:
+- Provisional
+subCommands:
+- key: CFM.P.1BP
+  name: 1st Battle Payne
+  yearsActive:
+  - start: 3059
+- key: CFM.P.1SP
+  name: 1st Striker Payne
+  yearsActive:
+  - start: 3059
+- key: CFM.P.2BP
+  name: 2nd Battle Payne
+  yearsActive:
+  - start: 3059
+- key: CFM.P.KCT
+  name: Kindraa Command Trinary
+  yearsActive:
+  - start: 3059

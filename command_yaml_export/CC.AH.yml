@@ -1,0 +1,60 @@
+key: CC.AH
+name: Andurien Hussars
+yearsActive:
+- start: 2556
+ratingLevels:
+- C
+subCommands:
+- key: CC.AH.1
+  name: 1st Andurien Hussars
+  yearsActive:
+  - start: 2556
+- key: CC.AH.10
+  name: 10th Andurien Hussars
+  yearsActive:
+  - start: 2556
+- key: CC.AH.11
+  name: 11th Andurien Hussars
+  yearsActive:
+  - start: 2556
+- key: CC.AH.12
+  name: 12th Andurien Hussars
+  yearsActive:
+  - start: 2556
+    end: 2821
+- key: CC.AH.2
+  name: 2nd Andurien Hussars
+  yearsActive:
+  - start: 2556
+- key: CC.AH.3
+  name: 3rd Andurien Hussars
+  yearsActive:
+  - start: 2556
+- key: CC.AH.4
+  name: 4th Andurien Hussars
+  yearsActive:
+  - start: 2556
+- key: CC.AH.5
+  name: 5th Andurien Hussars
+  yearsActive:
+  - start: 2556
+    end: 2821
+- key: CC.AH.6
+  name: 6th Andurien Hussars
+  yearsActive:
+  - start: 2556
+    end: 2821
+- key: CC.AH.7
+  name: 7th Andurien Hussars
+  yearsActive:
+  - start: 2556
+- key: CC.AH.8
+  name: 8th Andurien Hussars
+  yearsActive:
+  - start: 2556
+    end: 2822
+- key: CC.AH.9
+  name: 9th Andurien Hussars
+  yearsActive:
+  - start: 2556
+    end: 2822

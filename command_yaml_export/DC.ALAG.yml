@@ -1,0 +1,35 @@
+key: DC.ALAG
+name: Amphigean Light Assault Group
+yearsActive:
+- start: 2811
+ratingLevels:
+- B
+subCommands:
+- key: DC.ALAG.1
+  name: 1st Amphigean Light Assault Group
+  yearsActive:
+  - start: 2811
+- key: DC.ALAG.2
+  name: 2nd Amphigean Light Assault Group
+  yearsActive:
+  - start: 2811
+- key: DC.ALAG.3
+  name: 3rd Amphigean Light Assault Group
+  yearsActive:
+  - start: 2811
+- key: DC.ALAG.4
+  name: 4th Amphigean Light Assault Group
+  yearsActive:
+  - start: 2811
+- key: DC.ALAG.5
+  name: 5th Amphigean Light Assault Group
+  yearsActive:
+  - start: 2811
+- key: DC.ALAG.6
+  name: 6th Amphigean Light Assault Group
+  yearsActive:
+  - start: 2811
+- key: DC.ALAG.7
+  name: 7th Amphigean Light Assault Group
+  yearsActive:
+  - start: 2811

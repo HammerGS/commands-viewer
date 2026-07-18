@@ -1,0 +1,155 @@
+key: FS.DMM
+name: Draconis March Militia
+yearsActive:
+- start: 2754
+ratingLevels:
+- F
+subCommands:
+- key: FS.DMM.Addic
+  name: Addicks Draconis March Militia
+  yearsActive:
+  - start: 3025
+  factionLeaders:
+  - title: Major General
+    firstName: Dether
+    surname: DeBurke
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Addicks
+- key: FS.DMM.Bremo
+  name: Bremond Draconis March Militia
+  yearsActive:
+  - start: 3025
+  factionLeaders:
+  - title: Lieutenant General
+    firstName: Mary
+    surname: Tallman
+    gender: FEMALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Bremond
+- key: FS.DMM.Bryce
+  name: Bryceland Draconis March Militia
+  yearsActive:
+  - start: 3025
+  factionLeaders:
+  - title: Major General
+    firstName: Lao
+    surname: XI
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Bryceland
+- key: FS.DMM.Clovi
+  name: Clovis Draconis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - F
+  factionLeaders:
+  - title: Major General
+    firstName: Nicholas
+    surname: VIII
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Cartago
+- key: FS.DMM.Dahar
+  name: Dahar Draconis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - F
+  factionLeaders:
+  - title: General
+    firstName: William
+    surname: Dobson
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Tishomingo
+- key: FS.DMM.Fairf
+  name: Fairfax Draconis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - F
+- key: FS.DMM.Kilbo
+  name: Kilbourne Draconis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - F
+  factionLeaders:
+  - title: Major General
+    firstName: Wesley
+    surname: French
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Kilbourne
+- key: FS.DMM.Mayet
+  name: Mayetta Draconis March Militia
+  yearsActive:
+  - start: 3025
+  factionLeaders:
+  - title: Major General
+    firstName: Vonda
+    surname: DeGreer
+    gender: FEMALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Mayetta
+- key: FS.DMM.Milli
+  name: Milligan Draconis March Militia
+  yearsActive:
+  - start: 3025
+  factionLeaders:
+  - title: General
+    firstName: Mitch
+    surname: Xexell
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Milligan
+- key: FS.DMM.Raman
+  name: Raman Draconis March Militia
+  yearsActive:
+  - start: 3025
+  factionLeaders:
+  - title: Major General
+    firstName: Conroy
+    surname: Baden-Powell
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Raman
+- key: FS.DMM.Robin
+  name: Robinson Draconis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - F
+  factionLeaders:
+  - title: Major General
+    firstName: Andrew
+    surname: Cunningham
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Le Blanc
+- key: FS.DMM.Woodb
+  name: Woodbine Draconis March Militia
+  yearsActive:
+  - start: 2754
+  ratingLevels:
+  - F

@@ -1,0 +1,26 @@
+key: MERC.KH
+name: Kell Hounds
+yearsActive:
+- start: 3010
+factionLeaders:
+- title: Lieutenant Colonel
+  firstName: Patrick
+  surname: Kell
+  gender: MALE
+  startYear: 3025
+deployments:
+- year: 3025
+  world: Robinson
+- year: 3085
+  world: Arc-Royal
+- year: 3145
+  world: Blumenort
+subCommands:
+- key: MERC.KH.1
+  name: 1st Kell Hounds
+  yearsActive:
+  - start: 3010
+- key: MERC.KH.2
+  name: 2nd Kell Hounds
+  yearsActive:
+  - start: 3040

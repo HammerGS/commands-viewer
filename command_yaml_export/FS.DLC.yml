@@ -1,0 +1,200 @@
+key: FS.DLC
+name: Deneb Light Cavalry
+yearsActive:
+- start: 2782
+  end: 3085
+factionLeaders:
+- title: Marshal
+  firstName: Carl
+  surname: Sanders
+  gender: MALE
+  startYear: 3025
+deployments:
+- year: 3025
+  world: Rowe
+subCommands:
+- key: FS.DLC.10
+  name: 10th Deneb Light Cavalry
+  yearsActive:
+  - start: 2782
+    end: 3085
+  factionLeaders:
+  - title: Marshal
+    firstName: Jessica
+    surname: Davion
+    gender: FEMALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Rowe
+  - year: 3062
+    world: New Avalon
+  - year: 3064
+    world: New Avalon
+    battle: true
+    damage: M
+  - year: 3067
+    world: New Avalon
+    battle: true
+    damage: D
+- key: FS.DLC.12
+  name: 12th Deneb Light Cavalry
+  yearsActive:
+  - start: 2782
+    end: 3078
+  factionLeaders:
+  - title: Marshal
+    firstName: Petyr
+    surname: Haveson
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Galatia III
+  - year: 3062
+    world: Tybalt
+  - year: 3063
+    world: Al Na'ir
+    battle: true
+    damage: M
+  - year: 3064
+    world: Al Na'ir
+    battle: true
+    damage: L
+  - year: 3065
+    world: Addicks
+    battle: true
+    damage: S
+  - year: 3066
+    world: Addicks
+    battle: true
+    damage: D
+- key: FS.DLC.15
+  name: 15th Deneb Light Cavalry
+  yearsActive:
+  - start: 2782
+    end: 3085
+  factionLeaders:
+  - title: Marshal
+    firstName: Henry
+    surname: Quentin
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Verlo
+  - year: 3062
+    world: Demeter
+  - year: 3063
+    world: Algol
+    battle: true
+    damage: M
+  - year: 3064
+    world: Tikonov
+    battle: true
+    damage: S
+  - year: 3065
+    world: Tikonov
+    battle: true
+    damage: S
+  - year: 3066
+    world: Marlette
+    battle: true
+    damage: S
+  - year: 3067
+    world: Marlette
+    battle: true
+    damage: D
+- key: FS.DLC.2
+  name: 2nd Deneb Light Cavalry
+  yearsActive:
+  - start: 2782
+    end: 3085
+- key: FS.DLC.3
+  name: 3rd Deneb Light Cavalry
+  yearsActive:
+  - start: 2782
+    end: 3085
+- key: FS.DLC.4
+  name: 4th Deneb Light Cavalry
+  yearsActive:
+  - start: 2782
+    end: 3069
+  factionLeaders:
+  - title: Marshal
+    firstName: Vernon
+    surname: Fredricks
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Harrow's Sun
+  - year: 3062
+    world: Dalkeith
+  - year: 3064
+    world: Dalkeith
+    battle: true
+    damage: L
+  - year: 3065
+    world: Dalkeith
+    battle: true
+    damage: M
+  - year: 3066
+    world: Dalkeith
+    battle: true
+    damage: S
+  - year: 3067
+    world: Dalkeith
+    battle: true
+    damage: D
+- key: FS.DLC.5
+  name: 5th Deneb Light Cavalry
+  yearsActive:
+  - start: 2782
+    end: 3070
+  factionLeaders:
+  - title: Marshal
+    firstName: Lovis
+    surname: Yolis
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Northwind
+- key: FS.DLC.6
+  name: 6th Deneb Light Cavalry
+  yearsActive:
+  - start: 2782
+    end: 3085
+- key: FS.DLC.7
+  name: 7th Deneb Light Cavalry
+  yearsActive:
+  - start: 2782
+    end: 3085
+- key: FS.DLC.8
+  name: 8th Deneb Light Cavalry
+  yearsActive:
+  - start: 2782
+    end: 3085
+  factionLeaders:
+  - title: Marshal
+    firstName: Laverne
+    surname: Denton
+    gender: FEMALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Angol
+  - year: 3062
+    world: Kikuyu
+  - year: 3063
+    world: Kikuyu
+    battle: true
+    damage: S
+  - year: 3064
+    world: Blue Hole
+    battle: true
+- key: FS.DLC.9
+  name: 9th Deneb Light Cavalry
+  yearsActive:
+  - start: 2782
+    end: 3085

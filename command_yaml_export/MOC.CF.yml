@@ -1,0 +1,52 @@
+key: MOC.CF
+name: Canopian Fusiliers
+yearsActive:
+- start: 2530
+ratingLevels:
+- B
+subCommands:
+- key: MOC.CF.1
+  name: 1st Canopian Fusiliers
+  yearsActive:
+  - start: 2570
+  deployments:
+  - year: 2577
+    world: Butzfleth
+  - year: 2580
+    world: Aspropirgos
+  - year: 2581
+    world: Leyda (Cc Raid)
+  - year: 3145
+    world: Deschenes
+- key: MOC.CF.2
+  name: 2nd Canopian Fusiliers
+  yearsActive:
+  - start: 2570
+  deployments:
+  - year: 2577
+    world: Thurrock
+  - year: 2578
+    world: (Early Dawn)
+  - year: 2581
+    world: Fanardir
+  - year: 3145
+    world: Iknogoro
+- key: MOC.CF.3
+  name: 3rd Canopian Fusiliers
+  yearsActive:
+  - start: 2570
+  deployments:
+  - year: 2577
+    world: Payvand
+  - year: 2578
+    world: Ayn Tarma (Fwl Raid)
+  - year: 2579
+    world: (Hastur)
+  - year: 2581
+    world: Fanardir
+  - year: 2582
+    world: Payvand (Raid)
+- key: MOC.CF.4
+  name: 4th Canopian Fusiliers
+  yearsActive:
+  - start: 2764

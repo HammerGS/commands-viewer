@@ -1,0 +1,28 @@
+key: CFM.Kl
+name: Kindraa Kline
+yearsActive:
+- start: 2807
+  end: 3067
+ratingLevels:
+- Provisional
+subCommands:
+- key: CFM.Kl.21VBC
+  name: 21st Vanguard Battle Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.Kl.27VAC
+  name: 27th Vanguard Assault Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.Kl.31VSC
+  name: 31st Vanguard Striker Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.Kl.42VBC
+  name: 42nd Vanguard Battle Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.Kl.KCC
+  name: Kindraa Command Cluster
+  yearsActive:
+  - start: 3059

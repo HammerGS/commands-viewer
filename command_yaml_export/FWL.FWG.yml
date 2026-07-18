@@ -1,0 +1,72 @@
+key: FWL.FWG
+name: Free Worlds Guards
+yearsActive:
+- start: 2426
+ratingLevels:
+- A
+subCommands:
+- key: FWL.FWG.1
+  name: 1st Free Worlds Guards
+  yearsActive:
+  - start: 2426
+  deployments:
+  - year: 2765
+    world: Galisteo
+  - year: 3085
+    world: Merak
+  - year: 3145
+    world: Ionus
+- key: FWL.FWG.2
+  name: 2nd Free Worlds Guards
+  yearsActive:
+  - start: 2426
+  deployments:
+  - year: 2765
+    world: Mangor
+  - year: 3085
+    world: Tamarind
+  - year: 3145
+    world: Atreus
+- key: FWL.FWG.3
+  name: 3rd Free Worlds Guards
+  yearsActive:
+  - start: 2426
+  deployments:
+  - year: 2765
+    world: Stettin
+  - year: 3145
+    world: Aitutaki
+- key: FWL.FWG.4
+  name: 4th Free Worlds Guards
+  yearsActive:
+  - start: 2426
+    end: 3032
+  deployments:
+  - year: 2765
+    world: Landfall
+- key: FWL.FWG.5
+  name: 5th Free Worlds Guards
+  yearsActive:
+  - start: 2426
+    end: 3085
+  deployments:
+  - year: 2765
+    world: McAffe
+- key: FWL.FWG.6
+  name: 6th Free Worlds Guards
+  yearsActive:
+  - start: 2426
+    end: 2830
+  deployments:
+  - year: 2765
+    world: Solaris
+- key: FWL.FWG.7
+  name: 7th Free Worlds Guards
+  yearsActive:
+  - start: 2426
+    end: 2650
+- key: FWL.FWG.8
+  name: 8th Free Worlds Guards
+  yearsActive:
+  - start: 2426
+    end: 2650

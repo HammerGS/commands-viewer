@@ -1,0 +1,729 @@
+key: FS.DBG
+name: Davion Brigade of Guards
+yearsActive:
+- start: 2418
+ratingLevels:
+- A
+factionLeaders:
+- title: Duchess
+  firstName: Matilda
+  surname: Davion
+  gender: FEMALE
+  startYear: 2900
+- title: Duke
+  firstName: Christopher
+  surname: Payne
+  gender: MALE
+  startYear: 2999
+  endYear: 3013
+- title: Field Marshal
+  firstName: Ran
+  surname: Felsner
+  gender: MALE
+  startYear: 3026
+- title: Field Marshal
+  firstName: Jackson
+  surname: Davion
+  gender: MALE
+  startYear: 3060
+- title: Marshal
+  firstName: Bishop
+  surname: Sortek
+  gender: MALE
+  startYear: 3060
+  endYear: 3063
+- title: Field Marshal
+  firstName: Stephan
+  surname: Cooper
+  gender: MALE
+  startYear: 3063
+- title: Field Marshal
+  firstName: Dixon
+  surname: Zibler
+  gender: MALE
+  startYear: 3080
+- title: Field Marshal
+  firstName: Anastasia
+  surname: Zibler
+  gender: FEMALE
+  startYear: 3145
+deployments:
+- year: 2578
+  world: New Avalon
+- year: 2589
+  world: Illiushin
+  battle: true
+- year: 2590
+  world: New Avalon
+subCommands:
+- key: FS.DBG.1
+  name: 1st Davion Guards
+  yearsActive:
+  - start: 2418
+    end: 3063
+  - start: 3068
+  factionLeaders:
+  - title: Marshal
+    firstName: Stephen
+    surname: Davion
+    gender: MALE
+    startYear: 3021
+    endYear: 3032
+  - title: Marshal
+    firstName: Jackson
+    surname: Davion
+    gender: MALE
+    startYear: 3032
+    endYear: 3036
+  - title: Marshal
+    firstName: Bishop
+    surname: Sortek
+    gender: MALE
+    startYear: 3044
+    endYear: 3063
+  - title: Major General
+    firstName: Wendy
+    surname: Adams
+    gender: FEMALE
+    startYear: 3063
+  - title: Marshal
+    firstName: Robert
+    surname: Davion-Zibler
+    gender: MALE
+    startYear: 3067
+  - title: Marshal
+    firstName: Conner
+    surname: Sortek
+    gender: MALE
+    startYear: 3077
+  - title: General
+    firstName: Alana
+    surname: Zibler
+    gender: FEMALE
+    startYear: 3085
+  - title: Prince's Champion
+    firstName: Julian
+    surname: Davion
+    gender: MALE
+    startYear: 3132
+    endYear: 3145
+  deployments:
+  - year: 2765
+    world: New Avalon
+  - year: 2786
+    world: New Avalon
+  - year: 2821
+    world: Breed
+  - year: 2830
+    world: Marlette
+  - year: 2864
+    world: Alcyone
+  - year: 3025
+    world: New Avalon
+  - year: 3040
+    world: New Avalon
+  - year: 3050
+    world: New Avalon
+  - year: 3054
+    world: New Avalon
+  - year: 3062
+    world: New Avalon
+  - year: 3063
+    world: New Avalon
+    battle: true
+    damage: S
+  - year: 3064
+    world: New Avalon
+    battle: true
+    damage: D
+  - year: 3079
+    world: New Avalon
+  - year: 3085
+    world: New Avalon
+  subCommands:
+  - key: FS.DBG.1.AR
+    name: 1st Davion Guards Armor Brigade
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.1.AS
+    name: 1st Davion Guards Aerospace Brigade
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.1.IN
+    name: 1st Davion Guards Infantry Brigade
+    yearsActive:
+    - start: 2418
+- key: FS.DBG.2
+  name: 2nd Davion Guards
+  yearsActive:
+  - start: 2418
+    end: 3077
+  - start: 3085
+    end: 3144
+  factionLeaders:
+  - title: Marshal
+    firstName: Jessica
+    surname: Davion
+    gender: FEMALE
+    startYear: 3025
+  - title: Marshal
+    firstName: Rudy
+    surname: Pinada
+    gender: MALE
+    startYear: 3039
+  - title: Hauptmann General
+    firstName: William
+    surname: Kossacks
+    gender: MALE
+    startYear: 3050
+    endYear: 3062
+  - title: General
+    firstName: Gerald
+    surname: Mitchell
+    gender: MALE
+    startYear: 3067
+  - title: Major General
+    firstName: Tyrell
+    surname: Rand-Davion
+    gender: MALE
+    startYear: 3085
+  deployments:
+  - year: 2765
+    world: Royalston
+  - year: 2830
+    world: Sonnia
+  - year: 2864
+    world: Sanilac
+  - year: 3025
+    world: Fomalhaut
+  - year: 3040
+    world: Caph
+  - year: 3050
+    world: Caph
+  - year: 3054
+    world: Blue Hole
+  - year: 3062
+    world: Bromhead
+  - year: 3063
+    world: Sirdar
+    battle: true
+    damage: M
+  - year: 3064
+    world: Novaya Zemlya
+    battle: true
+  - year: 3065
+    world: Salem
+    battle: true
+    damage: L
+  - year: 3066
+    world: Galax
+    battle: true
+  - year: 3067
+    world: New Avalon
+    battle: true
+    damage: H
+  - year: 3085
+    world: New Avalon
+  subCommands:
+  - key: FS.DBG.2.AR
+    name: 2nd Davion Guards Armor Brigade
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.2.AS
+    name: 2nd Davion Guards Aerospace Brigade
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.2.IN
+    name: 2nd Davion Guards Infantry Brigade
+    yearsActive:
+    - start: 2418
+- key: FS.DBG.3
+  name: 3rd Davion Guards
+  yearsActive:
+  - start: 2418
+    end: 3074
+  factionLeaders:
+  - firstName: Hanse
+    surname: Davion
+    gender: MALE
+    startYear: 3011
+  - title: Marshal
+    firstName: James
+    surname: Seymour
+    gender: MALE
+    startYear: 3039
+    endYear: 3059
+  - title: General
+    firstName: Marguerite
+    surname: McCaffee
+    gender: FEMALE
+    startYear: 3062
+    endYear: 3068
+  - title: Marshal
+    firstName: Herbert
+    surname: Hobaugh
+    gender: MALE
+    endYear: 3039
+  deployments:
+  - year: 2765
+    world: Tancredi IV
+  - year: 2830
+    world: Tancredi IV
+  - year: 2864
+    world: Niles
+  - year: 3025
+    world: New Avalon
+  - year: 3040
+    world: Hesperus II
+  - year: 3050
+    world: Hesperus II
+  - year: 3054
+    world: Hesperus II
+  - year: 3062
+    world: Kesai IV
+  - year: 3064
+    world: Bryceland
+    battle: true
+    damage: M
+  - year: 3065
+    world: Cassias
+    battle: true
+    damage: M
+  - year: 3066
+    world: Cassias
+    battle: true
+    damage: S
+  - year: 3068
+    world: New Avalon
+  subCommands:
+  - key: FS.DBG.3.AR
+    name: 3rd Davion Guards Armor Brigade
+    yearsActive:
+    - start: 2418
+      end: 3069
+  - key: FS.DBG.3.AS
+    name: 3rd Davion Guards Aerospace Brigade
+    yearsActive:
+    - start: 2418
+      end: 3069
+  - key: FS.DBG.3.IN
+    name: 3rd Davion Guards Infantry Brigade
+    yearsActive:
+    - start: 2418
+      end: 3069
+- key: FS.DBG.4
+  name: 4th Davion Guards
+  yearsActive:
+  - start: 2418
+    end: 3066
+  - start: 3139
+  factionLeaders:
+  - title: Marshal
+    firstName: Eugene
+    surname: Drivers
+    gender: MALE
+    startYear: 3013
+    endYear: 3025
+  - title: Marshal
+    firstName: Alberta
+    surname: Orsina
+    gender: FEMALE
+    startYear: 3050
+    endYear: 3062
+  - title: General
+    firstName: Baxter
+    surname: Taft
+    gender: MALE
+    startYear: 3140
+    endYear: 3150
+  - title: Major General
+    firstName: Siobhan
+    surname: Sortek
+    gender: FEMALE
+    startYear: 3150
+  deployments:
+  - year: 2765
+    world: Galtor III
+  - year: 2821
+    world: Royal
+  - year: 2830
+    world: Royal
+  - year: 2864
+    world: Cammal
+  - year: 3025
+    world: Deshler
+  - year: 3040
+    world: Deshler
+  - year: 3050
+    world: David
+  - year: 3054
+    world: Pandora
+  - year: 3057
+    world: Fort Loudon
+  - year: 3062
+    world: Ft. Loudon
+  - year: 3063
+    world: Rasalgethi
+    battle: true
+    damage: L
+  - year: 3064
+    world: Dalkeith
+    battle: true
+    damage: M
+  - year: 3065
+    world: Dalkeith
+    battle: true
+    damage: M
+  - year: 3066
+    world: Dalkeith
+    battle: true
+    damage: M
+  - year: 3067
+    world: Dalkeith
+    battle: true
+    damage: D
+  subCommands:
+  - key: FS.DBG.4.AR
+    name: 4th Davion Guards Armor Brigade
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.4.AS
+    name: 4th Davion Guards Aerospace Brigade
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.4.IN
+    name: 4th Davion Guards Infantry Brigade
+    yearsActive:
+    - start: 2418
+- key: FS.DBG.5
+  name: 5th Davion Guards
+  yearsActive:
+  - start: 2418
+    end: 3065
+  factionLeaders:
+  - title: General
+    firstName: Sheridan
+    surname: Courtney
+    gender: MALE
+    startYear: 3017
+  - title: Marshal
+    firstName: Kinsley
+    surname: Crossburns
+    startYear: 3025
+  - title: Hauptmann General
+    firstName: William
+    surname: Galloway
+    gender: MALE
+    startYear: 3050
+    endYear: 3054
+  - title: Marshal
+    firstName: Linda
+    surname: Archer
+    gender: FEMALE
+    startYear: 3062
+    endYear: 3065
+  deployments:
+  - year: 2765
+    world: Smolensk
+  - year: 2821
+    world: New Avalon
+  - year: 3025
+    world: Lee
+  - year: 3040
+    world: Lee
+  - year: 3050
+    world: Bessarabia
+  - year: 3054
+    world: Mkuranga
+  - year: 3062
+    world: Alcyone
+  - year: 3063
+    world: Kathil
+    battle: true
+    damage: M
+  - year: 3064
+    world: Kathil
+    battle: true
+    damage: S
+  - year: 3065
+    world: Kathil
+    battle: true
+    damage: D
+  subCommands:
+  - key: FS.DBG.5.AR
+    name: 5th Davion Guards Armor Brigade
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.5.AS
+    name: 5th Davion Guards Aerospace Brigade
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.5.IN
+    name: 5th Davion Guards Infantry Brigade
+    yearsActive:
+    - start: 2418
+- key: FS.DBG.Aslt
+  name: Davion Assault Guards
+  yearsActive:
+  - start: 2418
+  factionLeaders:
+  - title: Marshal
+    firstName: Winston
+    surname: Ashley
+    gender: MALE
+    startYear: 3025
+    endYear: 3039
+  - title: Marshal
+    firstName: Stephan
+    surname: Cooper
+    gender: MALE
+    startYear: 3050
+    endYear: 3062
+  - title: Marshal
+    firstName: Dixon
+    surname: Zibler
+    gender: MALE
+    startYear: 3067
+    endYear: 3080
+  - title: General
+    firstName: Marguerite
+    surname: McCaffee
+    gender: FEMALE
+    startYear: 3080
+    endYear: 3085
+  - title: General
+    firstName: Richard
+    surname: Daimler
+    gender: MALE
+    startYear: 3145
+    endYear: 3152
+  deployments:
+  - year: 2765
+    world: Rollis
+  - year: 2830
+    world: Taygeta
+  - year: 2864
+    world: Northwind
+  - year: 3025
+    world: Frazer
+  - year: 3040
+    world: Frazer
+  - year: 3050
+    world: Frazer
+  - year: 3054
+    world: Frazer
+  - year: 3062
+    world: Tigress
+  - year: 3063
+    world: Addicks
+    battle: true
+    damage: L
+  - year: 3064
+    world: Tikonov
+    battle: true
+    damage: M
+  - year: 3065
+    world: Addicks
+    battle: true
+    damage: L
+  - year: 3066
+    world: Addicks
+    battle: true
+    damage: M
+  - year: 3067
+    world: New Avalon
+    battle: true
+    damage: D
+  - year: 3079
+    world: Taygeta
+  - year: 3085
+    world: Carmichael
+  - year: 3145
+    world: New Avalon
+  subCommands:
+  - key: FS.DBG.Aslt.AR
+    name: Davion Assault Guards Armor Brigade
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.Aslt.AS
+    name: Davion Assault Guards Aerospace Brigade
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.Aslt.IN
+    name: Davion Assault Guards Infantry Brigade
+    yearsActive:
+    - start: 2418
+- key: FS.DBG.Heav
+  name: Davion Heavy Guards
+  yearsActive:
+  - start: 2418
+    end: 3144
+  factionLeaders:
+  - title: Major General
+    firstName: Ran
+    surname: Felsner
+    gender: MALE
+    startYear: 3010
+    endYear: 3025
+  - title: Marshal
+    firstName: Ardan
+    surname: Sortek
+    gender: MALE
+    startYear: 3033
+    endYear: 3035
+  - title: Marshal
+    firstName: Ann
+    surname: Adelmana
+    gender: FEMALE
+    startYear: 3050
+    endYear: 3062
+  - title: Marshal
+    firstName: Jonathan
+    surname: Davion
+    gender: MALE
+    startYear: 3067
+    endYear: 3074
+  - title: Marshal
+    firstName: Athena
+    surname: Davion-Ross
+    gender: FEMALE
+    startYear: 3074
+    endYear: 3085
+  - title: Marshal
+    firstName: Candent
+    surname: Sortek
+  deployments:
+  - year: 2765
+    world: Robinson
+  - year: 2786
+    world: Robinson
+  - year: 2821
+    world: Markesan
+  - year: 2830
+    world: Axton
+  - year: 2864
+    world: Axton
+  - year: 3025
+    world: New Avalon
+  - year: 3040
+    world: New Avalon
+  - year: 3050
+    world: New Avalon
+  - year: 3054
+    world: New Avalon
+  - year: 3062
+    world: Galax
+  - year: 3067
+    world: New Avalon
+    battle: true
+    damage: D
+  - year: 3085
+    world: Kathil
+  subCommands:
+  - key: FS.DBG.Heav.AR
+    name: Davion Heavy Guards Armor Brigade
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.Heav.AS
+    name: Davion Heavy Guards Aerospace Brigade
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.Heav.AT
+    name: Davion Heavy Guards Artillery
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.Heav.BA
+    name: Davion Heavy Guards Battle Armor
+    yearsActive:
+    - start: 2418
+  - key: FS.DBG.Heav.IN
+    name: Davion Heavy Guards Infantry Brigade
+    yearsActive:
+    - start: 2418
+- key: FS.DBG.Ligh
+  name: Davion Light Guards
+  yearsActive:
+  - start: 2418
+    end: 3068
+  - start: 3068
+    end: 3069
+  factionLeaders:
+  - title: Marshal
+    firstName: Jonathan
+    surname: Riffenberg
+    gender: MALE
+    startYear: 3025
+    endYear: 3060
+  - title: Hauptmann General
+    firstName: Jon
+    surname: Buckvold
+    gender: MALE
+    startYear: 3060
+    endYear: 3065
+  - title: Marshal
+    firstName: Jessica
+    surname: Quarles
+    gender: FEMALE
+    startYear: 3065
+  - title: Major General
+    firstName: Tess
+    surname: Freeman-Steiner
+    gender: FEMALE
+    startYear: 3085
+  - title: General
+    firstName: Sherman
+    surname: Yollis
+    gender: MALE
+    startYear: 3145
+  deployments:
+  - year: 2765
+    world: Ulvskollen
+  - year: 2821
+    world: Frankson
+  - year: 2830
+    world: Farwell
+  - year: 2864
+    world: Valexa
+  - year: 3025
+    world: Groveld III
+  - year: 3040
+    world: Groveld III
+  - year: 3050
+    world: Xhosa VII
+  - year: 3054
+    world: Pasig
+  - year: 3062
+    world: Mendham
+  - year: 3063
+    world: Sirdar
+    battle: true
+    damage: L
+  - year: 3064
+    world: New Syrtis
+    battle: true
+  - year: 3066
+    world: New Syrtis
+    battle: true
+    damage: M
+  - year: 3067
+    world: New Avalon
+    battle: true
+    damage: D
+  - year: 3079
+    world: New Avalon
+  subCommands:
+  - key: FS.DBG.Ligh.AR
+    name: Davion Light Guards Armor Brigade
+    yearsActive:
+    - start: 2418
+      end: 3069
+  - key: FS.DBG.Ligh.AS
+    name: Davion Light Guards Aerospace Brigade
+    yearsActive:
+    - start: 2418
+      end: 3069
+  - key: FS.DBG.Ligh.IN
+    name: Davion Light Guards Infantry Brigade
+    yearsActive:
+    - start: 2418
+      end: 3069

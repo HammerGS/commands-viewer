@@ -1,0 +1,102 @@
+key: FS.CMM
+name: Capellan March Militia
+yearsActive:
+- start: 2754
+subCommands:
+- key: FS.CMM.Alcyo
+  name: Alcyone Capellan March Militia
+  yearsActive:
+  - start: 3025
+  factionLeaders:
+  - title: Major General
+    firstName: Wesley
+    surname: Demurke
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Alcyone
+- key: FS.CMM.Chest
+  name: Chesterton Capellan March Militia
+  yearsActive:
+  - start: 2754
+- key: FS.CMM.Kathi
+  name: Kathil Capellan March Militia
+  yearsActive:
+  - start: 2754
+  factionLeaders:
+  - title: Major General
+    firstName: Edward
+    surname: Gashton
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Kathil
+- key: FS.CMM.NewSy
+  name: New Syrtis Capellan March Militia
+  yearsActive:
+  - start: 2754
+  factionLeaders:
+  - title: Major General
+    firstName: Jara
+    surname: Dahar
+    gender: FEMALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: New Syrtis
+- key: FS.CMM.Ridge
+  name: Ridgebrook Capellan March Militia
+  yearsActive:
+  - start: 3025
+  factionLeaders:
+  - title: Major General
+    firstName: Pete
+    surname: Gullam
+    gender: MALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Ridgebrook
+- key: FS.CMM.Royal
+  name: Royalston Capellan March Militia
+  yearsActive:
+  - start: 2754
+- key: FS.CMM.Sirda
+  name: Sirdar Capellan March Militia
+  yearsActive:
+  - start: 3025
+  factionLeaders:
+  - title: Major General
+    firstName: Latrell
+    surname: Greigg
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Sirdar
+- key: FS.CMM.Valex
+  name: Valexa Capellan March Militia
+  yearsActive:
+  - start: 3025
+  factionLeaders:
+  - title: Major General
+    firstName: Killy
+    surname: Fren
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Valexa
+- key: FS.CMM.Warre
+  name: Warren Capellan March Militia
+  yearsActive:
+  - start: 3025
+  factionLeaders:
+  - title: Major General
+    firstName: Ashley
+    surname: Kurtis
+    gender: FEMALE
+    startYear: 3025
+  deployments:
+  - year: 3025
+    world: Warren

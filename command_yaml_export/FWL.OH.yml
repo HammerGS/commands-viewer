@@ -1,0 +1,98 @@
+key: FWL.OH
+name: Oriente Hussars
+yearsActive:
+- start: 2245
+ratingLevels:
+- F
+subCommands:
+- key: FWL.OH.1
+  name: 1st Oriente Hussars
+  yearsActive:
+  - start: 2400
+  deployments:
+  - year: 2765
+    world: Calloway VI
+  - year: 3085
+    world: Dayr Khuna
+  - year: 3145
+    world: Atreus
+- key: FWL.OH.10
+  name: 10th Oriente Hussars
+  yearsActive:
+  - start: 2400
+    end: 2830
+- key: FWL.OH.11
+  name: 11th Oriente Hussars
+  yearsActive:
+  - start: 2400
+    end: 2830
+- key: FWL.OH.12
+  name: 12th Oriente Hussars
+  yearsActive:
+  - start: 2400
+  deployments:
+  - year: 3145
+    world: Kyrkbacken
+- key: FWL.OH.2
+  name: 2nd Oriente Hussars
+  yearsActive:
+  - start: 2400
+  deployments:
+  - year: 2577
+    world: Granera†
+  - year: 2578
+    world: Payvand
+  - year: 2580
+    world: Gallis
+  - year: 2582
+    world: Lindenmarle
+  - year: 2765
+    world: Oriente
+  - year: 3085
+    world: Jouques
+- key: FWL.OH.3
+  name: 3rd Oriente Hussars
+  yearsActive:
+  - start: 2400
+  deployments:
+  - year: 2765
+    world: Jouques
+- key: FWL.OH.4
+  name: 4th Oriente Hussars
+  yearsActive:
+  - start: 2400
+  deployments:
+  - year: 2765
+    world: Fletcher
+  - year: 3085
+    world: Les Halles
+- key: FWL.OH.5
+  name: 5th Oriente Hussars
+  yearsActive:
+  - start: 2400
+  deployments:
+  - year: 2765
+    world: Oriente
+- key: FWL.OH.6
+  name: 6th Oriente Hussars
+  yearsActive:
+  - start: 2400
+  deployments:
+  - year: 2765
+    world: Tintavel
+  - year: 3085
+    world: Dalton
+- key: FWL.OH.7
+  name: 7th Oriente Hussars
+  yearsActive:
+  - start: 2400
+- key: FWL.OH.8
+  name: 8th Oriente Hussars
+  deployments:
+  - year: 3145
+    world: Ipswich
+- key: FWL.OH.9
+  name: 9th Oriente Hussars
+  yearsActive:
+  - start: 2400
+    end: 2830

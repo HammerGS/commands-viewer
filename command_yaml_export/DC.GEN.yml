@@ -1,0 +1,23 @@
+key: DC.GEN
+name: Genyosha
+yearsActive:
+- start: 3027
+ratingLevels:
+- A
+subCommands:
+- key: DC.GEN.1
+  name: 1st Genyosha
+  yearsActive:
+  - start: 3027
+  deployments:
+  - year: 3085
+    world: Lapida II
+  - year: 3145
+    world: Lambrecht
+- key: DC.GEN.2
+  name: 2nd Genyosha
+  yearsActive:
+  - start: 3027
+  deployments:
+  - year: 3145
+    world: Sullivan

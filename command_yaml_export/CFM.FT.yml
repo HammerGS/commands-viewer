@@ -1,0 +1,28 @@
+key: CFM.FT
+name: Kindraa Faraday-Tanaga
+yearsActive:
+- start: 2807
+  end: 3073
+ratingLevels:
+- Provisional
+subCommands:
+- key: CFM.FT.12SC
+  name: 12th Support Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.FT.16AC
+  name: 16th Assault Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.FT.1BC
+  name: 1st Battle Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.FT.3BC
+  name: 3rd Battle Cluster
+  yearsActive:
+  - start: 3059
+- key: CFM.FT.KCT
+  name: Kindraa Command Trinary
+  yearsActive:
+  - start: 3059

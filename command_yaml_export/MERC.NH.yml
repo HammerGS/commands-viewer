@@ -1,0 +1,22 @@
+key: MERC.NH
+name: Northwind Highlanders
+yearsActive:
+- start: 2362
+subCommands:
+- key: MERC.NH.1
+  name: 1st Kearny Highlanders
+  yearsActive:
+  - start: 2362
+  deployments:
+  - year: 3085
+    world: Northwind
+- key: MERC.NH.2
+  name: 2nd Kearny Highlanders
+  yearsActive:
+  - start: 2363
+    end: 3081
+- key: MERC.NH.3
+  name: 3rd Kearny Highlanders
+  yearsActive:
+  - start: 2364
+    end: 2841

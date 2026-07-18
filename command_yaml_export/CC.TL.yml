@@ -1,0 +1,48 @@
+key: CC.TL
+name: Tikonov Lancers
+yearsActive:
+- start: 2320
+  end: 3030
+ratingLevels:
+- D
+subCommands:
+- key: CC.TL.1
+  name: 1st Tikonov Lancers
+  yearsActive:
+  - start: 2320
+    end: 3030
+- key: CC.TL.2
+  name: 2nd Tikonov Lancers
+  yearsActive:
+  - start: 2320
+    end: 2821
+- key: CC.TL.3
+  name: 3rd Tikonov Lancers
+  yearsActive:
+  - start: 2320
+    end: 3030
+- key: CC.TL.4
+  name: 4th Tikonov Lancers
+  yearsActive:
+  - start: 2320
+    end: 2821
+- key: CC.TL.5
+  name: 5th Tikonov Lancers
+  yearsActive:
+  - start: 2320
+    end: 2821
+- key: CC.TL.6
+  name: 6th Tikonov Lancers
+  yearsActive:
+  - start: 2320
+    end: 3030
+- key: CC.TL.7
+  name: 7th Tikonov Lancers
+  yearsActive:
+  - start: 2320
+    end: 3030
+- key: CC.TL.8
+  name: 8th Tikonov Lancers
+  yearsActive:
+  - start: 2320
+    end: 3030
